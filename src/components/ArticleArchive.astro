@@ -23,6 +23,20 @@ for (const article of articles) {
 }
 const labelCount = (count: number) => zh ? `${count} 篇` : `${count} ${count === 1 ? 'entry' : 'entries'}`;
 const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ? '个分类' : 'categories');
+const countries = travel && !category
+  ? Array.from(grouped.entries()).reduce((list, [slug, items]) => {
+      const destination = getTravelDestination(slug);
+      const key = destination?.country.zh ?? '__other__';
+      const name = destination?.country[lang] ?? (zh ? '其他' : 'Other');
+      let group = list.find(item => item.key === key);
+      if (!group) {
+        group = { key, name, destinations: [] as [string, Article[]][] };
+        list.push(group);
+      }
+      group.destinations.push([slug, items]);
+      return list;
+    }, [] as { key: string; name: string; destinations: [string, Article[]][] }[])
+  : [];
 ---
 <div class="article-page archive">
   <nav class="article-crumb" aria-label={zh ? '当前位置' : 'Breadcrumb'}>
@@ -33,18 +47,26 @@ const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ?
     <h1 class="article-title" tabindex="-1">{categoryTitle ?? sectionTitle}</h1>
     <p>{!category && <>{grouped.size} {directoryHeading} <span aria-hidden="true">·</span> </>}{labelCount(articles.length)}</p>
   </header>
-  {!category && (travel ? <div class="destinations">
-    {Array.from(grouped, ([slug, items]) => {
-      const destination = getTravelDestination(slug);
-      const image = destination?.cover ?? destination?.days[0]?.cover ?? items[0].image;
-      return <a href={`${sectionUrl}${slug}/`} class="destination" draggable="false">
-        {image && <span class="article-image-frame destination-photo" data-loading><img draggable="false" src={articlePreview(image)} alt="" loading="lazy" width="720" height="430" /></span>}
-        <div class="destination-heading">
-          <div>{destination && <span>{destination.country[lang]}</span>}<h2>{destination?.title[lang] ?? items[0].categoryTitle}</h2></div>
-          <div class="destination-count">{labelCount(items.length)} <span aria-hidden="true">↗</span></div>
-        </div>
-      </a>;
-    })}
+  {!category && (travel ? <div class="country-groups">
+    {countries.map(country => <section class="country-group" aria-labelledby={`country-${country.key}`}>
+      <div class="country-header">
+        <h2 id={`country-${country.key}`}>{country.name}</h2>
+        <p>{zh ? `${country.destinations.length} 个目的地` : `${country.destinations.length} ${country.destinations.length === 1 ? 'destination' : 'destinations'}`}</p>
+      </div>
+      <div class="destinations">
+        {country.destinations.map(([slug, items]) => {
+          const destination = getTravelDestination(slug);
+          const image = destination?.cover ?? destination?.days[0]?.cover ?? items[0].image;
+          return <a href={`${sectionUrl}${slug}/`} class="destination" draggable="false">
+            {image && <span class="article-image-frame destination-photo" data-loading><img draggable="false" src={articlePreview(image)} alt="" loading="lazy" width="720" height="430" /></span>}
+            <div class="destination-heading">
+              <div>{destination && <span>{destination.country[lang]}</span>}<h2>{destination?.title[lang] ?? items[0].categoryTitle}</h2></div>
+              <div class="destination-count">{labelCount(items.length)} <span aria-hidden="true">↗</span></div>
+            </div>
+          </a>;
+        })}
+      </div>
+    </section>)}
   </div> : <div class="topics">
     {Array.from(grouped, ([slug, items]) => <a class="topic" href={`${sectionUrl}${slug}/`}>
       <div class="topic-top"><h2>{items[0].categoryTitle}</h2><span aria-hidden="true">↗</span></div>
@@ -66,9 +88,13 @@ const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ?
 
 <style>
   .archive-header { display:flex; flex-wrap:wrap; align-items:baseline; gap:1rem 1.35rem; margin-bottom:2rem; }
-  .archive-header p,.destination-heading>div>span,.destination-count,.topic small { color:var(--muted); font-size:.8rem; }
+  .archive-header p,.destination-heading>div>span,.destination-count,.topic small,.country-header p { color:var(--muted); font-size:.8rem; }
   .archive-header p span { padding:0 .25em; }
-  .destinations { max-width:62rem; display:grid; grid-template-columns:1fr 1fr; gap:2rem 1.25rem; }
+  .country-groups { display:flex; flex-direction:column; gap:2.2rem; }
+  .country-group { max-width:62rem; }
+  .country-header { display:flex; align-items:baseline; gap:.75rem 1rem; margin-bottom:1rem; padding-bottom:.7rem; border-bottom:1px solid var(--line); }
+  .country-header h2 { margin:0; font-size:1.1rem; font-weight:700; letter-spacing:-.02em; }
+  .destinations { display:grid; grid-template-columns:1fr 1fr; gap:2rem 1.25rem; }
   .destination-photo { border-radius:9px; }
   .destination img { width:100%; height:auto; aspect-ratio:1.9; object-fit:cover; border-radius:9px; }
   .destination-heading { display:flex; align-items:center; justify-content:space-between; margin-top:.9rem; }
