@@ -19,7 +19,7 @@ bun run astro dev stop
 ## 内容维护
 
 - 中文原稿放在 `content/zh/docs/<分类>/<文章>.md` 或 `content/zh/travel/<目的地>/<文章>.md`。同目录的 `overview.md` 用于目的地介绍。文章前置字段支持 `title`、`titleEn`、`description` 和排序用的 `order`。
-- 在 `src/lib/articles.ts` 维护分类的中英文显示名称。本地文章图片放在 `public/media/articles/`，在正文中从 `/media/articles/` 引用。
+- 在 `src/lib/articles.ts` 维护分类的中英文显示名称。本地文章图片放在 `public/content/`，在正文中从 `/content/` 引用。
 - 项目资料和商店链接位于 `src/data/projects.json`，图标位于 `public/apps/`。赞助页及收款码分别位于 `src/pages/[lang]/sponsor/` 和 `public/sponsor/`。
 - `/` 根据浏览器语言进入 `/zh/` 或 `/en/`。手动选择的语言会保存到本地。旧版开发文档、游记和赞助链接也会跳转至对应内容。
 - 搜索索引随构建更新，打开搜索时才加载当前语言的索引。按 Ctrl+K 或 ⌘K 打开，用方向键选择条目，Enter 跳转，Esc 关闭。

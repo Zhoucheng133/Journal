@@ -13,21 +13,21 @@ order: 4
 
 金阁寺也和之前的清水寺一样开门见山
 
-![金阁寺1](/media/articles/travel/osaka/day4/assets/DSC_1827.webp)
+![金阁寺1](/content/travel/osaka/day4/assets/DSC_1827.webp)
 
 之后可以近距离看一下金阁寺，我本以为可以进去的，结果发现这是一个“只可远观”的建筑，但是据我查找的资料，这个金阁寺表面是货真价实的金子，可能也是为了保护起见不允许进入吧
 
-![金阁寺2](/media/articles/travel/osaka/day4/assets/DSC_1848.webp)
+![金阁寺2](/content/travel/osaka/day4/assets/DSC_1848.webp)
 
 金阁寺的楼顶是一只鸡，挺有意思的
 
-![金阁寺楼顶](/media/articles/travel/osaka/day4/assets/DSC_1844.webp)
+![金阁寺楼顶](/content/travel/osaka/day4/assets/DSC_1844.webp)
 
 下面便是一路上坡，旁边有很多奇奇怪怪的小景点，比如上厕所的地方……
 
 在不断上坡之后，直接走到了和金阁寺楼顶差不多的高度了
 
-![金阁寺2](/media/articles/travel/osaka/day4/assets/DSC_1852.webp)
+![金阁寺2](/content/travel/osaka/day4/assets/DSC_1852.webp)
 
 然后……就没有然后了……只能说除了金阁寺本身，着实没有什么可以介绍
 
@@ -35,15 +35,15 @@ order: 4
 
 不过排除这个歌曲，其实我觉得渡月桥的风景也是非常不错的，配合桥后面的绵绵山脉，真的非常漂亮
 
-![渡月桥1](/media/articles/travel/osaka/day4/assets/DSC_1865.webp)
+![渡月桥1](/content/travel/osaka/day4/assets/DSC_1865.webp)
 
 渡月桥下的河水真的非常清澈，毕竟这里非常接近水的源头
 
-![渡月桥2](/media/articles/travel/osaka/day4/assets/DSC_1873.webp)
+![渡月桥2](/content/travel/osaka/day4/assets/DSC_1873.webp)
 
 往河的上游走，可以看到有一片区域是可以划船的，不过是非常传统的手划船，感觉这种游船在国内已经非常少见了，感觉国内的游船就算不是电动的，大多数应该都是脚踩的
 
-![游船](/media/articles/travel/osaka/day4/assets/DSC_1883.webp)
+![游船](/content/travel/osaka/day4/assets/DSC_1883.webp)
 
 渡月桥不远处就是天龙寺，我去的是天龙寺的园林（我没有任何信仰）
 
@@ -52,15 +52,15 @@ order: 4
 天龙寺的园林算是日本比较经典的园林了，如果中国的传统园林是小桥流水，那么日式的园林就是铺一片白色石头  
 这些铺满的白色石头本质是用来模拟水面，虽然我觉得弄出一片水面也没那么复杂……但是总的来说还是美观的，而且一看就知道是日式庭院
 
-![天龙寺](/media/articles/travel/osaka/day4/assets/DSC_1884.webp)
+![天龙寺](/content/travel/osaka/day4/assets/DSC_1884.webp)
 
 但是在另一边，便是真正的天龙寺的庭院，看上去非常赞，而且我去的时候是10月份，庭院里的半黄的树更是很有感觉
 
-![天龙寺的庭院](/media/articles/travel/osaka/day4/assets/DSC_1891.webp)
+![天龙寺的庭院](/content/travel/osaka/day4/assets/DSC_1891.webp)
 
 这里的靠近湖边铺满的白色石头，造型上的确非常像是水波纹，和其背景搭配起来也挺有意思的
 
-![白色石头](/media/articles/travel/osaka/day4/assets/DSC_1896.webp)
+![白色石头](/content/travel/osaka/day4/assets/DSC_1896.webp)
 
 顺着道路往里走是一片园林，但是我感觉更像是一片植物园，不知道是不是后种的，如果是一直留存下来的，那么当时的住持还是挺有闲情逸致的，各种花种在一起
 
@@ -70,23 +70,23 @@ order: 4
 
 这种场景真的是拍照黑洞，非常暗而且很考验相机
 
-![竹林小径](/media/articles/travel/osaka/day4/assets/DSC_1917.webp)
+![竹林小径](/content/travel/osaka/day4/assets/DSC_1917.webp)
 
 路上有一个卖艺的，应该是日本的一个什么传统乐器，但是有一说一听起来有点幽森恐怖的感觉……
 
-![卖艺人](/media/articles/travel/osaka/day4/assets/DSC_1905.webp)
+![卖艺人](/content/travel/osaka/day4/assets/DSC_1905.webp)
 
 之后坐JR回到京都站，说来我都觉得神奇，关西这片地方居然是私有铁路占主导的，和东京完全相反，导致我在第四天才坐一次JR列车
 
 京都站属于京都比较现代化的建筑了，而且是半镂空的，不知道这边刮大风会不会在车站里面淋雨
 
-![京都站](/media/articles/travel/osaka/day4/assets/IMG_5623.webp)
+![京都站](/content/travel/osaka/day4/assets/IMG_5623.webp)
 
-![京都站内部](/media/articles/travel/osaka/day4/assets/DSC_1932.webp)
+![京都站内部](/content/travel/osaka/day4/assets/DSC_1932.webp)
 
 车站外面正对的就是京都塔，这个塔在我去的时候暂时还是京都的第一高建筑，在整个京都市区来看也是独树一帜的存在
 
-![京都塔](/media/articles/travel/osaka/day4/assets/DSC_1925.webp)
+![京都塔](/content/travel/osaka/day4/assets/DSC_1925.webp)
 
 由于现在还早，所以我临时决定去宇治市（没想到吧，是我临时决定去的）
 
@@ -95,44 +95,44 @@ order: 4
 
 宇治城区有一个宇治桥，这个桥边可以拍到非常不错的电车飞驰的景色
 
-![宇治桥](/media/articles/travel/osaka/day4/assets/DSC_1975.webp)
+![宇治桥](/content/travel/osaka/day4/assets/DSC_1975.webp)
 
 另外我在河边看到一个摄像头，不知道是谁想出来的在一个摄像头上放一个草帽，非常有趣
 
-![草帽](/media/articles/travel/osaka/day4/assets/DSC_1972.webp)
+![草帽](/content/travel/osaka/day4/assets/DSC_1972.webp)
 
 宇治桥也算是一个非常有名的地方，在动画里经常出现，我去的时候是三点多，好家伙已经有学生放学了，真的非常羡慕（图片是离开宇治的时候拍的，这些学生应该是有社团这类的）
 
-![学生放学](/media/articles/travel/osaka/day4/assets/IMG_5642.webp)
+![学生放学](/content/travel/osaka/day4/assets/IMG_5642.webp)
 
 宇治桥旁边是一个商业街，这条商业街理所当然卖的都是当地的特产——抹茶。  
 但是我们家没人喜欢泡茶，所以我就买了一些抹茶味的饼干和年糕，我个人觉得好吃还是蛮好吃的，就是太甜了，尤其是饼干，感觉应该是比较符合欧美人口味
 
-![商业街](/media/articles/travel/osaka/day4/assets/DSC_1986.webp)
+![商业街](/content/travel/osaka/day4/assets/DSC_1986.webp)
 
 接下来我前往宇治公园，这个公园里有很多当地人在这里遛狗，另外在动画《吹响吧上低音号》中久美子（女主）会在放学后在这里吹低音号，但是她吹低音号的那个凳子我没去成（我当时搞错了），那个地方还可以在地图上找到，就挺神奇的  
 图二中红线是我的步行路线
 
-![宇治公园](/media/articles/travel/osaka/day4/assets/DSC_1994.webp)
+![宇治公园](/content/travel/osaka/day4/assets/DSC_1994.webp)
 
-![地图](/media/articles/travel/osaka/day4/assets/地图.webp)
+![地图](/content/travel/osaka/day4/assets/地图.webp)
 
 顺着宇治公园的桥往里走就是宇治神社，感觉到了关西地区，哪里都是神社，当时因为太阳要下山了，这个神社就显得有一点阴森森的，当时我前面有一对母女，我用我的三流日语水平听好像母亲说：“害怕吗”（虽然我从来没有考过日语等级哈哈哈哈）
 
-![宇治公园](/media/articles/travel/osaka/day4/assets/DSC_2001.webp)
+![宇治公园](/content/travel/osaka/day4/assets/DSC_2001.webp)
 
 再往里走便是朝日山的登山口，这个山久美子也爬过，还是背着低音号爬的……这个山没有什么楼梯这类的，纯纯的土路走上去的，我爬到山顶人都快虚脱了（可能因为我不怎么运动），可能慢慢爬会好一些（甚至无暇拍照……）
 
 不过山顶的景色还是不错的，可以俯瞰整个宇治市，另外山顶真有一个和动画里一样的亭子
 
-![朝日山1](/media/articles/travel/osaka/day4/assets/DSC_2006.webp)
+![朝日山1](/content/travel/osaka/day4/assets/DSC_2006.webp)
 
-![朝日山2](/media/articles/travel/osaka/day4/assets/DSC_2003.webp)
+![朝日山2](/content/travel/osaka/day4/assets/DSC_2003.webp)
 
 下山之后来看看晚霞下的宇治市吧
 
-![晚霞](/media/articles/travel/osaka/day4/assets/DSC_2016.webp)
+![晚霞](/content/travel/osaka/day4/assets/DSC_2016.webp)
 
 我在回去的时候顺便看了看现在的京都动画工作室（京都动画第一工作室），这个工作室就在JR木幡站旁边（一出站就可以看到），门上的那幅画的背景就是宇治桥
 
-![京都动画](/media/articles/travel/osaka/day4/assets/IMG_5647.webp)
+![京都动画](/content/travel/osaka/day4/assets/IMG_5647.webp)

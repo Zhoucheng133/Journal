@@ -30,7 +30,7 @@ Use`Xcode`Open`macos/Runner.xcworkspace`
 
 Add Copy File
 
-<img src="/media/articles/dev/flutter/assets/macos_embed.png" />
+<img src="/content/dev/flutter/assets/macos_embed.png" />
 
 of which
 

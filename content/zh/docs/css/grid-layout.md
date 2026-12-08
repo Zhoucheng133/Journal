@@ -9,7 +9,7 @@ legacy: "/dev/css/3_grid布局"
 
 把外部的`Container`想象成一个网格，分割为长`x`，宽`y`的网格，然后根据所占长和宽来布置一个内容，譬如：
 
-<img src="/media/articles/dev/css/assets/grid1.webp" width="400px">
+<img src="/content/dev/css/assets/grid1.webp" width="400px">
 
 我们把外部的`Container`切分为长7宽5的网格，然后我们需要的是左上角4x3的内容，我们需要这样来设计：
 
@@ -62,7 +62,7 @@ legacy: "/dev/css/3_grid布局"
 
   使用这样的代码得到的便是一个没有内容的网格：
 
-  <img src="/media/articles/dev/css/assets/grid2.webp" width="400px">
+  <img src="/content/dev/css/assets/grid2.webp" width="400px">
 
   下面我们就可以在网格内创建`cell`了
 
@@ -86,7 +86,7 @@ legacy: "/dev/css/3_grid布局"
 
   这样我们就可以得到我们想要的位置和大小了：
 
-  <img src="/media/articles/dev/css/assets/grid3.webp" width="400px">
+  <img src="/content/dev/css/assets/grid3.webp" width="400px">
 
   另附：关于Grid网格布局（等距）设计页面，[点此跳转到Gitee](https://gitee.com/Ryan-zhou/grid-layout-gui)
 
@@ -94,7 +94,7 @@ legacy: "/dev/css/3_grid布局"
 
   可以用于替代`flex`布局，比如单独行：
 
-  <img src="/media/articles/dev/css/assets/grid4.webp"  width="400px">
+  <img src="/content/dev/css/assets/grid4.webp"  width="400px">
 
   其代码是这样的(`Container`)：
 

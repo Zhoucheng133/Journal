@@ -5,13 +5,13 @@ import sharp from 'sharp';
 import { articlePreview } from '../../../lib/article-image';
 
 export const getStaticPaths = (async () => {
-  const root = resolve('public/media/articles');
+  const root = resolve('public/content');
   const entries = await readdir(root, { recursive: true, withFileTypes: true });
   return entries.flatMap(entry => {
     if (!entry.isFile()) return [];
     const source = join(entry.parentPath, entry.name);
     const filename = relative(root, source).split(sep).join('/');
-    const url = '/media/articles/' + filename;
+    const url = '/content/' + filename;
     const preview = articlePreview(url);
     if (preview === url) return [];
     return [{ params: { file: preview.slice('/media/article-previews/'.length) }, props: { source } }];

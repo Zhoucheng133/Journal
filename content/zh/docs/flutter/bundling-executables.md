@@ -30,7 +30,7 @@ add_custom_command(
 
 添加复制文件
 
-<img src="/media/articles/dev/flutter/assets/macos_embed.png" />
+<img src="/content/dev/flutter/assets/macos_embed.png" />
 
 其中
 

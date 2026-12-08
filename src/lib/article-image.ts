@@ -1,7 +1,7 @@
 import { resolve, sep } from 'node:path';
 import sharp from 'sharp';
 
-const imagePrefix = '/media/articles/';
+const imagePrefix = '/content/';
 const previewPrefix = '/media/article-previews/';
 
 export function articlePreview(src: string): string {
@@ -11,7 +11,7 @@ export function articlePreview(src: string): string {
 
 /** Reserve the exact aspect ratio produced by the preview endpoint, including EXIF rotation. */
 export async function articlePreviewSize(src: string) {
-  const root = resolve('public', 'media', 'articles');
+  const root = resolve('public', 'content');
   const path = resolve(root, decodeURIComponent(src.slice(imagePrefix.length)));
   if (!path.startsWith(root + sep)) throw new Error('Invalid article image path');
   const { autoOrient } = await sharp(path).metadata();

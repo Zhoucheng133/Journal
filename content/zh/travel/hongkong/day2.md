@@ -8,132 +8,132 @@ order: 2
 
 去的时候天刚蒙蒙亮，当时就觉得我的晴天娃娃属性又发力了，天气看上去挺好的（后面打脸了）
 
-![星光大道1](/media/articles/travel/hongkong/day2/assets/DSC_0155.webp)
+![星光大道1](/content/travel/hongkong/day2/assets/DSC_0155.webp)
 
 星光大道是一个印有很多香港名人掌印的地方（不过有的名人也没有掌印），不过我对港剧这类的兴趣并不是很大，认识的名人感觉别说过半了，1/4都够呛  
 放一些非常知名的香港名人掌印（张学友和成龙）
 
-![张学友](/media/articles/travel/hongkong/day2/assets/DSC_0156.webp)
+![张学友](/content/travel/hongkong/day2/assets/DSC_0156.webp)
 
-![成龙](/media/articles/travel/hongkong/day2/assets/DSC_0170.webp)
+![成龙](/content/travel/hongkong/day2/assets/DSC_0170.webp)
 
 在星光大道的另一头是小猪麦兜，不知道各位有没有看过这个动画，我也是才知道这是一个香港的动画
 
-![小猪麦兜手印](/media/articles/travel/hongkong/day2/assets/DSC_3257.webp)  
+![小猪麦兜手印](/content/travel/hongkong/day2/assets/DSC_3257.webp)  
 (拍摄于2026年10月14日)
 
 甚至还有一个专门的小猪麦兜的雕像
 
-![小猪麦兜雕像](/media/articles/travel/hongkong/day2/assets/DSC_3264.webp)  
+![小猪麦兜雕像](/content/travel/hongkong/day2/assets/DSC_3264.webp)  
 (拍摄于2026年10月14日)
 
 小猪麦兜的另一边是李小龙的雕像，有很多欧美的游客在旁边模仿李小龙的姿势合影
 
-![李小龙雕像](/media/articles/travel/hongkong/day2/assets/DSC_3341.webp)  
+![李小龙雕像](/content/travel/hongkong/day2/assets/DSC_3341.webp)  
 (拍摄于2026年10月15日)
 
 这时候太阳升起了，按照道理应该是一个天气非常好的一天  
 这个角度可以看到香港极其夸张的建筑密度
 
-![日出](/media/articles/travel/hongkong/day2/assets/DSC_0159.webp)
+![日出](/content/travel/hongkong/day2/assets/DSC_0159.webp)
 
 香港岛上最引人注意的几栋建筑之一：中银大厦，这栋建筑也算是香港的地标建筑之一了，由贝聿铭设计。本次抵港的目的之一就是办中银香港的银行卡（顺带一提目的达成了）  
 另外在中银大厦前面有一个看上去有点头重脚轻的，有一个红色五角星的建筑是中国人民解放军驻香港部队大厦，这个也是我朋友告诉我的，我也是到这里的时候才知道
 
-![中银大厦](/media/articles/travel/hongkong/day2/assets/DSC_0175.webp)
+![中银大厦](/content/travel/hongkong/day2/assets/DSC_0175.webp)
 
 来一张维港“全家福”
 
-![全家福](/media/articles/travel/hongkong/day2/assets/DSC_0232.webp)
+![全家福](/content/travel/hongkong/day2/assets/DSC_0232.webp)
 
 其实星光大道的入口有一个“女神像”（但是我是逆着看的，所以最后才看到），下面写着香港电影。香港这么一点大的地方有那么多知名电影真的是全靠一群人才辈出的香港人。
 
-![女神像](/media/articles/travel/hongkong/day2/assets/DSC_0209.webp)
+![女神像](/content/travel/hongkong/day2/assets/DSC_0209.webp)
 
 在星光大道的旁边有一个2008年北京奥运会的火炬，香港曾经也是当时奥运会火炬的中转地，也是因此建了一个火炬作象征意义
 
-![火炬](/media/articles/travel/hongkong/day2/assets/DSC_0218.webp)
+![火炬](/content/travel/hongkong/day2/assets/DSC_0218.webp)
 
 再往旁边通向码头的路上有一个观景台，你可以走上去，但是风景其实和在下面看是差不多的，这里补充一个会展中心方向的照片（图中最高楼是中环广场）
 
-![会展中心](/media/articles/travel/hongkong/day2/assets/DSC_0226.webp)
+![会展中心](/content/travel/hongkong/day2/assets/DSC_0226.webp)
 
 码头边上有一个钟楼，这是尖沙咀钟楼，曾经是京九铁路的终点站（后来经过迁移和重建，目前理论上的京九铁路的终点在红磡站。随着香港西九龙站投入运营，京九铁路在香港内成为东铁线，失去了作为京九铁路的作用）
 
-![钟塔](/media/articles/travel/hongkong/day2/assets/DSC_0219.webp)
+![钟塔](/content/travel/hongkong/day2/assets/DSC_0219.webp)
 
 这里我要从码头坐船前往中环，乘坐的是天星小轮，这个轮渡非常便宜，上层也只需要5港币，而且班次非常多，有两艘船摆渡
 
-![天星小轮1](/media/articles/travel/hongkong/day2/assets/DSC_0252.webp)
+![天星小轮1](/content/travel/hongkong/day2/assets/DSC_0252.webp)
 
 这艘船能载客还是非常多的，但是因为我早上去坐的，包括我在内乘客感觉不到10个人……感觉客流不是很大
 
-![天星小轮2](/media/articles/travel/hongkong/day2/assets/DSC_0258.webp)
+![天星小轮2](/content/travel/hongkong/day2/assets/DSC_0258.webp)
 
 其实维多利亚港上航线非常的多，我乘坐的天星小轮只是其中之一，用于香港岛和九龙之间的摆渡，所以即便时间非常早，还是可以看到不少其他的客船
 
-![其他客船](/media/articles/travel/hongkong/day2/assets/DSC_0256.webp)
+![其他客船](/content/travel/hongkong/day2/assets/DSC_0256.webp)
 
 抵达中环可以看到天星小轮和环球贸易广场同框，环球贸易广场也是香港的第一高楼，其实还是挺意外的，香港的第一高楼在九龙而不是高楼云集的香港岛
 
-![环球贸易广场](/media/articles/travel/hongkong/day2/assets/DSC_0281.webp)
+![环球贸易广场](/content/travel/hongkong/day2/assets/DSC_0281.webp)
 
 从码头出来便可以看到中环的摩天轮，因为我之前有在大阪的Hep Five坐摩天轮恐高的经历，所以我这次没有坐。不过在这里可以用长焦拍到摩天轮和中银大厦同框
 
-![中环摩天轮](/media/articles/travel/hongkong/day2/assets/DSC_0292.webp)
+![中环摩天轮](/content/travel/hongkong/day2/assets/DSC_0292.webp)
 
 下一站我打算去那个经典的机位——坚尼地城去看看，刚好可以体验一下香港特色的叮叮车
 
-![叮叮车1](/media/articles/travel/hongkong/day2/assets/DSC_0296.webp)
+![叮叮车1](/content/travel/hongkong/day2/assets/DSC_0296.webp)
 
 说起来这个车真的非常有年代感，内部的装饰看得出来重新装修过但是仍然有一种岁月感  
 顺带一提，各位来的时候记得看车头上的写的终点站，我一开始以为所有的车都是一个目的地（坚尼地城），就直接上车了，没想到我坐的这个车不到坚尼地城……
 
-![叮叮车2](/media/articles/travel/hongkong/day2/assets/DSC_0298.webp)
+![叮叮车2](/content/travel/hongkong/day2/assets/DSC_0298.webp)
 
 我在一楼的驾驶室旁边看了一会，感觉操作挺简单的，我上我也行 😂（开玩笑）
 
-![叮叮车3](/media/articles/travel/hongkong/day2/assets/IMG_6177.webp)
+![叮叮车3](/content/travel/hongkong/day2/assets/IMG_6177.webp)
 
 不管怎么说，最后还是抵达了那个那个超级网红打卡地，在一个篮球场里，这里是在一个铁丝网后面，拍的还是有点吃力的  
 不过我是用的长焦镜头直接拍的，直接把铁丝网虚化了就假装不存在:>
 
-![坚尼地城](/media/articles/travel/hongkong/day2/assets/DSC_0348.webp)
+![坚尼地城](/content/travel/hongkong/day2/assets/DSC_0348.webp)
 
 还是得佩服第一个找到这个地方的人，这种犄角旮旯的地方都能被发现，并且最搞笑的是在这个机位的下面开了一家蜜雪冰城（我去的时候还没有开门）  
 
-![蜜雪冰城](/media/articles/travel/hongkong/day2/assets/IMG_6181.webp)
+![蜜雪冰城](/content/travel/hongkong/day2/assets/IMG_6181.webp)
 
 这时候天气还是转阴了，于是见好就收回宾馆歇息一下吃个饭
 
 因为众所周知，在香港，吃饭消费非常高，于是我就近选择了一家吉野家，毕竟在日本这可是穷人的天堂，感觉在香港应该也是平价的选择（我个人对吃的并不那么讲究）  
 虽然讲道理吉野家的价格没有贵到爆炸，但是着实谈不上便宜，比日本的吉野家明显更贵
 
-![吉野家1](/media/articles/travel/hongkong/day2/assets/IMG_6209.webp)
+![吉野家1](/content/travel/hongkong/day2/assets/IMG_6209.webp)
 
 不过我点了一份特价的牛肉饭套餐，花了大概40港币，不过这个套餐我得说道说道了……  
 简单点说就是非常奇特的组合，首先这个肉串居然涂了甜酱，吃起来怪怪的，然后牛肉饭配可乐也有点奇怪，不过这个牛肉饭倒是非常正常的，和日本的吉野家味道几乎一样
 
-![吉野家2](/media/articles/travel/hongkong/day2/assets/IMG_6211.webp)
+![吉野家2](/content/travel/hongkong/day2/assets/IMG_6211.webp)
 
 中午睡了一觉，下午开始有点飘雨了，感觉我出远门很少遇到下雨的天气，所以没办法就在九龙逛一逛
 
 香港九龙中轴线叫做弥敦道，这条路虽然从地图中看是一条主干道，但是实际上这条路非常窄，只有双向四车道，可能当时下小雨，不少人开车出行导致这条路更是堵上加堵  
 不过不得不说这条路上还是可以看到真正香港的富裕阶层，比如居然可以在这里看到迈凯轮（好吧有点激动，我头一次看到真的迈凯轮）
 
-![迈凯轮](/media/articles/travel/hongkong/day2/assets/IMG_6237.webp)
+![迈凯轮](/content/travel/hongkong/day2/assets/IMG_6237.webp)
 
 不得不说九龙这边的奢侈商场还是非常多，而且扎堆在一起（虽然与我无关，我只是下雨天无处可去的吃瓜群众）
 
 差不多到晚上我就去很多人推荐的旺记冰室，我当时去的有点早（晚饭6点开始），我去的时候还有人站在外面排队，不过我只站了几分钟就让吃晚饭的进店了  
 说真的看到菜单我都不知道点什么，于是我就直接点了第一页的那份套餐（叉烧日本滑蛋饭），其中有一份饮品，我看了前面都是奶茶，我觉得晚上喝奶茶睡不着就点了一份柚子茶
 
-![旺记冰室](/media/articles/travel/hongkong/day2/assets/IMG_6254.webp)
+![旺记冰室](/content/travel/hongkong/day2/assets/IMG_6254.webp)
 
 虽然这份套餐按照我在内地的消费标准明显是贵的，这样的套餐要50多人民币，但是对于我这种味蕾比较钝的人来说还是非常不错的，同样是炒饭我做不出来:<
 
 吃完刚好天黑，于是就可以来看看被很多机构认证为世界第一城市夜景的维多利亚的夜景吧！虽然天气不是很好，有点雾气，但是亲自来看还是很壮观的
 
-![维港夜景1](/media/articles/travel/hongkong/day2/assets/DSC_0376.webp)
+![维港夜景1](/content/travel/hongkong/day2/assets/DSC_0376.webp)
 
-![维港夜景2](/media/articles/travel/hongkong/day2/assets/DSC_0414.webp)
+![维港夜景2](/content/travel/hongkong/day2/assets/DSC_0414.webp)

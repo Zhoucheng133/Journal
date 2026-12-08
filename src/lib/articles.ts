@@ -60,7 +60,7 @@ async function entriesFor(lang: Lang) {
       country: destination?.country[lang],
       href: slug === 'overview' ? base : base + slug + '/',
       description: entry.data.description ?? summarize(body, title),
-      image: day?.cover ?? body.match(/!\[[^\]]*\]\((\/media\/articles\/[^)]+)\)/)?.[1],
+      image: day?.cover ?? body.match(/!\[[^\]]*\]\((\/content\/[^)]+)\)/)?.[1],
     };
   }).sort((a, b) => rank(a.category) - rank(b.category) || a.order - b.order || a.title.localeCompare(b.title, lang));
 }
