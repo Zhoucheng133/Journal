@@ -21,7 +21,7 @@ export const getStaticPaths = (async () => {
 export const GET: APIRoute = async ({ props }) => {
   const preview = await sharp(props.source)
     .autoOrient()
-    .resize({ width: 600, withoutEnlargement: true })
+    .resize({ height: 400, withoutEnlargement: true })
     .webp({ quality: 90 })
     .toBuffer();
   return new Response(new Uint8Array(preview), { headers: { 'Content-Type': 'image/webp' } });

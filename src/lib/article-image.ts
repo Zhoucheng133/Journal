@@ -15,6 +15,6 @@ export async function articlePreviewSize(src: string) {
   const path = resolve(root, decodeURIComponent(src.slice(imagePrefix.length)));
   if (!path.startsWith(root + sep)) throw new Error('Invalid article image path');
   const { autoOrient } = await sharp(path).metadata();
-  const width = Math.min(autoOrient.width, 600);
-  return { width, height: Math.round(autoOrient.height * width / autoOrient.width) };
+  const height = Math.min(autoOrient.height, 400);
+  return { width: Math.round(autoOrient.width * height / autoOrient.height), height };
 }
