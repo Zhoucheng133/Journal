@@ -11,7 +11,7 @@ import sentencepiece
 import yaml
 
 
-ROOT = Path(__file__).resolve().parents[1] / 'src/content/articles'
+ROOT = Path(__file__).resolve().parents[1] / 'content'
 HAN = re.compile(r'[\u3400-\u9fff]')
 # These Markdown tokens pass through verbatim, including complete link destinations.
 TOKENS = re.compile(r'(`[^`\n]+`|</?[A-Za-z][^>]*>|!?\[|\]\([^)]*\)|https?://\S+|\*\*|~~|\|)')
