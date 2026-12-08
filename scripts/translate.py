@@ -3,9 +3,9 @@
 Incrementally translate content/zh/**/*.md into content/en/**/*.md
 using an OpenAI-compatible LM Studio server.
 
-Default LM Studio settings are based on the supplied screenshot:
+Default LM Studio settings:
   Base URL: http://192.168.124.4:1234/v1
-  Model:    gemma-4-12b-it-qat
+  Model:    translategemma-4b-it
 
 Install:
   Python 3.10+
@@ -15,6 +15,7 @@ Run:
   python translate_docs.py
   python translate_docs.py --dry-run
   python translate_docs.py --force
+  python translate_docs.py --max-chunk-chars 2500
 """
 
 from __future__ import annotations
@@ -27,58 +28,106 @@ import sys
 import tempfile
 import time
 from pathlib import Path
-from typing import List, Optional
+from typing import Dict, List, Optional, Tuple
 
 import requests
 
 
 DEFAULT_BASE_URL = "http://192.168.124.4:1234/v1"
-DEFAULT_MODEL = "gemma-4-12b-it-qat"
+DEFAULT_MODEL = "translategemma-4b-it"
 DEFAULT_SOURCE = "content/zh"
 DEFAULT_TARGET = "content/en"
+DEFAULT_MAX_CHUNK_CHARS = 2500
 
-SYSTEM_PROMPT = """You are a professional Chinese-to-English translator specializing in
+FRONTMATTER_SYSTEM_PROMPT = """You are a professional Chinese-to-English translator specializing in
+technical software documentation metadata (YAML frontmatter).
+
+Translate human-readable Chinese string values (such as title, description, summary,
+subtitle, or labels) into natural, accurate, professional English.
+
+STRICT RULES:
+1. Return ONLY the YAML frontmatter block enclosed in --- delimiters. Do not add
+   explanations or Markdown code fences.
+2. Preserve all YAML keys, structure, indentation, booleans, numbers, dates, and
+   non-translatable fields (such as slug, layout, template, date, tags, or hash).
+3. If a translated string contains colons (": ") or special YAML characters, quote it
+   safely if needed so the YAML remains valid.
+4. Do not omit or invent keys.
+"""
+
+CHUNK_SYSTEM_PROMPT = """You are a professional Chinese-to-English translator specializing in
 technical software documentation.
 
-Translate the supplied Markdown document from Chinese into natural, accurate,
+Translate the supplied Markdown section from Chinese into natural, accurate,
 professional English.
 
 STRICT RULES:
-1. Return the complete translated Markdown document only. Do not add explanations,
-   introductions, summaries, or enclosing Markdown code fences.
-2. Preserve the YAML frontmatter delimiters (---), all YAML keys, data types,
-   nesting, and structure. Translate human-readable Chinese metadata values,
-   such as title and description, into English.
-3. Preserve Markdown structure: headings, paragraphs, lists, tables, blockquotes,
+1. Return ONLY the translated Markdown section. Do not add explanations,
+   introductions, summaries, or outer Markdown code fences.
+2. Preserve Markdown structure: headings, paragraphs, lists, tables, blockquotes,
    links, image references, reference definitions, and horizontal rules.
-4. Do not translate or alter fenced code blocks. Preserve their contents exactly,
-   including commands, code, configuration, filenames, identifiers, and comments.
-5. Preserve inline code, URLs, file paths, API names, product names, and technical
+3. Preserve all code block placeholders such as @@CODE_BLOCK_0@@ verbatim in their
+   original positions and on their own lines. Do not translate, alter, or remove them.
+4. Preserve inline code, URLs, file paths, API names, product names, and technical
    identifiers. Translate only surrounding natural-language text.
-6. Preserve HTML tags and attributes if present. Do not remove or rewrite them.
-7. Do not omit, summarize, expand, or invent content.
-8. Keep terminology consistent throughout the document.
-9. Do not add a `hash` field. The calling script manages that field.
-10. The output must remain valid Markdown with valid YAML frontmatter.
+5. Preserve HTML tags and attributes if present. Do not remove or rewrite them.
+6. Do not omit, summarize, expand, or invent content.
+7. Keep terminology consistent.
 
 If a sentence is already in English, keep it unless a small change is necessary
 for grammatical consistency. If a passage is ambiguous, translate conservatively.
 """
 
 
-def sha256_text(text: str) -> str:
-    # Hash the exact source file bytes, not normalized text.
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
 
 def read_text(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
 
+def normalize_frontmatter_delimiters(text: str) -> str:
+    """
+    Trim leading blank lines and restore a missing opening '---' delimiter when
+    the document starts with YAML key-value lines followed by a closing '---'.
+    """
+    s = text.lstrip("\r\n")
+    if not re.match(r"\A---[ \t]*(?:\r?\n|\Z)", s):
+        lines = s.splitlines(keepends=True)
+        for i, line in enumerate(lines[1:], start=1):
+            if re.match(r"^---[ \t]*(?:\r?\n|\Z)", line):
+                header_part = "".join(lines[:i])
+                if ":" in header_part and not header_part.lstrip().startswith(("#", "```", "~~~")):
+                    return "---\n" + s
+                break
+    return s
+
+
+def split_frontmatter_and_body(text: str) -> Optional[Tuple[str, str]]:
+    """
+    Split text into (frontmatter_inner_content, body_after_closing_delimiter).
+    Returns None if no valid frontmatter delimiters exist.
+    """
+    match = re.match(
+        r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)(.*)\Z",
+        text,
+        re.S,
+    )
+    if match:
+        return match.group(1), match.group(2)
+
+    empty_match = re.match(r"\A---[ \t]*\r?\n---[ \t]*(?:\r?\n|\Z)(.*)\Z", text, re.S)
+    if empty_match:
+        return "", empty_match.group(1)
+
+    return None
+
+
 def get_frontmatter(text: str) -> Optional[str]:
     """Return frontmatter content (without delimiters), or None."""
-    match = re.match(r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", text, re.S)
-    return match.group(1) if match else None
+    parts = split_frontmatter_and_body(text)
+    return parts[0] if parts is not None else None
 
 
 def get_stored_hash(text: str) -> Optional[str]:
@@ -116,13 +165,19 @@ def set_frontmatter_hash(text: str, source_hash: str) -> str:
     return opening + frontmatter + closing + text[match.end():]
 
 
-def extract_fenced_code_blocks(text: str) -> List[str]:
-    """Extract fenced code blocks, including delimiters, for preservation checks."""
+def mask_fenced_code_blocks(text: str) -> Tuple[str, Dict[str, str]]:
+    """
+    Replace fenced code blocks with @@CODE_BLOCK_N@@ placeholders so the model
+    cannot alter code, comments, or fence markers.
+    """
     lines = text.splitlines(keepends=True)
-    blocks: list[str] = []
-    current: list[str] = []
-    fence_char = None
+    masked_parts: List[str] = []
+    placeholders: Dict[str, str] = {}
+
+    current: List[str] = []
+    fence_char: Optional[str] = None
     fence_len = 0
+    block_index = 0
 
     for line in lines:
         stripped = line.lstrip()
@@ -134,28 +189,167 @@ def extract_fenced_code_blocks(text: str) -> List[str]:
                 fence_char = token[0]
                 fence_len = len(token)
                 current = [line]
+            else:
+                masked_parts.append(line)
         else:
             current.append(line)
             close = re.match(r"(`{3,}|~{3,})[ \t]*$", stripped.rstrip("\r\n"))
             if close and close.group(1)[0] == fence_char and len(close.group(1)) >= fence_len:
-                blocks.append("".join(current))
+                token_key = f"@@CODE_BLOCK_{block_index}@@"
+                block_index += 1
+                placeholders[token_key] = "".join(current)
+                line_ending = "\r\n" if line.endswith("\r\n") else ("\n" if line.endswith("\n") else "")
+                masked_parts.append(token_key + line_ending)
                 current = []
                 fence_char = None
                 fence_len = 0
 
     if fence_char is not None:
-        # An unclosed fence in the source is unusual; preserve it as a block
-        # so the comparison still catches accidental changes.
-        blocks.append("".join(current))
+        token_key = f"@@CODE_BLOCK_{block_index}@@"
+        placeholders[token_key] = "".join(current)
+        masked_parts.append(token_key)
 
-    return blocks
+    return "".join(masked_parts), placeholders
+
+
+def restore_fenced_code_blocks(text: str, placeholders: Dict[str, str]) -> str:
+    """Restore @@CODE_BLOCK_N@@ placeholders and verify none were lost or duplicated."""
+    if not placeholders:
+        return text
+
+    restored = text
+    for token_key, original_block in placeholders.items():
+        count = restored.count(token_key)
+        if count == 0:
+            raise ValueError(f"Missing code block placeholder in translated output: {token_key}")
+        if count > 1:
+            raise ValueError(f"Duplicate code block placeholder in translated output: {token_key}")
+        restored = restored.replace(token_key, original_block, 1)
+
+    leftover = re.findall(r"@@CODE_BLOCK_\d+@@", restored)
+    if leftover:
+        raise ValueError(f"Unexpected code block placeholders in output: {leftover}")
+
+    return restored
+
+
+def strip_outer_markdown_fence(text: str) -> str:
+    """If the model wrapped the output in ```markdown / ```yaml ... ```, unwrap it."""
+    stripped = text.strip()
+    match = re.match(r"\A```(?:markdown|md|yaml|yml)?[ \t]*\r?\n(.*?)\r?\n```[ \t]*\Z", stripped, re.S)
+    return match.group(1).strip() if match else stripped
+
+
+def extract_document_if_tagged(text: str) -> str:
+    """Extract content inside <document>...</document> only when both tags are present."""
+    if "<document>" in text and "</document>" in text:
+        return text.split("<document>", 1)[1].split("</document>", 1)[0].strip()
+    return text.strip()
+
+
+def split_into_sections_by_headings(body: str) -> List[str]:
+    """Split Markdown body at heading lines (# through ######) while preserving headings."""
+    if not body.strip():
+        return []
+
+    lines = body.splitlines(keepends=True)
+    sections: List[str] = []
+    current: List[str] = []
+
+    for line in lines:
+        if re.match(r"^#{1,6}[ \t]+", line) and current and "".join(current).strip():
+            sections.append("".join(current))
+            current = [line]
+        else:
+            current.append(line)
+
+    if current and "".join(current).strip():
+        sections.append("".join(current))
+
+    return sections
+
+
+def split_long_block_by_paragraphs(block: str, max_chars: int) -> List[str]:
+    """Split a block exceeding max_chars by blank-line paragraphs, then by lines if needed."""
+    if len(block) <= max_chars:
+        return [block]
+
+    paragraphs = re.split(r"(\r?\n(?:[ \t]*\r?\n)+)", block)
+    merged_units: List[str] = []
+    for i in range(0, len(paragraphs), 2):
+        para = paragraphs[i]
+        sep = paragraphs[i + 1] if i + 1 < len(paragraphs) else ""
+        merged_units.append(para + sep)
+
+    chunks: List[str] = []
+    current = ""
+
+    for unit in merged_units:
+        if not unit.strip():
+            if current:
+                current += unit
+            continue
+
+        if len(unit) > max_chars:
+            if current.strip():
+                chunks.append(current)
+                current = ""
+            # Fallback: split oversized single paragraph by lines
+            line_acc = ""
+            for line in unit.splitlines(keepends=True):
+                if len(line_acc) + len(line) > max_chars and line_acc.strip():
+                    chunks.append(line_acc)
+                    line_acc = line
+                else:
+                    line_acc += line
+            if line_acc.strip():
+                current = line_acc
+            continue
+
+        if len(current) + len(unit) > max_chars and current.strip():
+            chunks.append(current)
+            current = unit
+        else:
+            current += unit
+
+    if current.strip():
+        chunks.append(current)
+
+    return chunks
+
+
+def build_translation_chunks(body: str, max_chars: int) -> List[str]:
+    """Build translation chunks by headings first, then by paragraphs up to max_chars."""
+    sections = split_into_sections_by_headings(body)
+    chunks: List[str] = []
+
+    for section in sections:
+        if len(section) <= max_chars:
+            chunks.append(section)
+        else:
+            # Keep heading attached to the first sub-chunk when splitting a long section
+            lines = section.splitlines(keepends=True)
+            if lines and re.match(r"^#{1,6}[ \t]+", lines[0]):
+                heading_line = lines[0]
+                rest = "".join(lines[1:])
+                sub_chunks = split_long_block_by_paragraphs(rest, max_chars - len(heading_line))
+                if sub_chunks:
+                    sub_chunks[0] = heading_line + sub_chunks[0]
+                    chunks.extend(sub_chunks)
+                else:
+                    chunks.append(heading_line)
+            else:
+                chunks.extend(split_long_block_by_paragraphs(section, max_chars))
+
+    return chunks
 
 
 def call_lm_studio(
     session: requests.Session,
     base_url: str,
     model: str,
-    source_text: str,
+    system_prompt: str,
+    user_content: str,
     timeout: int,
     max_retries: int,
 ) -> str:
@@ -163,23 +357,14 @@ def call_lm_studio(
     payload = {
         "model": model,
         "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {
-                "role": "user",
-                "content": (
-                    "Translate the following complete Markdown document from "
-                    "Chinese to English. Return only the translated document.\n\n"
-                    "<document>\n"
-                    + source_text
-                    + "\n</document>"
-                ),
-            },
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_content},
         ],
         "temperature": 0.1,
         "stream": False,
     }
 
-    last_error = None
+    last_error: Optional[Exception] = None
     for attempt in range(max_retries + 1):
         try:
             response = session.post(url, json=payload, timeout=timeout)
@@ -199,9 +384,74 @@ def call_lm_studio(
     raise RuntimeError(f"LM Studio request failed after retries: {last_error}")
 
 
+def translate_frontmatter_block(
+    frontmatter_inner: str,
+    session: requests.Session,
+    args: argparse.Namespace,
+) -> str:
+    if not frontmatter_inner.strip():
+        return "---\n---"
+
+    raw = call_lm_studio(
+        session=session,
+        base_url=args.base_url,
+        model=args.model,
+        system_prompt=FRONTMATTER_SYSTEM_PROMPT,
+        user_content=(
+            "Translate the Chinese metadata values in this YAML frontmatter to English.\n\n"
+            "<document>\n"
+            f"---\n{frontmatter_inner}\n---"
+            "\n</document>"
+        ),
+        timeout=args.timeout,
+        max_retries=args.retries,
+    )
+    cleaned = extract_document_if_tagged(raw)
+    cleaned = strip_outer_markdown_fence(cleaned)
+    normalized = normalize_frontmatter_delimiters(cleaned)
+    if get_frontmatter(normalized) is None:
+        preview = "\n".join(normalized.splitlines()[:20])
+        raise ValueError(
+            "Translated frontmatter is missing or malformed.\n"
+            f"Preview:\n{preview}"
+        )
+    return normalized
+
+
+def translate_markdown_chunk(
+    chunk_text: str,
+    chunk_idx: int,
+    total_chunks: int,
+    session: requests.Session,
+    args: argparse.Namespace,
+) -> str:
+    masked_chunk, placeholders = mask_fenced_code_blocks(chunk_text)
+    if not masked_chunk.strip():
+        return chunk_text
+
+    raw = call_lm_studio(
+        session=session,
+        base_url=args.base_url,
+        model=args.model,
+        system_prompt=CHUNK_SYSTEM_PROMPT,
+        user_content=(
+            f"Translate section {chunk_idx}/{total_chunks} from Chinese to English. "
+            "Return only the translated section.\n\n"
+            "<document>\n"
+            + masked_chunk
+            + "\n</document>"
+        ),
+        timeout=args.timeout,
+        max_retries=args.retries,
+    )
+    cleaned = extract_document_if_tagged(raw)
+    cleaned = strip_outer_markdown_fence(cleaned)
+    return restore_fenced_code_blocks(cleaned, placeholders)
+
+
 def atomic_write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp_name = None
+    temp_name: Optional[str] = None
     try:
         with tempfile.NamedTemporaryFile(
             mode="w",
@@ -229,10 +479,12 @@ def translate_one(
     session: requests.Session,
     args: argparse.Namespace,
 ) -> str:
-    source_text = read_text(source_path)
-    current_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
+    source_bytes = source_path.read_bytes()
+    source_text = source_bytes.decode("utf-8")
+    current_hash = sha256_bytes(source_bytes)
 
-    if get_frontmatter(source_text) is None:
+    split_fm = split_frontmatter_and_body(source_text)
+    if split_fm is None:
         raise ValueError("Source Markdown has no valid YAML frontmatter")
 
     target_existed = target_path.exists()
@@ -244,29 +496,49 @@ def translate_one(
     if args.dry_run:
         return "would_translate"
 
-    print(f"    Calling LM Studio for {source_path.relative_to(source_root)}")
-    translated = call_lm_studio(
-        session=session,
-        base_url=args.base_url,
-        model=args.model,
-        source_text=source_text,
-        timeout=args.timeout,
-        max_retries=args.retries,
+    fm_inner, body_text = split_fm
+    rel_name = source_path.relative_to(source_root)
+    chunks = build_translation_chunks(body_text, args.max_chunk_chars)
+
+    print(
+        f"    Calling LM Studio for {rel_name} "
+        f"(frontmatter + {len(chunks)} section chunk(s))"
+    )
+    translated_fm_doc = translate_frontmatter_block(fm_inner, session, args)
+
+    translated_chunks: List[str] = []
+    for idx, chunk in enumerate(chunks, start=1):
+        print(f"      Chunk {idx}/{len(chunks)} ({len(chunk)} chars)...")
+        translated_chunk = translate_markdown_chunk(
+            chunk_text=chunk,
+            chunk_idx=idx,
+            total_chunks=len(chunks),
+            session=session,
+            args=args,
+        )
+        translated_chunks.append(translated_chunk.strip())
+
+    joined_body = "\n\n".join(part for part in translated_chunks if part)
+    fm_match = re.match(r"\A(---[ \t]*\r?\n)(.*?)(\r?\n---[ \t]*)", translated_fm_doc, re.S)
+    if not fm_match:
+        raise ValueError("Translated frontmatter header/footer mismatch")
+
+    assembled = (
+        fm_match.group(1)
+        + fm_match.group(2)
+        + fm_match.group(3)
+        + ("\n\n" + joined_body if joined_body else "\n")
     )
 
-    # Basic output validation before touching the target file.
-    if get_frontmatter(translated) is None:
-        raise ValueError("Model output has missing or malformed YAML frontmatter")
-
-    source_blocks = extract_fenced_code_blocks(source_text)
-    translated_blocks = extract_fenced_code_blocks(translated)
-    if source_blocks != translated_blocks:
+    if get_frontmatter(assembled) is None:
+        preview = "\n".join(assembled.splitlines()[:20])
         raise ValueError(
-            "Fenced code blocks changed during translation; target was not written"
+            "Translated document has missing or malformed YAML frontmatter.\n"
+            f"Preview:\n{preview}"
         )
 
-    translated = set_frontmatter_hash(translated, current_hash)
-    atomic_write(target_path, translated)
+    final_text = set_frontmatter_hash(assembled, current_hash)
+    atomic_write(target_path, final_text)
     return "updated" if target_existed else "created"
 
 
@@ -280,6 +552,12 @@ def main() -> int:
     parser.add_argument("--model", default=DEFAULT_MODEL, help="LM Studio model identifier")
     parser.add_argument("--timeout", type=int, default=600, help="Request timeout in seconds")
     parser.add_argument("--retries", type=int, default=2, help="Retries after API failures")
+    parser.add_argument(
+        "--max-chunk-chars",
+        type=int,
+        default=DEFAULT_MAX_CHUNK_CHARS,
+        help="Target maximum character length per translated section chunk",
+    )
     parser.add_argument("--force", action="store_true", help="Translate all files, ignoring stored hashes")
     parser.add_argument("--dry-run", action="store_true", help="Only report what would be translated")
     args = parser.parse_args()
@@ -307,41 +585,38 @@ def main() -> int:
     }
     failures: list[tuple[str, str]] = []
 
-    session = requests.Session()
-    session.headers.update({"Content-Type": "application/json"})
-
-    # Check that the configured server/model is reachable before processing.
-    try:
-        response = session.get(args.base_url.rstrip("/") + "/models", timeout=10)
-        response.raise_for_status()
-        print(f"LM Studio API reachable: {args.base_url}")
-        print(f"Model configured: {args.model}")
-    except Exception as exc:
-        print(
-            f"WARNING: Could not verify LM Studio API at {args.base_url}: {exc}\n"
-            "The script will still attempt requests when needed.",
-            file=sys.stderr,
-        )
-
-    for index, source_path in enumerate(files, start=1):
-        relative_path = source_path.relative_to(source_root)
-        target_path = target_root / relative_path
-        print(f"[{index}/{len(files)}] {relative_path}")
-
+    with requests.Session() as session:
         try:
-            status = translate_one(
-                source_path=source_path,
-                target_path=target_path,
-                source_root=source_root,
-                session=session,
-                args=args,
-            )
-            counts[status] += 1
-            print(f"    {status}")
+            response = session.get(args.base_url.rstrip("/") + "/models", timeout=10)
+            response.raise_for_status()
+            print(f"LM Studio API reachable: {args.base_url}")
+            print(f"Model configured: {args.model}")
         except Exception as exc:
-            counts["failed"] += 1
-            failures.append((str(relative_path), str(exc)))
-            print(f"    FAILED: {exc}", file=sys.stderr)
+            print(
+                f"WARNING: Could not verify LM Studio API at {args.base_url}: {exc}\n"
+                "The script will still attempt requests when needed.",
+                file=sys.stderr,
+            )
+
+        for index, source_path in enumerate(files, start=1):
+            relative_path = source_path.relative_to(source_root)
+            target_path = target_root / relative_path
+            print(f"[{index}/{len(files)}] {relative_path}")
+
+            try:
+                status = translate_one(
+                    source_path=source_path,
+                    target_path=target_path,
+                    source_root=source_root,
+                    session=session,
+                    args=args,
+                )
+                counts[status] += 1
+                print(f"    {status}")
+            except Exception as exc:
+                counts["failed"] += 1
+                failures.append((str(relative_path), str(exc)))
+                print(f"    FAILED: {exc}", file=sys.stderr)
 
     print("\n========== Translation Summary ==========")
     print(f"Source documents:       {len(files)}")
