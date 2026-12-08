@@ -5,7 +5,7 @@ using an OpenAI-compatible LM Studio server.
 
 Default LM Studio settings:
   Base URL: http://192.168.124.4:1234/v1
-  Model:    translategemma-4b-it
+  Model:    index-translate-9b
 
 Install:
   Python 3.10+
@@ -34,7 +34,7 @@ import requests
 
 
 DEFAULT_BASE_URL = "http://192.168.124.4:1234/v1"
-DEFAULT_MODEL = "translategemma-4b-it"
+DEFAULT_MODEL = "index-translate-9b"
 DEFAULT_SOURCE = "content/zh"
 DEFAULT_TARGET = "content/en"
 DEFAULT_MAX_CHUNK_CHARS = 2500
