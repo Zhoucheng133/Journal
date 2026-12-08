@@ -80,6 +80,71 @@ const Content = rendered?.Content;
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
   });
 
+  const copyLabels = document.documentElement.lang.startsWith('zh')
+    ? { copy: '复制代码', copied: '已复制', failed: '复制失败', text: '复制' }
+    : { copy: 'Copy code', copied: 'Copied', failed: 'Copy failed', text: 'Copy' };
+  const copyIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+  const checkIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>';
+  const copyStatus = document.createElement('span');
+  copyStatus.className = 'article-copy-status';
+  copyStatus.setAttribute('role', 'status');
+  copyStatus.setAttribute('aria-live', 'polite');
+  document.body.append(copyStatus);
+
+  async function copyText(text: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.readOnly = true;
+      area.style.position = 'fixed';
+      area.style.top = '0';
+      area.style.opacity = '0';
+      document.body.append(area);
+      area.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch {}
+      area.remove();
+      return ok;
+    }
+  }
+
+  const setCopyButton = (button: HTMLButtonElement, icon: string, text: string, state: boolean) => {
+    button.innerHTML = icon + '<span>' + text + '</span>';
+    button.classList.toggle('is-copied', state);
+  };
+
+  for (const pre of document.querySelectorAll<HTMLElement>('.article-prose pre')) {
+    if (pre.parentElement?.classList.contains('code-block')) continue;
+    const wrapper = document.createElement('div');
+    wrapper.className = 'code-block';
+    pre.before(wrapper);
+    wrapper.append(pre);
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'code-copy';
+    button.setAttribute('aria-label', copyLabels.copy);
+    setCopyButton(button, copyIcon, copyLabels.text, false);
+    wrapper.append(button);
+
+    let timer: number | undefined;
+    button.addEventListener('click', async () => {
+      const text = pre.querySelector('code')?.textContent ?? pre.textContent ?? '';
+      const ok = await copyText(text);
+      window.clearTimeout(timer);
+      setCopyButton(button, ok ? checkIcon : copyIcon, ok ? copyLabels.copied : copyLabels.failed, ok);
+      button.setAttribute('aria-label', ok ? copyLabels.copied : copyLabels.failed);
+      copyStatus.textContent = ok ? copyLabels.copied : copyLabels.failed;
+      timer = window.setTimeout(() => {
+        setCopyButton(button, copyIcon, copyLabels.text, false);
+        button.setAttribute('aria-label', copyLabels.copy);
+      }, 1800);
+    });
+  }
+
   const MIN_SKELETON = 320;
   const startedAt = performance.now();
   for (const image of document.querySelectorAll<HTMLImageElement>('.article-image-frame > img')) {
