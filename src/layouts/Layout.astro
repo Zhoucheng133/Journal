@@ -44,7 +44,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <a class="skip" href="#main">{zh ? '跳至正文' : 'Skip to content'}</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href={sectionHref('home')} class="brand" draggable="false"><img draggable="false" alt="" src="/journal/mark.svg" width="32" height="32" />ZhouC<span class="brand-suffix">.log</span></a>
+      <a href={sectionHref('home')} class="brand" draggable="false"><img draggable="false" alt="" src="/journal/mark.svg" width="32" height="32" />ZhouC's<span class="brand-suffix ml-1"> Journal</span></a>
       <nav id="site-nav" class="site-nav" aria-label={zh ? '主导航' : 'Main navigation'}>
         {nav.map(item => <a href={sectionHref(item.id)} aria-current={active === item.id ? 'page' : undefined}>{item[lang]}</a>)}
       </nav>
@@ -59,7 +59,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <div class="menu-backdrop" aria-hidden="true"></div>
   <main class="page-shell" id="main"><slot/></main>
   <footer class="site-footer">
-    <a class="footer-brand" href={sectionHref('home')} draggable="false"><img draggable="false" src="/journal/mark.svg" width="23" height="23" alt=""/> ZhouC.log</a>
+    <a class="footer-brand" href={sectionHref('home')} draggable="false"><img draggable="false" src="/journal/mark.svg" width="23" height="23" alt=""/> ZhouC's Journal</a>
     <span>© {new Date().getFullYear()} ZhouC</span>
     {icpFilingNumber && <a class="footer-filing" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{icpFilingNumber}</a>}
     <a class="footer-link" href={github} target="_blank" rel="me noopener noreferrer">GitHub <Icon name="diagonal" size={13}/></a>
