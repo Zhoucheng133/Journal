@@ -65,7 +65,7 @@ const platformIcons = {
         {projectCategories.map(category => {
           const items = projects.filter(project => project.category === category);
           return <details id={`cat-${category}`} class="group" data-category={category} open={category !== 'deprecated'}>
-            <summary><h2>{labels[category]}</h2><span class="group-count">{items.length}</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+            <summary><h2>{labels[category]}</h2><span class="group-count">{items.length}</span><svg class="chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg></summary>
             <div class="entries">
               {items.map(project => (
                 <article id={`project-${project.id}`} class="entry" data-platforms={project.platform.join(' ')}
@@ -198,8 +198,11 @@ const platformIcons = {
     if (!category) return;
     const target = id === category.group.id ? category.group : category.cards.find(card => card.id === id)!;
     if (!target.isConnected || target.closest('[inert]')) await resetFilters();
+    // Resolve card anchors against the expanded layout before scrolling.
+    if (target !== category.group) category.group.setAttribute('data-reveal-card', '');
     category.group.open = true;
     target.scrollIntoView({ block: 'start' });
+    category.group.removeAttribute('data-reveal-card');
   }
 
   filterBar.hidden = false;
@@ -257,8 +260,23 @@ const platformIcons = {
   .group > summary { display:flex; gap:.65rem; align-items:baseline; list-style:none; margin:0 0 1rem; }
   .group > summary::-webkit-details-marker { display:none; }
   .group h2,.empty h2 { margin:0; font-size:1.45rem; line-height:1.2; font-weight:650; letter-spacing:-.035em; }
-  .chevron { margin-left:auto; font-size:1.2rem; color:var(--muted); transform:rotate(-90deg); }
+  .chevron { margin-left:auto; align-self:center; color:var(--muted); transform:rotate(-90deg); }
   .group[open] .chevron { transform:none; }
+  @media (prefers-reduced-motion:no-preference) {
+    .chevron { transition:transform 220ms ease; }
+    @supports selector(details::details-content) and (transition-behavior:allow-discrete) {
+      .group::details-content {
+        display:grid;
+        grid-template-rows:0fr;
+        overflow:clip;
+        opacity:0;
+        transition:grid-template-rows 220ms ease, opacity 180ms ease, content-visibility 220ms allow-discrete;
+      }
+      .group[open]::details-content { grid-template-rows:1fr; opacity:1; }
+      .group[data-reveal-card]::details-content { transition:none; }
+      .group > .entries { min-height:0; }
+    }
+  }
   .entries { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(15.8rem,100%),1fr)); gap:.8rem; }
   .entry { height:19rem; padding:1.25rem; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:.65rem; min-width:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; scroll-margin-top:5rem; overflow-wrap:anywhere; }
   .entry-body { min-height:0; overflow:auto; scrollbar-width:thin; }
