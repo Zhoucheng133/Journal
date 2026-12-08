@@ -47,7 +47,7 @@ export const travelDestinations: TravelDestination[] = [
       {
         slug: 'day1',
         title: { zh: '第1天 · 横琴口岸到澳门街头', en: 'Day 1 · From Hengqin to the streets of Macao' },
-        cover: '/content/travel/macao/day1/assets/IMG_6403.webp',
+        cover: '/content/travel/macao/day1/assets/DSC_0706.webp',
       },
     ],
   },
@@ -65,22 +65,22 @@ export const travelDestinations: TravelDestination[] = [
       {
         slug: 'day2',
         title: { zh: '第2天 · 在东京街头漫步', en: 'Day 2 · Wandering through Tokyo' },
-        cover: '/content/travel/tokyo/day2/assets/IMG_2034.webp',
+        cover: '/content/travel/tokyo/day2/assets/DSC08054.webp',
       },
       {
         slug: 'day3',
         title: { zh: '第3天 · 河口湖与富士山', en: 'Day 3 · Lake Kawaguchi and Mount Fuji' },
-        cover: '/content/travel/tokyo/day3/assets/IMG_2112.webp',
+        cover: '/content/travel/tokyo/day3/assets/DSC08221.webp',
       },
       {
         slug: 'day4',
         title: { zh: '第4天 · 前往镰仓', en: 'Day 4 · A day in Kamakura' },
-        cover: '/content/travel/tokyo/day4/assets/IMG_2188.webp',
+        cover: '/content/travel/tokyo/day4/assets/DSC08298.webp',
       },
       {
         slug: 'day5',
         title: { zh: '第5天 · 晴空塔下的散步', en: 'Day 5 · A walk beneath Tokyo Skytree' },
-        cover: '/content/travel/tokyo/day5/assets/DSC08435.webp',
+        cover: '/content/travel/tokyo/day5/assets/DSC08454.webp',
       },
     ],
   },
@@ -97,8 +97,8 @@ export const travelDestinations: TravelDestination[] = [
       },
       {
         slug: 'day2',
-        title: { zh: '第2天 · 大阪城的一天', en: 'Day 2 · A day in Osaka' },
-        cover: '/content/travel/osaka/day2/assets/IMG_5448.webp',
+        title: { zh: '第2天 · 大阪的一天', en: 'Day 2 · A day in Osaka' },
+        cover: '/content/travel/osaka/day2/assets/DSC_1246.webp',
       },
       {
         slug: 'day3',
@@ -113,7 +113,7 @@ export const travelDestinations: TravelDestination[] = [
       {
         slug: 'day5',
         title: { zh: '第5天 · 奈良与大阪', en: 'Day 5 · Nara and Osaka' },
-        cover: '/content/travel/osaka/day5/assets/IMG_5677.webp',
+        cover: '/content/travel/osaka/day5/assets/DSC_2192.webp',
       },
     ],
   },
