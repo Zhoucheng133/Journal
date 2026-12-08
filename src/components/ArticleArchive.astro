@@ -2,6 +2,7 @@
 import type { Article, Lang, Section } from '../lib/articles';
 import '../styles/articles.css';
 import { articlePreview } from '../lib/article-image';
+import { getTravelDestination } from '../data/travel';
 
 interface Props {
   lang: Lang;
@@ -20,14 +21,7 @@ for (const article of articles) {
   if (!grouped.has(article.category)) grouped.set(article.category, []);
   grouped.get(article.category)!.push(article);
 }
-const categoryCovers: Record<string, string> = {
-  hongkong: 'hongkong/day3/assets/DSC_3310.webp',
-  macao: 'macao/day1/assets/DSC_0710.webp',
-  osaka: 'osaka/day3/assets/DSC_1475.webp',
-  tokyo: 'tokyo/day3/assets/DSC08171.webp',
-};
 const labelCount = (count: number) => zh ? `${count} 篇` : `${count} ${count === 1 ? 'entry' : 'entries'}`;
-const countries: Record<string,string> = { hongkong: zh ? '中国' : 'China', macao: zh ? '中国' : 'China', osaka: zh ? '日本' : 'Japan', tokyo: zh ? '日本' : 'Japan' };
 const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ? '个分类' : 'categories');
 ---
 <div class="article-page archive">
@@ -41,11 +35,12 @@ const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ?
   </header>
   {!category && (travel ? <div class="destinations">
     {Array.from(grouped, ([slug, items]) => {
-      const image = categoryCovers[slug] ? `/media/articles/travel/${categoryCovers[slug]}` : items[0].image;
+      const destination = getTravelDestination(slug);
+      const image = destination?.cover ?? destination?.days[0]?.cover ?? items[0].image;
       return <a href={`${sectionUrl}${slug}/`} class="destination" draggable="false">
         {image && <span class="article-image-frame destination-photo" data-loading><img draggable="false" src={articlePreview(image)} alt="" loading="lazy" width="720" height="430" /></span>}
         <div class="destination-heading">
-          <div>{countries[slug] && <span>{countries[slug]}</span>}<h2>{items[0].categoryTitle}</h2></div>
+          <div>{destination && <span>{destination.country[lang]}</span>}<h2>{destination?.title[lang] ?? items[0].categoryTitle}</h2></div>
           <div class="destination-count">{labelCount(items.length)} <span aria-hidden="true">↗</span></div>
         </div>
       </a>;

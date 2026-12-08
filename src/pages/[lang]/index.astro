@@ -6,9 +6,20 @@ import MicrosoftIcon from '@fortawesome/fontawesome-free/svgs/brands/microsoft.s
 import GamepadIcon from '@fortawesome/fontawesome-free/svgs/solid/gamepad.svg';
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
-import { github, sections } from '../../lib/site';
+import { sections } from '../../lib/site';
 import { getArticles } from '../../lib/articles';
 import { getProjects } from '../../lib/projects';
+import { featuredTravel } from '../../data/travel';
+import { pinDocs } from '../../data/pin_docs';
+import { socialName, socialProfiles, type SocialIcon } from '../../data/social';
+
+const socialIcons: Record<SocialIcon, typeof GitHubIcon> = {
+  github: GitHubIcon,
+  bilibili: BilibiliIcon,
+  osu: GamepadIcon,
+  docker: DockerIcon,
+  microsoft: MicrosoftIcon,
+};
 
 export function getStaticPaths() {
   return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
@@ -44,16 +55,15 @@ const cards = {
   },
 };
 
-const references = ['css/grid-layout', 'flutter/dark-mode', 'docker/building-images'].flatMap(key =>
+const references = pinDocs.flatMap(key =>
   docs.filter(article => article.category + '/' + article.slug === key)
 );
-const profiles = [
-  { name: 'GitHub', detail: '@Zhoucheng133', href: github, Icon: GitHubIcon, tone: 'neutral' },
-  { name: zh ? '哔哩哔哩' : 'Bilibili', href: 'https://space.bilibili.com/5129395', Icon: BilibiliIcon, tone: 'pink' },
-  { name: 'osu!', href: 'https://osu.ppy.sh/users/11444852', Icon: GamepadIcon, tone: 'pink' },
-  { name: 'Docker Hub', href: 'https://hub.docker.com/repositories/zhouc1230', Icon: DockerIcon, tone: 'blue' },
-  { name: 'Microsoft Store', href: 'https://apps.microsoft.com/search/publisher?name=ZhouCheng', Icon: MicrosoftIcon, tone: 'blue' },
-];
+const profiles = socialProfiles.map(profile => ({
+  ...profile,
+  name: socialName(profile, lang),
+  Icon: socialIcons[profile.icon],
+}));
+const socialHasFeatureRow = socialProfiles.length % 2 === 1;
 ---
 <Layout title="ZhouC's Journal" lang={lang}>
   <section class="hero" aria-labelledby="hero-title">
@@ -70,7 +80,7 @@ const profiles = [
         <h2 id="social-title">{zh ? '社交链接' : 'Social links'}</h2>
         <span class="rule"></span>
       </div>
-      <div class="social">
+      <div class={`social${socialHasFeatureRow ? ' social-feature-row' : ''}`}>
         {profiles.map(profile => (
           <a href={profile.href} target="_blank" rel="me noopener noreferrer">
             <span class={'glyph profile-' + profile.tone}>
@@ -126,11 +136,11 @@ const profiles = [
         <span class="rule"></span>
         <a class="more" href={`/${lang}/travel/`}>{zh ? '全部游记' : 'All travels'} <Icon name="arrow" size={14}/></a>
       </div>
-      <a class="travel-feature" href={`/${lang}/travel/osaka/day3/`} draggable="false">
-        <img src="/media/articles/travel/osaka/day3/assets/DSC_1506.webp" alt={zh ? '京都清水寺的三重塔' : 'The three-story pagoda at Kiyomizu-dera in Kyoto'} width="1500" height="1000" loading="lazy" draggable="false"/>
+      <a class="travel-feature" href={`/${lang}/travel/${featuredTravel.destination}/${featuredTravel.day}/`} draggable="false">
+        <img src={featuredTravel.cover} alt={featuredTravel.alt[lang]} width="1500" height="1000" loading="lazy" draggable="false"/>
         <div>
-          <span><Icon name="pin" size={13}/>{zh ? '日本 · 关西' : 'Kansai, Japan'}</span>
-          <h3>{zh ? '漫步京都，从清水寺到鸭川' : 'A Kyoto walk, from temple to river'}</h3>
+          <span><Icon name="pin" size={13}/>{featuredTravel.place[lang]}</span>
+          <h3>{featuredTravel.title[lang]}</h3>
         </div>
         <Icon name="diagonal" size={18}/>
       </a>
@@ -239,7 +249,7 @@ const profiles = [
     background: var(--surface);
     min-width: 0;
   }
-  .social a:first-child { grid-column: 1 / -1; }
+  .social.social-feature-row a:first-child { grid-column: 1 / -1; }
   .social strong { font-size: 13px; font-weight: 600; line-height: 1.25; }
   .social .row-arrow { margin-left: auto; }
   .social a:is(:hover, :focus-visible) {
