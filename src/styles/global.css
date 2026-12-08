@@ -40,6 +40,7 @@ button{cursor:pointer}
 .footer-brand{font-size:17px;gap:7px;color:var(--ink)}.footer-link{display:flex;align-items:center;gap:5px;margin-left:auto}
 @media(max-width:870px){
   .header-inner{height:61px;gap:12px}
+  .site-header .brand img{display:none}
   .site-nav {
     position:absolute; inset:100% 0 auto; flex-direction:column; align-items:stretch;
     gap:0; padding:10px 5vw 16px; background:var(--surface); border-block:1px solid var(--line);
