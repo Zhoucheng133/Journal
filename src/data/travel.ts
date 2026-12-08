@@ -16,6 +16,19 @@ export interface TravelDestination {
 
 export const travelDestinations: TravelDestination[] = [
   {
+    slug: 'beijing',
+    title: { zh: '北京', en: 'Beijing' },
+    country: { zh: '中国', en: 'China' },
+    cover: '/content/travel/beijing/IMG_20190618_101939.webp',
+    days: [
+      {
+        slug: 'day1',
+        title: { zh: '第1天 · 抵达北京', en: 'Day 1 · Arrival in Beijing' },
+        cover: '/content/travel/beijing/IMG_20190617_124224.webp',
+      },
+    ],
+  },
+  {
     slug: 'hongkong',
     title: { zh: '香港', en: 'Hong Kong' },
     country: { zh: '中国', en: 'China' },
