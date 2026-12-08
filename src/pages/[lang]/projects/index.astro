@@ -84,13 +84,13 @@ const platformIcons = {
                   <div class="entry-body">
                     <p class="description">{project.description}</p>
                     {(project.language.length > 0 || project.components?.length) && <div class="extra">
-                      {project.language.length > 0 && <details><summary>{labels.language} ({project.language.length})</summary><p class="languages">{project.language.join(' · ')}</p></details>}
                       {project.components && project.components.length > 0 && <div class="components">
                         <h4>{labels.components}</h4>
                         <ul>{project.components.map(component => <li>
                           <a href={component.github}>{component.name} <small>{component.framework}</small> <span aria-hidden="true">↗</span></a>
                         </li>)}</ul>
                       </div>}
+                      {project.language.length > 0 && <details><summary>{labels.language} ({project.language.length})</summary><p class="languages">{project.language.join(' · ')}</p></details>}
                     </div>}
                   </div>
                   <div class="links">
