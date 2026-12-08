@@ -1,0 +1,31 @@
+---
+import LanguageRedirect from '../../components/LanguageRedirect.astro';
+import { getArticles } from '../../lib/articles';
+
+export async function getStaticPaths() {
+  const docs = (await getArticles('zh')).filter(article => article.section === 'docs');
+  const routes = new Map<string | undefined, string>([[undefined, '/docs/']]);
+  for (const article of docs) {
+    routes.set(article.category, `/docs/${article.category}/`);
+    if (article.legacy) routes.set(article.legacy.slice('/dev/'.length), article.href.slice('/zh'.length));
+  }
+
+  // Older published versions used these slugs before the source files were renamed.
+  const aliases: Record<string, string> = {
+    'flutter/14_外部文件': 'flutter/14_图片',
+    'other/3_oh_my_posh': 'other/4_终端美化工具',
+    'other/4_nginx': 'other/5_nginx',
+    'other/5_caddy': 'other/6_caddy',
+    'other/6_frp': 'other/7_frp',
+    'react/13_状态管理器': 'react/13_jotai',
+  };
+  for (const [old, current] of Object.entries(aliases)) {
+    const target = routes.get(current);
+    if (target) routes.set(old, target);
+  }
+  return [...routes].map(([path, target]) => ({ params: { path }, props: { target } }));
+}
+
+const { target } = Astro.props;
+---
+<LanguageRedirect path={target} />

@@ -1,0 +1,321 @@
+---
+import GitHubIcon from '@fortawesome/fontawesome-free/svgs/brands/github.svg';
+import BilibiliIcon from '@fortawesome/fontawesome-free/svgs/brands/bilibili.svg';
+import DockerIcon from '@fortawesome/fontawesome-free/svgs/brands/docker.svg';
+import MicrosoftIcon from '@fortawesome/fontawesome-free/svgs/brands/microsoft.svg';
+import GamepadIcon from '@fortawesome/fontawesome-free/svgs/solid/gamepad.svg';
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { github, sections } from '../../lib/site';
+import { getArticles } from '../../lib/articles';
+import { getProjects } from '../../lib/projects';
+
+export function getStaticPaths() {
+  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const articles = await getArticles(lang);
+const docs = articles.filter(article => article.section === 'docs');
+const tripCount = new Set(articles.filter(article => article.section === 'travel').map(article => article.category)).size;
+const projectCount = getProjects(lang).length;
+
+const cards = {
+  docs: {
+    art: 'terminal',
+    note: zh ? '从框架到工具的实践笔记' : 'Frameworks, tools and techniques',
+    meta: zh ? docs.length + ' 篇笔记' : docs.length + ' notes',
+  },
+  travel: {
+    art: 'camera',
+    note: zh ? '用文字和照片记录旅途' : 'Stories and photos from the road',
+    meta: zh ? tripCount + ' 个目的地' : tripCount + ' destinations',
+  },
+  projects: {
+    art: 'package',
+    note: zh ? '自己动手做的应用与工具' : 'Independent apps and utilities',
+    meta: zh ? projectCount + ' 个项目' : projectCount + ' projects',
+  },
+  sponsor: {
+    art: 'coffee',
+    note: zh ? '请我喝杯咖啡，支持创作' : 'Buy me a coffee and support my work',
+    meta: zh ? '支持作者' : 'Support my work',
+  },
+};
+
+const references = ['css/grid-layout', 'flutter/dark-mode', 'docker/building-images'].flatMap(key =>
+  docs.filter(article => article.category + '/' + article.slug === key)
+);
+const profiles = [
+  { name: 'GitHub', detail: '@Zhoucheng133', href: github, Icon: GitHubIcon, tone: 'neutral' },
+  { name: zh ? '哔哩哔哩' : 'Bilibili', href: 'https://space.bilibili.com/5129395', Icon: BilibiliIcon, tone: 'pink' },
+  { name: 'osu!', href: 'https://osu.ppy.sh/users/11444852', Icon: GamepadIcon, tone: 'pink' },
+  { name: 'Docker Hub', href: 'https://hub.docker.com/repositories/zhouc1230', Icon: DockerIcon, tone: 'blue' },
+  { name: 'Microsoft Store', href: 'https://apps.microsoft.com/search/publisher?name=ZhouCheng', Icon: MicrosoftIcon, tone: 'blue' },
+];
+---
+<Layout title="ZhouC.log" lang={lang}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <div class="eyebrow"><i></i> ZHOUC’S PERSONAL JOURNAL</div>
+      <h1 id="hero-title">{zh ? '代码与旅行手记' : 'Code & field notes'}<em>.</em></h1>
+      <div class="intro">
+        <p>{zh ? '你好，我是 ZhouC。在这里整理开发笔记，分享独立项目，也记录一路上的风景。' : 'Hi, I’m ZhouC. These are my development notes, independent projects and stories from the road.'}</p>
+        <a class="primary" href={`/${lang}/docs/`}>{zh ? '开始阅读' : 'Start reading'} <Icon name="arrow" size={16}/></a>
+      </div>
+    </div>
+    <section aria-labelledby="social-title">
+      <div class="section-title">
+        <h2 id="social-title">{zh ? '社交链接' : 'Social links'}</h2>
+        <span class="rule"></span>
+      </div>
+      <div class="social">
+        {profiles.map(profile => (
+          <a href={profile.href} target="_blank" rel="me noopener noreferrer">
+            <span class={'glyph profile-' + profile.tone}>
+              <profile.Icon width="19" height="19" aria-hidden="true" />
+            </span>
+            <strong>{profile.name}</strong>
+            {profile.detail && <small>{profile.detail}</small>}
+            <span class="row-arrow"><Icon name="diagonal" size={14}/></span>
+          </a>
+        ))}
+      </div>
+    </section>
+  </section>
+
+  <section class="directory" aria-labelledby="directory-title">
+    <div class="section-title"><h2 id="directory-title">{zh ? '内容索引' : 'Explore the journal'}</h2><span class="rule"></span></div>
+    <div class="directory-grid">
+      {sections.map(section => (
+        <a draggable="false" class={`directory-card tone-${section.id}`} href={`/${lang}/${section.id}/`}>
+          <div class="card-top">
+            <img src={`/journal/${cards[section.id].art}.png`} alt="" width="80" height="64" draggable="false"/>
+            <span class="card-arrow"><Icon name="diagonal" size={16}/></span>
+          </div>
+          <h3>{section[lang]}</h3>
+          <p>{cards[section.id].note}</p>
+          <span class="card-meta"><i></i>{cards[section.id].meta}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <div class="reading">
+    <section aria-labelledby="references-title">
+      <div class="section-title">
+        <h2 id="references-title">{zh ? '常用文档' : 'Quick references'}</h2>
+        <span class="rule"></span>
+        <a class="more" href={`/${lang}/docs/`}>{zh ? '全部文档' : 'All notes'} <Icon name="arrow" size={14}/></a>
+      </div>
+      <div class="link-list">
+        {references.map(article => (
+          <a href={article.href}>
+            <span class="glyph note-icon"><Icon name="file" size={18}/></span>
+            <strong>{article.title}</strong>
+            <span class="topic">{article.categoryTitle}</span>
+            <span class="row-arrow"><Icon name="right" size={14}/></span>
+          </a>
+        ))}
+      </div>
+    </section>
+    <section aria-labelledby="travel-title">
+      <div class="section-title">
+        <h2 id="travel-title">{zh ? '旅途片段' : 'From the road'}</h2>
+        <span class="rule"></span>
+        <a class="more" href={`/${lang}/travel/`}>{zh ? '全部游记' : 'All travels'} <Icon name="arrow" size={14}/></a>
+      </div>
+      <a class="travel-feature" href={`/${lang}/travel/osaka/day3/`} draggable="false">
+        <img src="/media/articles/travel/osaka/day3/assets/DSC_1506.webp" alt={zh ? '京都清水寺的三重塔' : 'The three-story pagoda at Kiyomizu-dera in Kyoto'} width="1500" height="1000" loading="lazy" draggable="false"/>
+        <div>
+          <span><Icon name="pin" size={13}/>{zh ? '日本 · 关西' : 'Kansai, Japan'}</span>
+          <h3>{zh ? '漫步京都，从清水寺到鸭川' : 'A Kyoto walk, from temple to river'}</h3>
+        </div>
+        <Icon name="diagonal" size={18}/>
+      </a>
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 80px);
+    padding-block: clamp(36px, 4.7vw, 66px);
+  }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--accent);
+    font: 650 10px/1.5 var(--mono);
+    letter-spacing: .145em;
+  }
+  .eyebrow i { width: 22px; height: 2px; background: var(--orange); }
+  h1 {
+    margin: 14px 0 0;
+    font-size: clamp(44px, 5.5vw, 84px);
+    line-height: 1.06;
+    font-weight: 780;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+  }
+  :lang(zh-CN) h1 { letter-spacing: -.055em; }
+  h1 em { color: var(--orange); font-style: normal; }
+  .intro { max-width: 460px; margin-top: 16px; }
+  .intro p { color: var(--muted); margin: 0 0 16px; font-size: 15px; line-height: 1.8; }
+  .primary, .more { display: inline-flex; align-items: center; }
+  .primary {
+    gap: 10px;
+    padding: 9px 15px;
+    border-radius: 6px;
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .primary:is(:hover, :focus-visible) { background: var(--accent); color: var(--bg); }
+  .section-title { display: flex; align-items: center; gap: 17px; margin-bottom: 15px; }
+  h2 { margin: 0; font-size: clamp(21px, 1.9vw, 28px); line-height: 1.45; letter-spacing: -.05em; font-weight: 690; }
+  .rule { flex: 1; height: 1px; background: var(--line); }
+  .directory-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .directory-card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    isolation: isolate;
+    padding: 16px 20px 18px;
+    border: 1px solid color-mix(in srgb, var(--tone) 27%, var(--line));
+    border-radius: 9px;
+    background: color-mix(in srgb, var(--tint) 58%, var(--surface));
+  }
+  .tone-docs { --tint: #f0e8d8; --tone: #917542; }
+  .tone-travel { --tint: #e4ecdc; --tone: #648357; }
+  .tone-projects { --tint: #eae4ef; --tone: #867298; }
+  .tone-sponsor { --tint: #f7e6d9; --tone: #ad704f; }
+  .directory-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 7px;
+    left: 8px;
+    width: 96px;
+    height: 75px;
+    background-image: radial-gradient(var(--tone) .7px, transparent .8px);
+    background-size: 5px 5px;
+    opacity: .16;
+    mask-image: radial-gradient(ellipse, black, transparent 74%);
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .card-top img { width: 78px; height: 62px; image-rendering: pixelated; margin: -1px 0 8px -5px; }
+  .card-arrow { color: var(--tone); margin: 2px -3px 0 0; }
+  h3 { margin: 0; font-size: 20px; font-weight: 680; line-height: 1.4; letter-spacing: -.035em; }
+  .directory-card p { flex: 1; color: var(--muted); margin: 5px 0 14px; font-size: 13px; line-height: 1.5; }
+  .card-meta { display: flex; align-items: center; gap: 7px; color: var(--muted); font: 11px var(--mono); }
+  .card-meta i { width: 5px; height: 5px; border-radius: 50%; background: var(--tone); }
+  .reading { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; margin-top: 34px; }
+  .more { gap: 5px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .more:is(:hover, :focus-visible) { color: var(--accent); }
+  .link-list { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  .link-list a { display: flex; align-items: center; gap: 12px; padding: 12px 16px; }
+  .link-list a:first-child { border-radius: 8px 8px 0 0; }
+  .link-list a:last-child { border-radius: 0 0 8px 8px; }
+  .link-list a + a { border-top: 1px solid var(--line); }
+  .link-list a:is(:hover, :focus-visible) { background: var(--subtle); color: var(--accent); }
+  .link-list strong { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; }
+  .glyph { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 6px; }
+  .note-icon { color: var(--accent); background: color-mix(in srgb, var(--orange) 9%, var(--surface)); }
+  .social { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .social a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    min-width: 0;
+  }
+  .social a:first-child { grid-column: 1 / -1; }
+  .social strong { font-size: 13px; font-weight: 600; line-height: 1.25; }
+  .social .row-arrow { margin-left: auto; }
+  .social a:is(:hover, :focus-visible) {
+    color: var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 50%, var(--line));
+    background: var(--subtle);
+  }
+  .profile-blue { color: var(--blue, #237097); background: color-mix(in srgb, #448dc0 12%, var(--surface)); }
+  .travel-feature {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 172px;
+    overflow: hidden;
+    padding: 18px 20px;
+    border-radius: 8px;
+    background: #1f3228;
+    color: white;
+  }
+  .travel-feature img, .travel-feature::before { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .travel-feature img { z-index: -2; object-fit: cover; object-position: center 53%; }
+  .travel-feature::before { content: ""; z-index: -1; background: linear-gradient(transparent 22%, #0c1513e8); }
+  .travel-feature span { display: flex; align-items: center; gap: 5px; margin-bottom: 2px; font-size: 12px; }
+  .travel-feature h3 { font-size: 18px; }
+  .profile-neutral { color: var(--ink); background: var(--subtle); }
+  .profile-pink { color: var(--pink, #bb4874); background: color-mix(in srgb, #d7518b 12%, var(--surface)); }
+  .topic, .social small { font: 11px var(--mono); color: var(--muted); }
+  .topic { border: 1px solid var(--line); border-radius: 4px; padding: 2px 7px; }
+  .row-arrow { color: var(--muted); }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme=light])) .directory-card { background: color-mix(in srgb, var(--tone) 19%, var(--surface)); }
+    :global(:root:not([data-theme=light])) .social { --pink: #f398c0; --blue: #89bddc; }
+  }
+  :global([data-theme=dark]) .directory-card { background: color-mix(in srgb, var(--tone) 19%, var(--surface)); }
+  :global([data-theme=dark]) .social { --pink: #f398c0; --blue: #89bddc; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .primary, .social a, .link-list a, .more {
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease, box-shadow .18s ease;
+    }
+    .directory-card, .row-arrow, .card-arrow, .travel-feature img, .primary :global(svg), .more :global(svg) {
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .primary:is(:hover, :focus-visible), .social a:is(:hover, :focus-visible) {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px #26221f17;
+    }
+    .primary:is(:hover, :focus-visible) :global(svg), .more:is(:hover, :focus-visible) :global(svg) {
+      transform: translateX(3px);
+    }
+    .travel-feature:hover img { transform: scale(1.025); }
+    .directory-card:hover { transform: translateY(-3px); box-shadow: 0 5px 12px #29271e12; }
+    .directory-card:hover .card-arrow, .social a:is(:hover, :focus-visible) .row-arrow { transform: translate(2px, -2px); }
+    .link-list a:is(:hover, :focus-visible) .row-arrow { transform: translateX(2px); }
+  }
+  @media (max-width: 980px) {
+    .hero { gap: 28px; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+    .directory-grid { gap: 12px; }
+    .directory-card { padding: 14px; }
+    .reading { gap: 20px; }
+  }
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; gap: 26px; padding: 35px 0; }
+    .directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .reading { grid-template-columns: minmax(0, 1fr); margin-top: 26px; gap: 25px; }
+    .card-top img { width: 68px; height: 54px; }
+    .directory-card p { font-size: 12px; }
+    .section-title { margin-bottom: 12px; }
+  }
+  @media (max-width: 400px) {
+    .directory-card { padding: 12px; }
+    .directory-grid { gap: 9px; }
+    h3 { font-size: 18px; }
+    .link-list a { padding: 12px; gap: 9px; }
+    .intro p { font-size: 14px; }
+  }
+</style>

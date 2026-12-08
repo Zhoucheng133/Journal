@@ -1,0 +1,43 @@
+---
+title: "函数"
+titleEn: "Functions"
+order: 6
+legacy: "/dev/vue/5_函数"
+---
+
+`Vue3`的函数直接定义在`script`标签中，并且可以直接使用
+
+```vue
+<template>
+  <button @click="showAltert">按钮</button>
+</template>
+
+<script setup lang='ts'>
+
+function showAltert(){
+  alert("Hello Vue3!");
+}
+
+</script>
+```
+
+注意，在函数中使用的所有变量和函数都**不需要**使用`Vue2`的`this`指针
+
+```vue
+<template>
+  <div>{{ num }}</div>
+  <button @click="changeNum">按钮</button>
+</template>
+
+<script setup lang='ts'>
+
+import {ref} from "vue";
+
+let text1=ref(0);
+function changeNum(){
+  text1.value+=1;
+}
+
+</script>
+
+```

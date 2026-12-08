@@ -1,0 +1,59 @@
+---
+import { articlePreview, articlePreviewSize } from '../lib/article-image';
+import { parse, walkSync, ELEMENT_NODE, type ElementNode } from 'ultrahtml';
+
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const html = await Astro.slots.render('default');
+const images: { node: ElementNode; linked: boolean }[] = [];
+walkSync(parse(html), (node, parent) => {
+  if (node.type !== ELEMENT_NODE || node.name !== 'img') return;
+  if (!/^(\/[^/]|https?:\/\/)/i.test(node.attributes.src ?? '')) return;
+  images.push({ node, linked: parent?.type === ELEMENT_NODE && parent.name === 'a' });
+});
+
+const fragments: string[] = [];
+let cursor = 0;
+let imageCount = 0;
+
+// Preserve all surrounding Markdown output and existing link destinations.
+for (const { node, linked } of images) {
+  const { start, end } = node.loc[0];
+  const { src, width, height, alt } = node.attributes;
+  let previewTag = html.slice(start, end);
+  const preview = articlePreview(src);
+  if (preview !== src) {
+    previewTag = previewTag.replace(/(\ssrc=)(["'])(.*?)\2/, (_, attr, quote) => attr + quote + preview + quote);
+    const size = await articlePreviewSize(src);
+    if (!width) {
+      const w = height ? Math.round(parseFloat(height) * size.width / size.height) : size.width;
+      if (w > 0) previewTag = previewTag.replace('<img ', '<img width="' + w + '" ');
+    }
+    if (!height) {
+      const h = width ? Math.round(parseFloat(width) * size.height / size.width) : size.height;
+      if (h > 0) previewTag = previewTag.replace('<img ', '<img height="' + h + '" ');
+    }
+  }
+  if (node.attributes.loading === undefined) previewTag = previewTag.replace('<img ', '<img loading="lazy" ');
+  if (node.attributes.draggable === undefined) previewTag = previewTag.replace('<img ', '<img draggable="false" ');
+  if (alt === undefined) previewTag = previewTag.replace('<img ', '<img alt="' + (lang === 'zh' ? '文中插图' : 'Article illustration') + '" ');
+  fragments.push(html.slice(cursor, start));
+  if (linked) {
+    fragments.push('<span class="article-image-frame">' + previewTag + '</span>');
+  } else {
+    const label = lang === 'zh' ? '查看原图' : 'View full-size image';
+    const description = alt ? label + ' · ' + alt : label;
+    fragments.push('<a class="article-image-frame article-image-link" draggable="false" data-fancybox="gallery" data-type="image" href="' + src.replaceAll('"', '&quot;') + '" aria-label="' + description.replaceAll('"', '&quot;') + '">' + previewTag + '</a>');
+    imageCount++;
+  }
+  cursor = end;
+}
+fragments.push(html.slice(cursor));
+---
+<Fragment set:html={fragments.join('')} />
+{imageCount > 0 && <>
+  <link rel="stylesheet" href="/vendor/article-gallery/jquery.fancybox.min.css" />
+  <script is:inline defer src="/vendor/article-gallery/jquery.min.js"></script>
+  <script is:inline defer src="/vendor/article-gallery/jquery.fancybox.min.js"></script>
+  <script is:inline defer src="/vendor/article-gallery/setup.js"></script>
+</>}

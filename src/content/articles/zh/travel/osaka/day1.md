@@ -1,0 +1,19 @@
+---
+title: "第1天 · 抵达关西"
+titleEn: "Day 1 · Arrival in Kansai"
+order: 1
+---
+
+穷游的开始，从春秋航空开始，不得不说春秋航空是真的能塞座位，已经挤的不成样子了，但是仍然不妨碍是中国最出名的廉价航空，并且有一段时间甚至是中国最赚钱的航空公司  
+
+![春秋航空外](/media/articles/travel/osaka/day1/assets/DSC_1209.webp)
+
+![春秋航空内](/media/articles/travel/osaka/day1/assets/IMG_5413.webp)
+
+下午三点的飞机，要到晚上六点才能抵达关西机场，因此可以在飞机上欣赏日落
+
+![日落](/media/articles/travel/osaka/day1/assets/IMG_5427.webp)
+
+因为来到了关西，这里和关东地区（比如东京）不一样，上下楼梯靠右
+
+![上下楼梯](/media/articles/travel/osaka/day1/assets/IMG_5434.webp)

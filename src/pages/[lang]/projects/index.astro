@@ -1,0 +1,303 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { getProjects, projectCategories } from '../../../lib/projects';
+
+export function getStaticPaths() {
+  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+const projects = getProjects(lang);
+const labels = lang === 'zh' ? {
+  title: '开发项目', home: '首页', intro: '开源应用、服务与实用脚本。',
+  application: '应用', service: '服务', script: '脚本', deprecated: '已弃用',
+  all: '全部平台', d: '桌面端', m: '移动端', s: '服务器', platform: '平台',
+  categories: '项目分类', search: '按名称、描述或框架搜索', components: '子组件',
+  language: '支持语言', noResults: '没有匹配的项目。', reset: '清除筛选',
+  total: '个项目',
+} : {
+  title: 'Projects', home: 'Home', intro: 'Open-source applications, services, and scripts.',
+  application: 'Applications', service: 'Services', script: 'Scripts', deprecated: 'Deprecated',
+  all: 'All platforms', d: 'Desktop', m: 'Mobile', s: 'Server', platform: 'Platform',
+  categories: 'Project categories', search: 'Search by name, description, or framework', components: 'Components',
+  language: 'Supported languages', noResults: 'No matching projects.', reset: 'Clear filters',
+  total: 'projects',
+};
+const platformKeys = ['d', 'm', 's'] as const;
+const platformIcons = {
+  d: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z',
+  m: 'M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z',
+  s: 'M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01',
+};
+---
+
+<Layout title={labels.title} lang={lang} active="projects">
+  <section class="portfolio">
+    <nav class="crumb" aria-label={lang === 'zh' ? '当前位置' : 'Breadcrumb'}>
+      <a href={`/${lang}/`}>{labels.home}</a><span aria-hidden="true">/</span><span>{labels.title}</span>
+    </nav>
+    <header class="overview">
+      <h1>{labels.title}</h1><p>{labels.intro}</p>
+    </header>
+    <div class="filter-bar" data-filter-bar hidden>
+      <label class="query">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="project-search" aria-label={labels.search} placeholder={labels.search} autocomplete="off" />
+      </label>
+      <div class="platforms" role="group" aria-label={labels.platform}>
+        {(['all', ...platformKeys] as const).map(key => <button type="button" data-platform={key} aria-pressed={key === 'all'}>{labels[key]}</button>)}
+      </div>
+    </div>
+    <div class="browse" id="catalog">
+      <aside>
+        <div class="category-nav">
+          <h2>{labels.categories}</h2>
+          <nav aria-label={labels.categories}>
+            {projectCategories.map(category => <a href={`#cat-${category}`} data-group-link={category}>
+              {labels[category]} <span data-nav-count>{projects.filter(p => p.category === category).length}</span>
+            </a>)}
+          </nav>
+        </div>
+      </aside>
+      <div>
+        <p class="sr-only" role="status" data-results-count data-total-label={labels.total}></p>
+        <div class="groups">
+        {projectCategories.map(category => {
+          const items = projects.filter(project => project.category === category);
+          return <details id={`cat-${category}`} class="group" data-category={category} open={category !== 'deprecated'}>
+            <summary><h2>{labels[category]}</h2><span class="group-count">{items.length}</span><span class="chevron" aria-hidden="true">⌄</span></summary>
+            <div class="entries">
+              {items.map(project => (
+                <article id={`project-${project.id}`} class="entry" data-platforms={project.platform.join(' ')}
+                  data-keywords={[project.name, project.framework, project.detail.cn, project.detail.en, ...(project.components ?? []).map(component => `${component.name} ${component.framework}`)].join(' ').toLowerCase()}>
+                  <div class="entry-header">
+                    <img src={project.icon} alt="" width="44" height="44" loading="lazy" draggable="false" />
+                    <div class="entry-heading"><h3><a href={project.github}>{project.name}</a></h3><p class="framework">{project.framework}</p></div>
+                    {project.platform.length > 0 && <div class="platform-icons">
+                      {project.platform.map(platform => (
+                        <svg role="img" aria-label={labels[platform]} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                          <title>{labels[platform]}</title><path d={platformIcons[platform]} />
+                        </svg>
+                      ))}
+                    </div>}
+                  </div>
+                  <div class="entry-body">
+                    <p class="description">{project.description}</p>
+                    {(project.language.length > 0 || project.components?.length) && <div class="extra">
+                      {project.language.length > 0 && <details><summary>{labels.language} ({project.language.length})</summary><p class="languages">{project.language.join(' · ')}</p></details>}
+                      {project.components && project.components.length > 0 && <div class="components">
+                        <h4>{labels.components}</h4>
+                        <ul>{project.components.map(component => <li>
+                          <a href={component.github}>{component.name} <small>{component.framework}</small> <span aria-hidden="true">↗</span></a>
+                        </li>)}</ul>
+                      </div>}
+                    </div>}
+                  </div>
+                  <div class="links">
+                    <a href={project.github}>GitHub <span aria-hidden="true">↗</span></a>
+                    {project.appstore && <a href={project.appstore}>App Store <span aria-hidden="true">↗</span></a>}
+                    {project.msstore && <a href={project.msstore}>Microsoft Store <span aria-hidden="true">↗</span></a>}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </details>;
+        })}
+        </div>
+        <div data-empty class="empty" hidden><h2>{labels.noResults}</h2><button type="button" data-reset>{labels.reset}</button></div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  import autoAnimate from '@formkit/auto-animate';
+
+  const filterBar = document.querySelector<HTMLElement>('[data-filter-bar]')!;
+  const input = document.querySelector<HTMLInputElement>('#project-search')!;
+  const buttons = Array.from(filterBar.querySelectorAll<HTMLButtonElement>('[data-platform]'));
+  const groupList = document.querySelector<HTMLElement>('.groups')!;
+  const groups = Array.from(groupList.querySelectorAll<HTMLDetailsElement>('details[data-category]'));
+  const catalog = groups.map(group => {
+    const grid = group.querySelector<HTMLElement>('.entries')!;
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>('.entry'));
+    return { group, grid, cards };
+  });
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-group-link]'));
+  const countLabel = document.querySelector<HTMLElement>('[data-results-count]')!;
+  let selectedPlatform = 'all';
+
+  // Restore existing nodes in catalog order so open details and project anchors survive filtering.
+  function showItems(parent: HTMLElement, items: HTMLElement[], matches: Set<HTMLElement>) {
+    let next: HTMLElement | null = null;
+    for (let i = items.length - 1; i >= 0; i--) {
+      const item = items[i];
+      item.inert = !matches.has(item);
+      if (item.inert) item.remove();
+      else {
+        if (item.parentElement !== parent) parent.insertBefore(item, next);
+        next = item;
+      }
+    }
+  }
+
+  function renderCatalog() {
+    const query = input.value.trim().toLowerCase();
+    let total = 0;
+    const visibleGroups = new Set<HTMLElement>();
+    catalog.forEach(({ group, grid, cards }) => {
+      const matches = new Set(cards.filter(card => {
+        const platformMatch = selectedPlatform === 'all' || card.dataset.platforms!.split(' ').includes(selectedPlatform);
+        return platformMatch && card.dataset.keywords!.includes(query);
+      }));
+      const count = matches.size;
+      if (count) {
+        visibleGroups.add(group);
+        showItems(grid, cards, matches);
+        if (query || selectedPlatform !== 'all') group.open = true;
+      }
+      const link = links.find(link => link.dataset.groupLink === group.dataset.category)!;
+      link.querySelector('[data-nav-count]')!.textContent = String(count);
+      group.querySelector('.group-count')!.textContent = String(count);
+      link.hidden = count === 0;
+      total += count;
+    });
+    showItems(groupList, groups, visibleGroups);
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.platform === selectedPlatform));
+    countLabel.textContent = `${total} ${countLabel.dataset.totalLabel}`;
+    document.querySelector<HTMLElement>('[data-empty]')!.hidden = total !== 0;
+  }
+
+  // A removed card can still be mounted for its exit. Wait for AutoAnimate's
+  // finish callbacks before reusing it, including cards in departing groups.
+  const animatedItems = [...groups, ...catalog.flatMap(({ cards }) => cards)];
+  let revision = 0;
+  async function updateCatalog() {
+    const current = ++revision;
+    const outgoing = animatedItems.filter(item => item.inert && item.parentElement);
+    if (outgoing.length) {
+      for (const item of outgoing) {
+        for (const animation of item.getAnimations()) animation.finish();
+      }
+      // The finish events and the library's style cleanup run after a frame.
+      await new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+    }
+    if (current === revision) renderCatalog();
+  }
+
+  function resetFilters() {
+    input.value = '';
+    selectedPlatform = 'all';
+    return updateCatalog();
+  }
+
+  async function revealHash() {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    const category = catalog.find(({ group, cards }) => group.id === id || cards.some(card => card.id === id));
+    if (!category) return;
+    const target = id === category.group.id ? category.group : category.cards.find(card => card.id === id)!;
+    if (!target.isConnected || target.closest('[inert]')) await resetFilters();
+    category.group.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+
+  filterBar.hidden = false;
+  autoAnimate(groupList, { duration: 200 });
+  for (const { grid } of catalog) autoAnimate(grid, { duration: 200 });
+  input.addEventListener('input', updateCatalog);
+  for (const button of buttons) button.addEventListener('click', () => {
+    selectedPlatform = button.dataset.platform!;
+    updateCatalog();
+  });
+  for (const link of links) link.addEventListener('click', () => {
+    const target = document.getElementById(link.hash.slice(1)) as HTMLDetailsElement;
+    target.open = true;
+  });
+  document.querySelector('[data-reset]')!.addEventListener('click', () => {
+    resetFilters();
+    input.focus();
+  });
+  // Clicking the current fragment again doesn't fire hashchange.
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    const link = (event.target as Element).closest<HTMLAnchorElement>('a[href]');
+    if (window.location.hash && link?.href === window.location.href) revealHash();
+  });
+  window.addEventListener('hashchange', revealHash);
+  revealHash();
+</script>
+
+<style>
+  .portfolio { color:var(--ink); padding:2rem 0 4rem; }
+  .portfolio [hidden] { display:none; }
+  .crumb { color:var(--muted); display:flex; gap:.75rem; align-items:center; font-size:.78rem; margin-bottom:2rem; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { text-decoration:underline; text-underline-offset:.2em; }
+  .overview { margin-bottom:2rem; }
+  h1 { font-size:var(--page-title-size); font-weight:700; line-height:1.12; letter-spacing:-.045em; margin:0; }
+  .overview p { color:var(--muted); margin:.85rem 0 0; }
+  .filter-bar { border-block:1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 0; }
+  .query { display:flex; align-items:center; gap:.65rem; border:1px solid var(--line); border-radius:8px; padding:.65rem .9rem; color:var(--muted); background:var(--surface); flex:1; max-width:26rem; }
+  .query { transition:border-color .18s ease, color .18s ease; }
+  .query:is(:hover,:focus-within) { color:var(--accent); border-color:var(--accent); }
+  .query:focus-within { outline:2px solid var(--accent); outline-offset:2px; }
+  input { min-width:0; width:100%; font:inherit; font-size:.86rem; outline:none; color:var(--ink); background:transparent; }
+  .platforms { display:flex; gap:.15rem; flex-wrap:wrap; }
+  button, summary { cursor:pointer; }
+  .platforms button { font-size:.83rem; border-radius:6px; padding:.5rem .8rem; color:var(--muted); }
+  .platforms button[aria-pressed=true] { color:var(--ink); background:color-mix(in srgb,var(--accent) 15%,var(--surface)); }
+  .browse { display:grid; grid-template-columns:10.5rem minmax(0,1fr); gap:2.5rem; padding-top:2rem; }
+  .category-nav { position:sticky; top:5rem; }
+  .category-nav h2 { font-size:.8rem; color:var(--muted); margin:0 0 1rem; font-weight:600; }
+  .category-nav nav { display:grid; }
+  .category-nav a { display:flex; align-items:center; justify-content:space-between; font-size:.85rem; padding:.6rem 0; border-bottom:1px solid var(--line); }
+  .category-nav span,.group-count { color:var(--muted); font-variant-numeric:tabular-nums; font-size:.78rem; }
+  .group { margin:0 0 2rem; scroll-margin-top:5rem; }
+  .group > summary { display:flex; gap:.65rem; align-items:baseline; list-style:none; margin:0 0 1rem; }
+  .group > summary::-webkit-details-marker { display:none; }
+  .group h2,.empty h2 { margin:0; font-size:1.45rem; line-height:1.2; font-weight:650; letter-spacing:-.035em; }
+  .chevron { margin-left:auto; font-size:1.2rem; color:var(--muted); transform:rotate(-90deg); }
+  .group[open] .chevron { transform:none; }
+  .entries { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(15.8rem,100%),1fr)); gap:.8rem; }
+  .entry { height:19rem; padding:1.25rem; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:.65rem; min-width:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; scroll-margin-top:5rem; overflow-wrap:anywhere; }
+  .entry-body { min-height:0; overflow:auto; scrollbar-width:thin; }
+  .entry:target { border-color:var(--accent); }
+  .entry-header { display:flex; gap:.75rem; align-items:center; }
+  .entry-heading { min-width:0; }
+  .platform-icons { display:flex; flex-shrink:0; align-self:flex-start; gap:.35rem; margin-left:auto; color:var(--muted); }
+  .entry-header img { width:44px; height:44px; border-radius:9px; object-fit:contain; flex-shrink:0; }
+  h3 { font-weight:650; font-size:1.05rem; line-height:1.2; margin:0; letter-spacing:-.025em; }
+  .framework { margin:.25rem 0 0; color:var(--muted); font: .7rem/1.2 ui-monospace,monospace; }
+  .description { font-size:.87rem; line-height:1.6; color:var(--muted); margin:0 0 .6rem; }
+  .extra { margin:.2rem 0 .8rem; }
+  .extra summary { font-size:.75rem; color:var(--muted); padding:.25rem 0; }
+  .extra p,.extra ul { margin:.15rem 0 .5rem; font-size:.76rem; line-height:1.65; }
+  .languages { color:var(--muted); font-family:ui-monospace,monospace; }
+  .components { margin-top:.45rem; }
+  .components h4 { font-size:.75rem; font-weight:600; color:var(--muted); }
+  .components a { display:inline-block; padding:.1rem 0; }
+  .components a span { color:var(--accent); }
+  .extra ul { padding:0; list-style:none; }
+  .extra small { color:var(--muted); }
+  .links { display:flex; column-gap:.8rem; row-gap:.4rem; flex-wrap:wrap; padding-top:.7rem; border-top:1px solid var(--line); }
+  .links a { font-size:.75rem; font-weight:600; }
+  .links span { color:var(--accent); }
+  .empty { text-align:center; padding:2rem; }
+  .empty button { margin-top:1rem; text-decoration:underline; }
+  @media(max-width:800px) {
+    .browse { display:block; }
+    .category-nav { position:static; }
+    .category-nav h2 { margin:0; }
+    .category-nav nav { display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:1.6rem; }
+    .category-nav a { gap:.35rem; }
+  }
+  @media(max-width:620px) {
+    .portfolio { padding-top:1.4rem; }
+    .filter-bar { align-items:stretch; flex-direction:column; gap:.65rem; }
+    .query { max-width:none; }
+    .platforms { gap:.1rem; }
+    .platforms button { padding:.4rem .65rem; }
+    .group,.entry { scroll-margin-top:6.5rem; }
+  }
+</style>

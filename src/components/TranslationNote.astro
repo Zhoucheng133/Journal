@@ -1,0 +1,11 @@
+---
+interface Props { href: string }
+const { href } = Astro.props;
+---
+<p class="translation-note">Machine translation <span aria-hidden="true">·</span> <a {href} hreflang="zh-CN">Read the Chinese original</a></p>
+
+<style>
+  .translation-note { color:var(--muted); margin:0 0 1.25rem; font-size:.82rem; line-height:1.6; }
+  .translation-note span { padding:0 .18em; }
+  .translation-note a { color:var(--ink); text-decoration:underline; text-underline-offset:.2em; }
+</style>

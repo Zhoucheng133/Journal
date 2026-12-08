@@ -1,22 +1,112 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import Search from '../components/Search.astro';
+import Preferences from '../components/Preferences.astro';
+import { github, icpFilingNumber, sections, type Language } from '../lib/site';
+interface Props { title: string; lang: Language; active?: string; description?: string }
+const { title, lang, active = 'home', description } = Astro.props;
+const zh = lang === 'zh';
+const nav = [{ id:'home', zh:'首页', en:'Home' }, ...sections];
+const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id}/`;
+---
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
-		<meta name="generator" content={Astro.generator} />
-		<title>Blog</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+<html lang={zh ? 'zh-CN' : 'en'}>
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content={description || (zh ? 'ZhouC 的个人手记，收录开发笔记、旅行见闻与开源项目。' : 'Development notes, travel journals and independent projects by ZhouC.')} />
+  <link rel="icon" type="image/svg+xml" href="/journal/mark.svg" />
+  <title>{active === 'home' ? "ZhouC's Journal" : title + " · ZhouC's Journal"}</title>
+  <script is:inline>
+    try {
+      const theme = localStorage.getItem('site-theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script is:inline>
+    // A navigation can support native transitions but have no snapshot for this visit.
+    // Decide from the actual reveal, before the first paint of the destination.
+    const entryRoot = document.documentElement;
+    window.addEventListener('pagereveal', event => {
+      const transition = event.viewTransition;
+      entryRoot.classList.toggle('native-reveal', Boolean(transition));
+      transition?.ready.catch(() => entryRoot.classList.remove('native-reveal'));
+    });
+    window.addEventListener('pagehide', () => entryRoot.classList.add('page-cached'));
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) entryRoot.classList.remove('page-cached');
+    });
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">{zh ? '跳至正文' : 'Skip to content'}</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href={sectionHref('home')} class="brand" draggable="false"><img draggable="false" alt="" src="/journal/mark.svg" width="32" height="32" />ZhouC<span class="brand-suffix">.log</span></a>
+      <nav id="site-nav" class="site-nav" aria-label={zh ? '主导航' : 'Main navigation'}>
+        {nav.map(item => <a href={sectionHref(item.id)} aria-current={active === item.id ? 'page' : undefined}>{item[lang]}</a>)}
+      </nav>
+      <div class="header-actions">
+        <Search lang={lang} />
+        <span class="header-divider"></span>
+        <Preferences {lang} />
+        <button type="button" class="icon-button menu-switch" aria-label={zh ? '导航菜单' : 'Navigation menu'} aria-expanded="false" aria-controls="site-nav"><Icon name="menu" /></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-backdrop" aria-hidden="true"></div>
+  <main class="page-shell" id="main"><slot/></main>
+  <footer class="site-footer">
+    <a class="footer-brand" href={sectionHref('home')} draggable="false"><img draggable="false" src="/journal/mark.svg" width="23" height="23" alt=""/> ZhouC.log</a>
+    <span>© {new Date().getFullYear()} ZhouC</span>
+    {icpFilingNumber && <a class="footer-filing" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{icpFilingNumber}</a>}
+    <a class="footer-link" href={github} target="_blank" rel="me noopener noreferrer">GitHub <Icon name="diagonal" size={13}/></a>
+  </footer>
+  <script>
+    const menu = document.querySelector<HTMLButtonElement>('.menu-switch')!;
+    const nav = document.querySelector<HTMLElement>('#site-nav')!;
+    const backdrop = document.querySelector<HTMLElement>('.menu-backdrop')!;
+    const mobile = matchMedia('(max-width:870px)');
 
-<style>
-html,
-body {
-	margin: 0;
-	width: 100%;
-	height: 100%;
-}
-</style>
+    function setMenu(open: boolean) {
+      menu.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('menu-open', open);
+      nav.inert = mobile.matches && !open;
+    }
+
+    setMenu(false);
+    mobile.addEventListener('change', () => setMenu(false));
+    menu.addEventListener('click', () => {
+      const open = menu.getAttribute('aria-expanded') !== 'true';
+      setMenu(open);
+      if (open) nav.querySelector('a')?.focus({ preventScroll:true });
+    });
+    backdrop.addEventListener('click', () => {
+      setMenu(false);
+      menu.focus({ preventScroll:true });
+    });
+    document.addEventListener('focusin', event => {
+      if (!nav.contains(event.target as Node) && event.target !== menu) setMenu(false);
+    });
+    nav.addEventListener('click', event => {
+      if ((event.target as Element).closest('a')) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus({ preventScroll:true });
+      }
+    });
+    window.addEventListener('pagehide', () => setMenu(false));
+
+    for (const link of document.links) link.draggable = false;
+    // Delegation also covers links added after the page loads.
+    document.addEventListener('dragstart', event => {
+      if (event.target instanceof Element && event.target.closest('a[href], img')) {
+        event.preventDefault();
+      }
+    }, true);
+  </script>
+</body>
+</html>

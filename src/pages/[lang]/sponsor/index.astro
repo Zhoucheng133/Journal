@@ -1,0 +1,65 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+export function getStaticPaths() {
+  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props;
+const copy = lang === 'zh' ? {
+  home: '首页', title: '赞助', intro: '如果这里的文章或开源项目帮到了你，可以请我喝杯咖啡。',
+  card: '信用卡', cardInfo: '通过 Buy Me a Coffee 使用信用卡赞助。',
+  scan: '微信与支付宝', scanInfo: '打开微信或支付宝，扫描对应的收款码。',
+  qrAlt: '微信和支付宝赞助收款码', enlarge: '查看原图',
+} : {
+  home: 'Home', title: 'Sponsor', intro: 'If an article or open-source project helped you, you can buy me a coffee.',
+  card: 'Credit card', cardInfo: 'Contribute by card through Buy Me a Coffee.',
+  scan: 'WeChat Pay & Alipay', scanInfo: 'Scan the corresponding code in WeChat Pay or Alipay.',
+  qrAlt: 'WeChat Pay and Alipay payment codes', enlarge: 'Open full size',
+};
+---
+<Layout title={copy.title} lang={lang} active="sponsor">
+  <section class="sponsor">
+    <nav class="crumb" aria-label={lang === 'zh' ? '当前位置' : 'Breadcrumb'}>
+      <a href={`/${lang}/`}>{copy.home}</a><span aria-hidden="true">/</span><span>{copy.title}</span>
+    </nav>
+    <header>
+      <h1>{copy.title}</h1>
+      <p>{copy.intro}</p>
+    </header>
+    <div class="methods">
+      <section class="method">
+        <h2>{copy.card}</h2>
+        <p>{copy.cardInfo}</p>
+        <a class="coffee" draggable="false" href="https://www.buymeacoffee.com/zhouc1230"><img draggable="false" src="/sponsor/assets/bmac.png" alt="Buy Me a Coffee" width="200" /></a>
+      </section>
+      <section class="method">
+        <h2>{copy.scan}</h2>
+        <p>{copy.scanInfo}</p>
+        <a class="qr" draggable="false" href="/sponsor/assets/qrpay.svg" aria-label={`${copy.qrAlt} · ${copy.enlarge}`}>
+          <img draggable="false" src="/sponsor/assets/qrpay.svg" alt={copy.qrAlt} width="500" height="300" />
+          <span>{copy.enlarge} ↗</span>
+        </a>
+      </section>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .sponsor { color:var(--ink); padding:2rem 0 4rem; }
+  .crumb { color:var(--muted); display:flex; gap:.75rem; align-items:center; font-size:.78rem; margin-bottom:2rem; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { text-decoration:underline; text-underline-offset:.2em; }
+  h1 { font-size:var(--page-title-size); font-weight:700; line-height:1.12; letter-spacing:-.045em; margin:0; }
+  header p { color:var(--muted); margin:.85rem 0 2rem; line-height:1.7; }
+  .methods { display:grid; grid-template-columns:.82fr 1.18fr; gap:1.25rem; align-items:start; border-top:1px solid var(--line); padding-top:2rem; }
+  .method { min-width:0; border-radius:10px; border:1px solid var(--line); background:var(--surface); padding:clamp(1.2rem,3vw,2rem); }
+  h2 { font-size:clamp(1.3rem,2.4vw,1.75rem); font-weight:650; letter-spacing:-.03em; margin:0; }
+  .method p { color:var(--muted); font-size:.9rem; margin:.65rem 0 1.5rem; line-height:1.65; }
+  .coffee { display:inline-block; max-width:100%; }
+  .coffee img { display:block; max-width:100%; }
+  .qr { display:block; }
+  .qr img { display:block; width:100%; max-width:590px; height:auto; background:white; border:1px solid var(--line); border-radius:7px; }
+  .qr span { display:block; font-size:.75rem; margin-top:.75rem; text-align:right; color:var(--muted); }
+  @media(max-width:680px) { .methods { grid-template-columns:1fr; padding-top:1.2rem; } .sponsor { padding-top:1.4rem; } }
+</style>

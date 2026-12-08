@@ -1,0 +1,17 @@
+---
+import LanguageRedirect from '../../components/LanguageRedirect.astro';
+import { getArticles } from '../../lib/articles';
+
+export async function getStaticPaths() {
+  const articles = (await getArticles('zh')).filter(article => article.section === 'travel');
+  const paths = new Set<string | undefined>([undefined]);
+  for (const article of articles) {
+    paths.add(article.category);
+    paths.add(`${article.category}/${article.slug}`);
+  }
+  return [...paths].map(path => ({ params: { path } }));
+}
+
+const target = Astro.params.path ? `/travel/${Astro.params.path}/` : '/travel/';
+---
+<LanguageRedirect path={target} />

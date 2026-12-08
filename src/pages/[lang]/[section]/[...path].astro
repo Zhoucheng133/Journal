@@ -1,0 +1,95 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import TranslationNote from '../../../components/TranslationNote.astro';
+import ArticleMedia from '../../../components/ArticleMedia.astro';
+import ArticleReader from '../../../components/ArticleReader.astro';
+import ArticleArchive from '../../../components/ArticleArchive.astro';
+import Icon from '../../../components/Icon.astro';
+import { getArticles, getOverviews, type Lang, type Section, type Article } from '../../../lib/articles';
+
+interface Props {
+  lang: Lang;
+  section: Section;
+  category?: string;
+  article?: Article;
+  overview?: Article;
+  group: Article[];
+}
+
+export async function getStaticPaths() {
+  const paths: { params: { lang: Lang; section: Section; path?: string }; props: Props }[] = [];
+  for (const lang of ['zh', 'en'] as const) {
+    const all = await getArticles(lang);
+    const overviews = await getOverviews(lang);
+    for (const section of ['docs', 'travel'] as const) {
+      const articles = all.filter(article => article.section === section);
+      paths.push({ params: { lang, section, path: undefined }, props: { lang, section, group: articles } });
+      for (const category of new Set(articles.map(article => article.category))) {
+        const group = articles.filter(article => article.category === category);
+        const overview = overviews.find(article => article.category === category);
+        paths.push({ params: { lang, section, path: category }, props: { lang, section, category, group, overview } });
+        for (const article of group) {
+          paths.push({
+            params: { lang, section, path: category + '/' + article.slug },
+            props: { lang, section, article, group },
+          });
+        }
+      }
+    }
+  }
+  return paths;
+}
+
+const { lang, section, category, article, group, overview } = Astro.props;
+const labels = { zh: { docs: '开发文档', travel: '游记' }, en: { docs: 'Dev Docs', travel: 'Travel' } };
+const title = article?.title ?? (category ? group[0]?.categoryTitle : labels[lang][section]);
+const content = article ?? overview;
+const rendered = content ? await render(content.entry) : undefined;
+const Content = rendered?.Content;
+---
+
+<Layout {title} {lang} active={section}>
+  {article ? (
+    <ArticleReader {lang} {article} siblings={group} headings={rendered?.headings ?? []}>
+      {Content && lang === 'en' && content && <TranslationNote href={content.href.replace(/^\/en\//, '/zh/')} />}
+      {Content && <ArticleMedia {lang}><Content /></ArticleMedia>}
+    </ArticleReader>
+  ) : (
+    <ArticleArchive {lang} {section} {category} categoryTitle={category ? group[0]?.categoryTitle : undefined} articles={group}>
+      {Content && lang === 'en' && content && <TranslationNote href={content.href.replace(/^\/en\//, '/zh/')} />}
+      {Content && <ArticleMedia {lang}><Content /></ArticleMedia>}
+    </ArticleArchive>
+  )}
+  <button type="button" class="article-back-to-top" hidden>
+    <Icon name="arrow" size={16} />{lang === 'zh' ? '回到顶部' : 'Back to top'}
+  </button>
+</Layout>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('.article-back-to-top')!;
+  const title = document.querySelector<HTMLElement>('.article-title')!;
+  const observer = new IntersectionObserver(([entry]) => {
+    button.hidden = entry.boundingClientRect.bottom >= 0;
+  });
+  observer.observe(title);
+
+  button.addEventListener('click', () => {
+    title.focus({ preventScroll: true });
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+  });
+
+  for (const image of document.querySelectorAll<HTMLImageElement>('.article-image-frame > img')) {
+    if (image.complete) continue;
+    const frame = image.parentElement!;
+    frame.dataset.loading = '';
+    const settled = () => {
+      delete frame.dataset.loading;
+      image.removeEventListener('load', settled);
+      image.removeEventListener('error', settled);
+    };
+    image.addEventListener('load', settled);
+    image.addEventListener('error', settled);
+  }
+</script>

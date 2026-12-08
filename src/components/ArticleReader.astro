@@ -1,0 +1,80 @@
+---
+import type { Article, Lang } from '../lib/articles';
+import '../styles/articles.css';
+
+interface Props {
+  lang: Lang;
+  article: Article;
+  siblings: Article[];
+  headings: { depth: number; slug: string; text: string }[];
+}
+const { lang, article, siblings, headings } = Astro.props;
+const zh = lang === 'zh';
+const sectionTitle = article.section === 'docs' ? (zh ? '开发文档' : 'Documentation') : (zh ? '游记' : 'Travel journals');
+const sectionUrl = `/${lang}/${article.section}/`;
+const groupUrl = `${sectionUrl}${article.category}/`;
+const position = siblings.findIndex(entry => entry.href === article.href);
+const previous = siblings[position - 1];
+const next = siblings[position + 1];
+const toc = headings.filter(heading => heading.depth <= 3);
+---
+<div class="article-page">
+  <nav class="article-crumb" aria-label={zh ? '当前位置' : 'Breadcrumb'}>
+    <a href={`/${lang}/`}>{zh ? '首页' : 'Home'}</a><span aria-hidden="true">/</span>
+    <a href={sectionUrl}>{sectionTitle}</a><span aria-hidden="true">/</span>
+    <a href={groupUrl}>{article.categoryTitle}</a>
+  </nav>
+  <div class="reader">
+    <div class="reader-body">
+      <h1 class="article-title" tabindex="-1">{article.title}</h1>
+      {toc.length > 0 && <details class="small-toc"><summary>{zh ? '本文目录' : 'On this page'}</summary>
+        <ul>{toc.map(heading => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul>
+      </details>}
+      <article class="article-prose"><slot /></article>
+      <nav class="pager" aria-label={zh ? '同分类文章' : 'More in this category'}>
+        {previous && <a href={previous.href}><span>← {zh ? '上一篇' : 'Previous'}</span><strong>{previous.title}</strong></a>}
+        {next && <a class="next" href={next.href}><span>{zh ? '下一篇' : 'Next'} →</span><strong>{next.title}</strong></a>}
+      </nav>
+    </div>
+    <aside>
+      <div class="sidebar">
+        {toc.length > 0 && <nav aria-label={zh ? '本文目录' : 'On this page'}>
+          <h2>{zh ? '本文目录' : 'On this page'}</h2>
+          <ul>{toc.map(heading => <li class:list={[{nested: heading.depth === 3}]}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul>
+        </nav>}
+        <nav aria-label={article.categoryTitle}>
+          <h2><a href={groupUrl}>{article.categoryTitle}</a></h2>
+          <ul>{siblings.map(entry => <li><a href={entry.href} aria-current={entry.href === article.href ? 'page' : undefined}>{entry.title}</a></li>)}</ul>
+        </nav>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<style>
+  .reader { display:grid; grid-template-columns:minmax(0,1fr) minmax(10rem,14rem); gap:clamp(2rem,6vw,6rem); }
+  .reader-body { min-width:0; max-width:54rem; }
+  .article-title { border-bottom:1px solid var(--line); padding-bottom:1.3rem; margin-bottom:1.8rem; }
+  .sidebar { position:sticky; top:6rem; max-height:calc(100svh - 7rem); overflow-y:auto; padding-right:.6rem; }
+  .sidebar nav { margin-bottom:1.5rem; }
+  .sidebar h2,.small-toc summary { font-size:.86rem; font-weight:650; }
+  .sidebar ul { border-left:1px solid var(--line); margin:.65rem 0 0; padding-left:.8rem; list-style:none; }
+  .sidebar li,.small-toc li { font-size:.81rem; line-height:1.45; margin:.45rem 0; color:var(--muted); }
+  .sidebar .nested { padding-left:.6rem; }
+  .sidebar a[aria-current=page] { color:var(--ink); font-weight:700; }
+  .sidebar a:hover,.small-toc a:hover { text-decoration:underline; text-underline-offset:3px; }
+  .small-toc { display:none; }
+  .pager { border-top:1px solid var(--line); padding-top:1rem; margin-top:3rem; display:flex; justify-content:space-between; gap:1rem; }
+  .pager a { display:flex; flex-direction:column; gap:.35rem; }
+  .pager .next { margin-left:auto; text-align:right; }
+  .pager span { color:var(--muted); font-size:.78rem; }
+  .pager strong { font-size:.95rem; }
+  .pager a:hover strong { text-decoration:underline; }
+  @media(max-width:830px) {
+    .reader { display:block; }
+    .reader aside { display:none; }
+    .small-toc { display:block; padding:.9rem 1rem; border:1px solid var(--line); border-radius:7px; margin:0 0 1.5rem; }
+    .small-toc summary { cursor:pointer; }
+    .small-toc ul { margin:.7rem 0 0; padding-left:1.2rem; list-style:disc; }
+  }
+</style>

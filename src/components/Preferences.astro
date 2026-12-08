@@ -1,0 +1,175 @@
+---
+import Icon from './Icon.astro';
+import type { Language } from '../lib/site';
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const alternate = (language: Language) => Astro.url.pathname.replace(/^\/(zh|en)(?=\/|$)/, '/' + language);
+const languages = [{ id: 'zh', label: '简体中文' }, { id: 'en', label: 'English' }] as const;
+const themes = [
+  { id: 'light', icon: 'sun', label: zh ? '浅色' : 'Light' },
+  { id: 'dark', icon: 'moon', label: zh ? '深色' : 'Dark' },
+  { id: 'auto', icon: 'auto', label: zh ? '跟随系统' : 'System' },
+];
+const languageLabel = zh ? '语言' : 'Language';
+const themeLabel = zh ? '外观' : 'Appearance';
+---
+
+<div class="preference">
+  <button class="preference-trigger" type="button" aria-label={languageLabel} title={languageLabel} aria-controls="language-options" aria-expanded="false">
+    <Icon name="globe" size={17}/><span class="current-language">{zh ? '中文' : 'EN'}</span><span class="caret"><Icon name="down" size={12}/></span>
+  </button>
+  <div class="preference-panel" id="language-options" role="group" aria-label={languageLabel} inert>
+    {languages.map(({id, label}) => <a href={alternate(id)} data-language={id} lang={id} hreflang={id} aria-current={id === lang ? 'true' : undefined}>
+      <span>{label}</span><span class="check"><Icon name="check" size={15}/></span>
+    </a>)}
+  </div>
+  <noscript><a href={alternate(zh ? 'en' : 'zh')}>{zh ? 'English' : '简体中文'}</a></noscript>
+</div>
+<div class="preference">
+  <button class="preference-trigger theme-trigger" type="button" aria-label={themeLabel} title={themeLabel} aria-controls="theme-options" aria-expanded="false">
+    {themes.map(theme => <span data-icon={theme.id}><Icon name={theme.icon} size={18}/></span>)}
+    <span class="caret"><Icon name="down" size={12}/></span>
+  </button>
+  <div class="preference-panel" id="theme-options" role="group" aria-label={themeLabel} inert>
+    {themes.map(theme => <button type="button" data-theme-option={theme.id} aria-pressed="false">
+      <Icon name={theme.icon} size={16}/><span>{theme.label}</span><span class="check"><Icon name="check" size={15}/></span>
+    </button>)}
+  </div>
+</div>
+
+<script>
+  const menus = Array.from(document.querySelectorAll<HTMLElement>('.preference')).map(root => ({
+    root,
+    trigger: root.querySelector<HTMLButtonElement>('.preference-trigger')!,
+    panel: root.querySelector<HTMLElement>('.preference-panel')!,
+  }));
+  type Menu = typeof menus[number];
+  let opened: Menu | undefined;
+
+  function closeMenu(restoreFocus = false) {
+    if (!opened) return;
+    const { trigger, panel } = opened;
+    opened = undefined;
+    trigger.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) trigger.focus();
+    panel.inert = true;
+  }
+
+  function openMenu(menu: Menu) {
+    closeMenu();
+    opened = menu;
+    menu.panel.inert = false;
+    menu.trigger.setAttribute('aria-expanded', 'true');
+  }
+
+  for (const menu of menus) {
+    const { root, trigger, panel } = menu;
+    const options = Array.from(panel.querySelectorAll<HTMLElement>('a, button'));
+    trigger.addEventListener('click', () => opened === menu ? closeMenu() : openMenu(menu));
+    root.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && opened === menu) {
+        event.preventDefault();
+        closeMenu(true);
+        return;
+      }
+      if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      if (opened !== menu) openMenu(menu);
+      const index = options.indexOf(document.activeElement as HTMLElement);
+      let next = 0;
+      if (event.key === 'End') next = options.length - 1;
+      if (event.key === 'ArrowDown') next = (index + 1) % options.length;
+      if (event.key === 'ArrowUp') next = (Math.max(index, 0) + options.length - 1) % options.length;
+      options[next].focus();
+    });
+  }
+
+  function dismissOutside(event: Event) {
+    if (opened && !opened.root.contains(event.target as Node)) closeMenu();
+  }
+  document.addEventListener('pointerdown', dismissOutside);
+  document.addEventListener('focusin', dismissOutside);
+  window.addEventListener('pagehide', () => closeMenu());
+
+  const themeOptions = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-theme-option]'));
+  function syncThemeOptions() {
+    const value = document.documentElement.dataset.theme || 'auto';
+    for (const option of themeOptions) {
+      option.setAttribute('aria-pressed', String(option.dataset.themeOption === value));
+    }
+  }
+  for (const option of themeOptions) {
+    option.addEventListener('click', () => {
+      const value = option.dataset.themeOption!;
+      if (value === 'auto') delete document.documentElement.dataset.theme;
+      else document.documentElement.dataset.theme = value;
+      try { localStorage.setItem('site-theme', value); } catch {}
+      syncThemeOptions();
+      closeMenu(true);
+    });
+  }
+  // A page restored from the back/forward cache may have an older theme.
+  window.addEventListener('pageshow', () => {
+    try {
+      const saved = localStorage.getItem('site-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      else delete document.documentElement.dataset.theme;
+    } catch {}
+    syncThemeOptions();
+  });
+  syncThemeOptions();
+
+  const languageOptions = document.querySelectorAll<HTMLAnchorElement>('[data-language]');
+  function syncLanguageLinks() {
+    for (const option of languageOptions) {
+      option.search = location.search;
+      option.hash = location.hash;
+    }
+  }
+  syncLanguageLinks();
+  window.addEventListener('hashchange', syncLanguageLinks);
+  for (const option of languageOptions) {
+    option.addEventListener('click', event => {
+      try { localStorage.setItem('site-language', option.dataset.language!); } catch {}
+      if (option.hasAttribute('aria-current') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) event.preventDefault();
+      closeMenu(true);
+    });
+  }
+</script>
+
+<style>
+  .preference { position:relative; flex:none; }
+  .preference-trigger {
+    display:flex; align-items:center; justify-content:center; gap:5px; min-height:36px;
+    padding:0 6px; border-radius:6px; color:var(--muted); font-size:12px; font-weight:600; white-space:nowrap;
+    transition:color .15s,background-color .15s;
+  }
+  .preference-trigger:hover,.preference-trigger[aria-expanded=true] { background:var(--subtle); color:var(--ink); }
+  .caret { transition:transform .16s; }
+  [aria-expanded=true] .caret { transform:rotate(180deg); }
+  .theme-trigger [data-icon] { display:none; }
+  .theme-trigger [data-icon=auto],:global([data-theme=dark]) .theme-trigger [data-icon=dark],:global([data-theme=light]) .theme-trigger [data-icon=light] { display:block; }
+  :global(:root[data-theme]) .theme-trigger [data-icon=auto] { display:none; }
+  .preference-panel {
+    position:absolute; right:0; top:calc(100% + 9px); min-width:150px; padding:5px; z-index:2;
+    border:1px solid var(--line); border-radius:9px; background:var(--surface); box-shadow:0 8px 25px #15190f20;
+    transform-origin:top right; transform:translateY(-5px) scale(.97); opacity:0; visibility:hidden;
+    transition:opacity .15s ease,transform .17s ease,visibility 0s linear .17s;
+  }
+  [aria-expanded=true] + .preference-panel {
+    visibility:visible; opacity:1; transform:none; transition-delay:0s;
+  }
+  .preference-panel :is(a,button) {
+    display:flex; align-items:center; gap:9px; width:100%; padding:8px 10px;
+    border-radius:5px; color:var(--ink); text-align:start; font-size:13px; transition:background-color .14s;
+  }
+  .preference-panel :is(a,button):is(:hover,:focus-visible) { background:var(--subtle); }
+  .preference-panel :is([aria-current],[aria-pressed=true]) { color:var(--accent); }
+  .check { margin-left:auto; visibility:hidden; }
+  :is([aria-current],[aria-pressed=true]) .check { visibility:visible; }
+  @media(max-width:600px) {
+    .preference-trigger { min-width:34px; min-height:40px; padding:0 4px; gap:3px; }
+    .current-language { display:none; }
+  }
+</style>
