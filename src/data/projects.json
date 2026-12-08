@@ -597,7 +597,7 @@
   {
     "name": "JSON Editor",
     "language": [
-      "cn"
+      "zh-cn"
     ],
     "framework": "Tauri",
     "platform": [

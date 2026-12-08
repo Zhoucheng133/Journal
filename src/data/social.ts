@@ -14,8 +14,8 @@ export interface SocialProfile {
 
 export const socialProfiles: SocialProfile[] = [
   { name: 'GitHub', detail: '@Zhoucheng133', href: github, icon: 'github', tone: 'neutral' },
-  { name: { zh: '哔哩哔哩', en: 'Bilibili' }, href: 'https://space.bilibili.com/5129395', icon: 'bilibili', tone: 'pink' },
-  { name: 'osu!', href: 'https://osu.ppy.sh/users/11444852', icon: 'osu', tone: 'pink' },
+  { name: { zh: '哔哩哔哩', en: 'Bilibili' }, href: 'https://space.bilibili.com/5129395', icon: 'bilibili', tone: 'pink', detail: '-朱珠-' },
+  { name: 'osu!', href: 'https://osu.ppy.sh/users/11444852', icon: 'osu', tone: 'pink', detail: 'zhuzhu19' },
   { name: 'Docker Hub', href: 'https://hub.docker.com/repositories/zhouc1230', icon: 'docker', tone: 'blue' },
   { name: 'Microsoft Store', href: 'https://apps.microsoft.com/search/publisher?name=ZhouCheng', icon: 'microsoft', tone: 'blue' },
 ];
