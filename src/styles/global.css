@@ -25,8 +25,8 @@ button{cursor:pointer}
 .header-inner,.page-shell,.site-footer{width:min(1240px,calc(100% - clamp(36px,10vw,160px)));margin-inline:auto}
 .site-header{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
 .header-inner{display:flex;gap:30px;align-items:center;height:72px}
-.brand,.footer-brand{display:inline-flex;align-items:center;font-weight:760;letter-spacing:-.065em;font-size:25px;line-height:1}
-.brand img{margin-right:9px}.brand-suffix{color:var(--muted);font-weight:540}
+.brand,.footer-brand{display:inline-flex;align-items:center;font-weight:760;letter-spacing:-.03em;font-size:25px;line-height:1}
+.brand img{margin-right:9px}.brand-wordmark{display:inline}.brand-suffix{color:var(--muted);font-weight:540;margin-left:.18em;letter-spacing:-.02em}
 .site-nav,.header-actions{display:flex;align-items:center}.site-nav{gap:clamp(15px,2.1vw,34px);margin:auto;font-size:14px;font-weight:530}
 .site-nav a{display:inline-flex;align-items:center;min-height:40px;white-space:nowrap;transition:color .18s ease}
 .site-nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:6px}
@@ -40,7 +40,8 @@ button{cursor:pointer}
 .footer-brand{font-size:17px;gap:7px;color:var(--ink)}.footer-link{display:flex;align-items:center;gap:5px;margin-left:auto}
 @media(max-width:870px){
   .header-inner{height:61px;gap:12px}
-  .site-header .brand img{display:none}
+  .site-header .brand-wordmark{display:none}
+  .site-header .brand img{display:block;margin-right:0}
   .site-nav {
     position:absolute; inset:100% 0 auto; flex-direction:column; align-items:stretch;
     gap:0; padding:10px 5vw 16px; background:var(--surface); border-block:1px solid var(--line);
