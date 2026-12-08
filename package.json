@@ -7,10 +7,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/refresh-translations.mjs --if-installed && astro build",
+    "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "translate": "node scripts/refresh-translations.mjs"
+    "astro": "astro"
   },
   "dependencies": {
     "@formkit/auto-animate": "^0.11.0",
