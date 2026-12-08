@@ -34,19 +34,23 @@
 .article-prose .article-image-frame { width:fit-content; max-width:100%; margin:1.4rem auto; border-radius:6px; }
 .article-prose .article-image-link { cursor:zoom-in; }
 .article-image-frame > img { margin:0; }
-.article-image-frame[data-loading] > img:not([height]) { aspect-ratio:4 / 3; }
-.article-image-frame[data-loading]::after {
+/* The skeleton is rendered server-side and cleared by JS once the image settles.
+   Gated on `.js` so a scriptless (or failed-script) page never hides the image. */
+.js .article-image-frame[data-loading] > img:not([height]) { aspect-ratio:4 / 3; }
+.js .article-image-frame[data-loading]::after {
   content:""; position:absolute; inset:0; pointer-events:none; border-radius:inherit;
   background:var(--subtle);
 }
 @media (prefers-reduced-motion:no-preference) {
-  .article-image-frame[data-loading]::after {
+  .js .article-image-frame[data-loading]::after {
     background:linear-gradient(105deg,var(--subtle) 25%,var(--surface) 46%,var(--subtle) 66%);
     background-size:240% 100%;
     animation:article-image-shimmer 1.7s ease-in-out infinite;
   }
+  .js .article-image-frame.is-loaded > img { animation:article-image-reveal .32s ease both; }
 }
 @keyframes article-image-shimmer { from { background-position:100% 0; } to { background-position:-75% 0; } }
+@keyframes article-image-reveal { from { opacity:0; } to { opacity:1; } }
 .article-prose iframe { width:100%; max-width:100%; border:0; border-radius:6px; }
 .article-prose blockquote { border-left:3px solid var(--accent); color:var(--muted); padding:.1em 1em; }
 .article-prose blockquote p { margin:.4em 0; }

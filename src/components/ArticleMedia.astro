@@ -39,11 +39,11 @@ for (const { node, linked } of images) {
   if (alt === undefined) previewTag = previewTag.replace('<img ', '<img alt="' + (lang === 'zh' ? '文中插图' : 'Article illustration') + '" ');
   fragments.push(html.slice(cursor, start));
   if (linked) {
-    fragments.push('<span class="article-image-frame">' + previewTag + '</span>');
+    fragments.push('<span class="article-image-frame" data-loading>' + previewTag + '</span>');
   } else {
     const label = lang === 'zh' ? '查看原图' : 'View full-size image';
     const description = alt ? label + ' · ' + alt : label;
-    fragments.push('<a class="article-image-frame article-image-link" draggable="false" data-fancybox="gallery" data-type="image" href="' + src.replaceAll('"', '&quot;') + '" aria-label="' + description.replaceAll('"', '&quot;') + '">' + previewTag + '</a>');
+    fragments.push('<a class="article-image-frame article-image-link" data-loading draggable="false" data-fancybox="gallery" data-type="image" href="' + src.replaceAll('"', '&quot;') + '" aria-label="' + description.replaceAll('"', '&quot;') + '">' + previewTag + '</a>');
     imageCount++;
   }
   cursor = end;

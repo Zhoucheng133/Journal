@@ -13,6 +13,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
 <!doctype html>
 <html lang={zh ? 'zh-CN' : 'en'}>
 <head>
+  <script is:inline>document.documentElement.classList.add('js');</script>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <meta name="description" content={description || (zh ? 'ZhouC 的个人手记，收录开发笔记、旅行见闻与开源项目。' : 'Development notes, travel journals and independent projects by ZhouC.')} />

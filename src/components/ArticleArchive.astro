@@ -43,7 +43,7 @@ const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ?
     {Array.from(grouped, ([slug, items]) => {
       const image = categoryCovers[slug] ? `/media/articles/travel/${categoryCovers[slug]}` : items[0].image;
       return <a href={`${sectionUrl}${slug}/`} class="destination" draggable="false">
-        {image && <span class="article-image-frame destination-photo"><img draggable="false" src={articlePreview(image)} alt="" loading="lazy" width="720" height="430" /></span>}
+        {image && <span class="article-image-frame destination-photo" data-loading><img draggable="false" src={articlePreview(image)} alt="" loading="lazy" width="720" height="430" /></span>}
         <div class="destination-heading">
           <div>{countries[slug] && <span>{countries[slug]}</span>}<h2>{items[0].categoryTitle}</h2></div>
           <div class="destination-count">{labelCount(items.length)} <span aria-hidden="true">↗</span></div>
@@ -60,7 +60,7 @@ const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ?
   {category && <>
     <div class="day-list">
       {articles.map(article => <a class="archive-entry" href={article.href} draggable={travel && article.image ? "false" : undefined}>
-        {travel && article.image && <span class="article-image-frame entry-photo"><img draggable="false" src={articlePreview(article.image)} alt="" loading="lazy" width="144" height="100" /></span>}
+        {travel && article.image && <span class="article-image-frame entry-photo" data-loading><img draggable="false" src={articlePreview(article.image)} alt="" loading="lazy" width="144" height="100" /></span>}
         <div class="entry-text"><h2>{article.title}</h2>{article.description && article.description !== article.title && <p>{article.description}</p>}</div>
         <span class="entry-arrow" aria-hidden="true">↗</span>
       </a>)}
