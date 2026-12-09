@@ -1,8 +1,8 @@
 ---
-title: "Embedded Binary Files"
+title: "Bundled Binary Files"
 titleEn: "Bundling executables"
 order: 32
-hash: bebd6b8a7b76f210c884f6cbdfb5f254be31af7780996c0d298114d88d306e1f
+hash: 2bac7e8800a38af5f18cbd95a6299f7bf7b7a0947d370b07f13493d9fb4e471c
 ---
 
 > [!NOTE]

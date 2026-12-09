@@ -2,18 +2,18 @@
 title: "Day 1 · First impressions of Tokyo"
 titleEn: "Day 1 · First impressions of Tokyo"
 order: 1
-hash: 401de39549d08b01e5a31ca24529dd1ce6fadc880bfb80ca9de54fe360c88992
+hash: da04a3ebf85345956b0fba1300656f919fefd6d19a14b760ba60af1b559da247
 ---
 
 Today’s plan was just to take a casual stroll—after all, I didn’t have much time on my first day.
 
-Here’s the welcome poster at Narita Airport. By the way, Tokyo’s Narita Airport has a nickname: “Narita Breakup.” It refers to many couples who choose to break up after returning home from a trip there. So if you’re traveling with your partner, remember to pick Haneda Airport instead! (Just kidding 😂)
+Here’s the welcome poster at Narita Airport. By the way, Tokyo’s Narita Airport has a nickname: “Narita Breakup.” It refers to many couples who choose to break up after returning home from a trip there. So if you and your partner are traveling together, remember to pick Haneda Airport instead! (Just kidding 😂)
 
 ![Welcome Message](/content/travel/tokyo/day1/IMG_1974.webp)
 
-The rail transit is on the B1 level, which was extremely crowded. Although I’d already activated a Suica card on my phone, I still needed to pick up the JR Pass I’d applied for—the `Tokyo Wide Area Pass`.
+The rail transit is located on the B1 level, which was incredibly crowded. Although I’d already activated a Suica card on my phone, I still needed to pick up the JR Pass I’d applied for: the `Tokyo Wide Area Pass`.
 
-> [!NOTE] The Tokyo Wide Area Pass is no longer available.
+> [!NOTE] The Tokyo Wide Area Pass has been discontinued.
 > If you’re not someone who enjoys aimlessly riding trains, most current JR Passes aren’t really worth it.
 
 ![Airport Station](/content/travel/tokyo/day1/IMG_1978.webp)
@@ -26,7 +26,7 @@ But in the Kansai region (cities like Osaka and Kyoto), it’s the opposite—wh
 ![Elevator](/content/travel/tokyo/day1/IMG_1991.webp)
 
 Since *Suzume no Tojimari* was currently playing in theaters, I immediately visited one of its real-life inspirations: Ochanomizu Station (御茶ノ水).  
-The station itself is quite interesting too. The upper level serves JR East’s Chuo Line and Sobu Line, while the lower level has the Marunouchi Line subway.
+The station itself is quite interesting too. The upper level serves JR East’s Chuo Line and Sobu Line, while the lower level is for the Marunouchi Line subway.
 
 ![Ochanomizu Station](/content/travel/tokyo/day1/DSC08041.webp)
 

@@ -1,11 +1,11 @@
 ---
-title: "Grid Layout"
+title: "Grid layout"
 titleEn: "Grid layout"
 order: 3
-hash: 7a707414bb79319ef93a3feffb47aef6245a401ddd65ca204274f0b2ee4c0584
+hash: 78fb9e0375d135e92ddf8bf3c034851c02dab83b68dbfe2bd9786f6b3982fa65
 ---
 
-## General Grids
+## General Grid
 
 Imagine the outer `Container` as a grid divided into columns of length `x` and rows of width `y`. Content is then placed based on how many columns and rows it occupies, for example:
 
@@ -70,9 +70,9 @@ Now we can create `cells` within this grid.
 
 For inner `cells`, first determine their position based on the diagram above. For example, suppose I want a cell that spans 2 columns and 2 rows, located in the middle-bottom of the grid.
 
-This means the desired `cell` should span columns 2 to 4 (i.e., -3 to -1) and rows 2 to 4 (i.e., -4 to -2).
+This means the desired `cell` spans columns 2 to 4 (i.e., -3 to -1) and rows 2 to 4 (i.e., -4 to -2).
 
-The corresponding code would be:
+The corresponding code is:
 
   ```css
   .cell{
@@ -89,7 +89,7 @@ This gives us the cell with the desired position and size:
 
 <img src="/content/dev/css/grid3.webp" width="400px">
 
-Bonus: For a Grid layout design tool (equal spacing), [jump to Gitee here](https://gitee.com/Ryan-zhou/grid-layout-gui).
+Additionally, for a Grid layout design tool (equal spacing), [visit this Gitee page](https://gitee.com/Ryan-zhou/grid-layout-gui).
 
 ## Designed as Separate Rows/Columns
 

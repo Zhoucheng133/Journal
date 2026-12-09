@@ -2,10 +2,10 @@
 title: "Tokyo"
 titleEn: "Tokyo"
 order: 0
-hash: 8200e77a5e0ca5a8d5efeabddf748235aea2faf16b3d7c86ac6b623943f25293
+hash: dbfa74dd1d7ec865f1911d1c34270bd9677cf44d7d9c0bbdb89251998bda45db
 ---
 
-> [!NOTE] Date  
+> [!NOTE] Time Period  
 > April 9, 2023 – April 14, 2023
 
 ## General Itinerary
@@ -14,5 +14,5 @@ The pandemic had just ended, and there weren't many direct flights from China to
 
 ![Boarding](/content/travel/tokyo/IMG_1967.webp)
 
-My accommodation was near Kinshicho Station in Sumida Ward: Sotetsu Fresa Inn Tokyo Kinshicho, which is likely translated as “Sotetsu Inn.”  
+My accommodation was near Kinshicho Station in Sumida Ward: Sotetsu Fresa Inn Tokyo Kinshicho, which is probably best translated as “Sotetsu Inn.”  
 It’s very close to the Tokyo Skytree (within walking distance), and the station itself serves as a minor transportation hub, making it extremely convenient.

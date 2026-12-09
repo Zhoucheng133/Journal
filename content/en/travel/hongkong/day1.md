@@ -2,7 +2,7 @@
 title: "Day 1 · First Arrival in Hong Kong"
 titleEn: "Day 1 · Arriving in Hong Kong"
 order: 1
-hash: 549883091e487901c92da76dbd9cd16c9fe30908fb520a391b46607a314ccbc9
+hash: 9cc530d4423fdd428ecc7bc9ff02cfc29f816a72a7b42df8b40e9b04e0e49eca
 ---
 
 For this trip to Hong Kong, I flew with China Eastern Airlines (a bit of a luxury for a budget traveler like me—no budget airline this time!). Since my flight was at 3:00 PM from Nanjing Lukou Airport, I had lunch beforehand at Nanjing South Railway Station.
@@ -22,24 +22,24 @@ However, I never expected the airport buses here to be just as ridiculously pric
 
 ![Bus Fare](/content/travel/hongkong/day1/IMG_6123.webp)
 
-That said, the design of this bus is actually quite nice. It’s a double-decker bus with a large luggage compartment at the front of the lower deck, complete with cameras so you can see your bags on the display screen from the upper level.
+That said, the design of this bus is actually quite good. It’s a double-decker bus with a large luggage compartment at the front on the lower level, complete with cameras. This way, you can see your luggage on the display screen from the upper deck.
 
 ![Camera](/content/travel/hongkong/day1/IMG_6125.webp)
 
-On the way into the city, I could already spot Hong Kong’s distinctive residential buildings. The spacing between them would probably not even meet regulations back in mainland China.
+On the way into the city, I could already spot Hong Kong’s distinctive residential buildings. The spacing between them would probably not even meet regulations in mainland China.
 
 ![Hong Kong Residences](/content/travel/hongkong/day1/IMG_6131.webp)
 
-As expected in Hong Kong, my accommodation was also extremely cramped. I can only say it was a good thing I brought a small suitcase (a 24-inch one), as it could still be opened with some effort. Any larger than that, and I doubt it would have fit at all.
+As expected, my accommodation in Hong Kong was also extremely cramped. I can only say it was a relief that I brought a small suitcase (a 24-inch one), so at least it could be fully opened. Any larger than that, and I doubt it would have fit at all.
 
 ![Accommodation](/content/travel/hongkong/day1/DSC_0127.webp)
 
-Another interesting thing about my hotel: first, there were only three rooms per floor (which shows how small the building’s footprint must be). Second, some of the appliances here seemed to have been bought from mainland China—the router was even plugged directly into a converter, haha (though I brought my own one too).
+Another interesting thing about my hotel: each floor had only three rooms (which shows just how small the building’s footprint is). Also, some of the appliances here seemed to be bought from mainland China—the router was even plugged directly into a converter, haha (though I brought my own one too).
 
-By the way, when I went to Central to buy a lens, there happened to be a Mixue Ice Cream & Tea nearby. I took a quick look at the prices:
+By the way, when I went to Central to buy a lens, there happened to be a Mixue Ice Cream & Tea nearby. I took a quick look at their prices:
 
 ![Mixue Ice Cream & Tea](/content/travel/hongkong/day1/IMG_6142.webp)
 
 Well, that’s pretty expensive... And it feels like most people buying Mixue in Hong Kong are from mainland China.
 
-It started raining as I was heading back. Even though I’ve always been a “sunny-day charm” type of traveler on my trips (self-proclaimed, hahaha), with rain being practically unheard of, it seems that luck ran out this time.
+It started raining as I was heading back. Even though I’ve always been a “sunny-day traveler” on my trips (self-proclaimed, hahaha), with rain being practically unheard of, it seems that luck ran out this time.
