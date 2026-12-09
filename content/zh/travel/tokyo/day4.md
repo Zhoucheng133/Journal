@@ -7,60 +7,60 @@ order: 4
 今天计划去镰仓，坐的是最快的舞女号列车  
 这车真的很贵，要不是我买的JR Pass，我都不会选这个车
 
-![舞女1](/content/travel/tokyo/day4/assets/IMG_2188.webp)
+![舞女1](/content/travel/tokyo/day4/IMG_2188.webp)
 
 所以理所应当的，车上空无一人，我几乎承包整节车厢……
 
-![舞女1](/content/travel/tokyo/day4/assets/IMG_2189.webp)
+![舞女1](/content/travel/tokyo/day4/IMG_2189.webp)
 
 我坐到大船站就下车了  
 实际上这里离镰仓是有一些距离的，我坐到这里的原因便是我想体验全球极少数的悬挂式列车——湘南单轨电车  
 这个车从大船站到江之岛站，我刚好可以做到终点站  
 顺便一提这个车真的很晃，而且轨道在上面，还和一般意义的摇晃不一样，emmmm，就很难形容
 
-![湘南单轨电车](/content/travel/tokyo/day4/assets/IMG_2200.webp)
+![湘南单轨电车](/content/travel/tokyo/day4/IMG_2200.webp)
 
 说到镰仓，最有名的景点肯定是这里——  
 灌篮高手的取景地，镰仓高校前  
 我去的时候国内的国际旅游才开始慢慢开放，但是这里已经聚集了非常非常多的人  
 各位来的时候一定要注意安全，站在路边拍就好，不要站在路中间和轨道上
 
-![镰仓高校前](/content/travel/tokyo/day4/assets/DSC08298.webp)
+![镰仓高校前](/content/travel/tokyo/day4/DSC08298.webp)
 
 不过我觉得这个有轨电车非常神奇的是从居民楼家后院穿梭，这些居民真的不嫌吵么……
 
-![江之岛电铁](/content/travel/tokyo/day4/assets/IMG_2223.webp)
+![江之岛电铁](/content/travel/tokyo/day4/IMG_2223.webp)
 
 那么下面就是正经的景点——江之岛  
 这个地方相信很多人，只要是看过日剧或者动画多少都听说过，也许是离东京市区最近最有名的自然景点了  
 
-![江之岛](/content/travel/tokyo/day4/assets/DSC08338.webp)
+![江之岛](/content/travel/tokyo/day4/DSC08338.webp)
 
 这个岛的地形比较奇特，但是也许就是这样才造就了这里的名气吧  
 所以一上岛就要开始爬山了  
 不知道为什么日本很多自然景观的地方都有神社
 
-![入口](/content/travel/tokyo/day4/assets/DSC08346.webp)
+![入口](/content/travel/tokyo/day4/DSC08346.webp)
 
-![神社](/content/travel/tokyo/day4/assets/DSC08354.webp)
+![神社](/content/travel/tokyo/day4/DSC08354.webp)
 
 说到这个爬山，这里你可以选择花钱坐电梯，我甚至还买了一个单程票  
 我的建议是别买，山也不高，坐电梯很无趣  
 看看旁边的景色不好嘛
 
-![景色](/content/travel/tokyo/day4/assets/DSC08360.webp)
+![景色](/content/travel/tokyo/day4/DSC08360.webp)
 
 除了在花鸟市场，第一次见过那么多乌龟，还是野生的
 
-![乌龟](/content/travel/tokyo/day4/assets/DSC08359.webp)
+![乌龟](/content/travel/tokyo/day4/DSC08359.webp)
 
 在爬到山顶之后，还会有一个下山（从岛的另一边下山）  
 下山的这边比较陡峭，而且你想做电梯也没有，注意安全  
 走到尽头叫做稚儿渊，当时浪很大，景色非常壮观
 
-![稚儿渊1](/content/travel/tokyo/day4/assets/DSC08402.webp)
+![稚儿渊1](/content/travel/tokyo/day4/DSC08402.webp)
 
-![稚儿渊2](/content/travel/tokyo/day4/assets/DSC08369.webp)
+![稚儿渊2](/content/travel/tokyo/day4/DSC08369.webp)
 
 再往里走叫江之岛岩屋，但是当时因为什么缘故没有开放，所以里面是什么样子就不得而知了  
 当时这天气非常怪异，我都感觉要下雨了（然而并没有）
@@ -68,9 +68,9 @@ order: 4
 之后我便坐公交返回大船站然后坐舞女号回东京  
 第一次坐日本公交车，感觉有一个显示屏提示从哪站上车需要多少钱的那个功能挺有意思的
 
-![公交车](/content/travel/tokyo/day4/assets/IMG_2236.webp)
+![公交车](/content/travel/tokyo/day4/IMG_2236.webp)
 
 晚上在东京市区随便逛了逛  
 第一次见到真的哈苏相机，但是兜比较干净，我怕弄出问题就不用回国了……所以没有上手
 
-![哈苏](/content/travel/tokyo/day4/assets/IMG_2255.webp)
+![哈苏](/content/travel/tokyo/day4/IMG_2255.webp)

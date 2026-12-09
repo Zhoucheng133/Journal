@@ -8,39 +8,39 @@ order: 5
 
 从京都前往奈良的电车会经过一个车站叫做“大和西大寺”，这个车站表面上看只是一个普通的换乘车站，但是——这是安倍桑遭到枪击的车站……
 
-![大和西大寺站](/content/travel/osaka/day5/assets/IMG_5677.webp)
+![大和西大寺站](/content/travel/osaka/day5/IMG_5677.webp)
 
 如果各位来到奈良旅游，最好坐近铁而不是JR线，因为近铁离奈良公园比较近，如果你坐JR可能需要坐公交车
 
 近铁奈良站的站牌上有一只小鹿，彰显奈良这个地方的特色
 
-![近铁奈良站](/content/travel/osaka/day5/assets/IMG_5680.webp)
+![近铁奈良站](/content/travel/osaka/day5/IMG_5680.webp)
 
 其实我个人感觉奈良公园是一块区域，在出了近铁奈良站往前走一会儿就可以看到小鹿了（所以有小鹿的地方就是奈良公园？）  
 另外一路上都有卖鹿饼的，而且都是统一价（感觉是商量好的）我觉得它们应该不愁吃的，所以我并没有买
 
-![小鹿1](/content/travel/osaka/day5/assets/DSC_2028.webp)
+![小鹿1](/content/travel/osaka/day5/DSC_2028.webp)
 
-![小鹿2](/content/travel/osaka/day5/assets/DSC_2065.webp)
+![小鹿2](/content/travel/osaka/day5/DSC_2065.webp)
 
 除了奈良公园本身，离车站最近的景点就是兴福寺，我买了门票，但是后来发现完全没有必要……因为你完全可以在外面拍建筑，不需要买门票进去，进去之后我只有一些文物展出（显然我兴趣不是很大），而且这些文物还有一些不在……（里面的文物不允许拍照）
 
-![兴福寺](/content/travel/osaka/day5/assets/DSC_2032.webp)
+![兴福寺](/content/travel/osaka/day5/DSC_2032.webp)
 
 接下来便是奈良最有名的一个景点——东大寺，东大寺本体其实经过很多次重建，因此东大寺最有历史感的则是这个大门
 
-![东大寺门](/content/travel/osaka/day5/assets/DSC_2070.webp)
+![东大寺门](/content/travel/osaka/day5/DSC_2070.webp)
 
 在东大寺门旁边有一个提示，意思是进入大门之后就不要喂鹿了，但是实际上大门里面仍然有很多鹿，不过这里面的鹿感觉情绪稳定，感觉是“佛系鹿”
 
-![东大寺鹿](/content/travel/osaka/day5/assets/DSC_2141.webp)
+![东大寺鹿](/content/travel/osaka/day5/DSC_2141.webp)
 
 那么下面就是东大寺本体了，这是号称世界上最大的木质建筑，但是实际上目前这个建筑也有一些钢筋混泥土隐藏在里面做支撑，所以这也不算纯粹的木质建筑  
 另外有很多人觉得这属于“唐风建筑“，但是后面各位就知道了这和”唐风“并没有什么关系
 
-![东大寺1](/content/travel/osaka/day5/assets/DSC_2139.webp)
+![东大寺1](/content/travel/osaka/day5/DSC_2139.webp)
 
-![东大寺2](/content/travel/osaka/day5/assets/DSC_2098.webp)
+![东大寺2](/content/travel/osaka/day5/DSC_2098.webp)
 
 东大寺和前面的兴福寺一样，如果你没有什么兴趣，可以只在外面看看拍拍照，想要进去的话可以买门票，因为东大寺算是奈良最有名的景点了，我还是选择买票进去看看
 
@@ -49,15 +49,15 @@ order: 5
 东大寺进去之后就可以看到奈良大佛，顺带一提，因为东大寺经过多次的重建，建筑面积反而是越来越小的，导致这个佛像看上去有点顶天立地的感觉，不是很能理解为什么会越修越小  
 （注意，有一些佛像不允许拍照，奈良大佛是可以拍照的）
 
-![奈良大佛](/content/travel/osaka/day5/assets/DSC_2112.webp)
+![奈良大佛](/content/travel/osaka/day5/DSC_2112.webp)
 
 在佛像的背后有历代的东大寺的模型，初代的东大寺长这样的，所以唯一能说得上“唐风”的就是这个初代东大寺，而现在的东大寺（第三代）完全是重新设计的新建筑
 
-![东大寺模型1](/content/travel/osaka/day5/assets/DSC_2120.webp)
+![东大寺模型1](/content/travel/osaka/day5/DSC_2120.webp)
 
 下面这个是近代重新修建的东大寺，可以明显看出来经过日式“改进”的唐风建筑，中间多了一个凸起，并且屋檐变得比原来明显陡峭很多
 
-![东大寺模型2](/content/travel/osaka/day5/assets/DSC_2125.webp)
+![东大寺模型2](/content/travel/osaka/day5/DSC_2125.webp)
 
 在这个模型另一边有一个柱子下面有一个洞，很多人排队从这个洞钻过去，据说这个洞是和大佛的鼻孔一样大，穿过去可以增长智慧（……）  
 这个其实非常窄，很多人钻过去还是挺费劲的
@@ -66,49 +66,49 @@ order: 5
 
 不过在外面拍照还是很好看的，非常像Windows XP那个默认的壁纸
 
-![若草山](/content/travel/osaka/day5/assets/DSC_2153_1.webp)
+![若草山](/content/travel/osaka/day5/DSC_2153_1.webp)
 
 再往东边走有一个下坡楼梯，这个楼梯感觉除了不是红色的，特别像《你的名字》里最后一幕男女主见面的那个楼梯哈哈哈哈
 
-![楼梯](/content/travel/osaka/day5/assets/DSC_2164.webp)
+![楼梯](/content/travel/osaka/day5/DSC_2164.webp)
 
 再往里走就是春日大社，这也算奈良最有名的景点之一了，入口附近的石灯笼就非常有氛围
 
-![石灯笼1](/content/travel/osaka/day5/assets/DSC_2180.webp)
+![石灯笼1](/content/travel/osaka/day5/DSC_2180.webp)
 
-![石灯笼2](/content/travel/osaka/day5/assets/DSC_2192.webp)
+![石灯笼2](/content/travel/osaka/day5/DSC_2192.webp)
 
 另外看到一只母鹿给小鹿喂奶（感觉出生在这里还是非常不错的，至少不愁吃哈哈哈哈）
 
-![小鹿](/content/travel/osaka/day5/assets/DSC_2183.webp)
+![小鹿](/content/travel/osaka/day5/DSC_2183.webp)
 
 周围一圈有石灯笼的地区非常大，但是春日大社内部并不大，这也是春日神社的总社
 
-![大社入口](/content/travel/osaka/day5/assets/DSC_2200.webp)
+![大社入口](/content/travel/osaka/day5/DSC_2200.webp)
 
 春日大社里以吊灯笼而闻名，所以一进门顺着指引路线就能看到一排吊灯笼  
 其实这些灯笼感觉应该不是原件，或者可能是原件和仿品混在一起的，能明显看出来有的比较新，有的比较旧
 
-![吊灯笼1](/content/travel/osaka/day5/assets/DSC_2202.webp)
+![吊灯笼1](/content/travel/osaka/day5/DSC_2202.webp)
 
-![吊灯笼1](/content/travel/osaka/day5/assets/DSC_2209.webp)
+![吊灯笼1](/content/travel/osaka/day5/DSC_2209.webp)
 
 换个角度看看春日大社
 
-![春日大社](/content/travel/osaka/day5/assets/DSC_2211.webp)
+![春日大社](/content/travel/osaka/day5/DSC_2211.webp)
 
 离奈良我打算坐公交车去近铁车站的时候发现，原来我从若草山来的那条路不是正门，正门有一个神鹿的雕像
 
-![神鹿](/content/travel/osaka/day5/assets/DSC_2216.webp)
+![神鹿](/content/travel/osaka/day5/DSC_2216.webp)
 
 讲一个我从奈良去大阪购物的时候一个非常有趣的事情，有一群老外（欧美人）坐在我旁边，他们做到日本桥站就下车了，结果下车之后在站台绕了一圈又上车了，应该是下错站了，我本来觉得挺奇怪，后来发现日本桥(Nihonbashi)和难波(Namba)好像某种意义上的确挺像的哈哈哈哈
 
 然后我就去Bic Camera逛了一圈，感觉日本的这种数码商店种类真的很齐全（国内我知道的比较有名的这类店就是顺电，但是Bic Camera感觉更像是主要卖电子产品的杂货铺）  
 不过在这里有很多国内基本买不到的东西哈哈哈
 
-![5090](/content/travel/osaka/day5/assets/IMG_5716.webp)
+![5090](/content/travel/osaka/day5/IMG_5716.webp)
 
 最后我打算看看大阪车站，之前虽然路过没仔细看  
 大阪站一直上楼可以来到一块区域叫做时空广场，不得不说虽然这个车站总面积和国内很大大型高铁站相比不值一提，但是这个车站本身还是非常有特色的
 
-![时空广场](/content/travel/osaka/day5/assets/DSC_2222.webp)
+![时空广场](/content/travel/osaka/day5/DSC_2222.webp)

@@ -11,11 +11,11 @@ order: 3
 
 不得不说清水寺的牌匾上写的字体好有个性……
 
-![清水寺牌匾](/content/travel/osaka/day3/assets/DSC_1475.webp)
+![清水寺牌匾](/content/travel/osaka/day3/DSC_1475.webp)
 
 清水寺入口处有一个大平台，在这里可以俯瞰京都市全貌，不得不说京都的建筑真的非常矮，只有京都塔独树一帜
 
-![清水寺门口](/content/travel/osaka/day3/assets/DSC_1489.webp)
+![清水寺门口](/content/travel/osaka/day3/DSC_1489.webp)
 
 清水寺入口进入之后便是清水舞台（感觉日本的这些旅游景点非常的直截了当，开门见山）
 
@@ -24,7 +24,7 @@ order: 3
 
 在清水舞台转过去之后便可以看到清水舞台和京都塔同框
 
-![清水舞台1](/content/travel/osaka/day3/assets/DSC_1496.webp)
+![清水舞台1](/content/travel/osaka/day3/DSC_1496.webp)
 
 旁边便是那个很多查清水寺看到的经典机位，我去的时候因为非常早，所以还没有什么人
 
@@ -32,21 +32,21 @@ order: 3
 
 名侦探柯南里的新一和兰少有的能在一起约会的场所哈哈哈哈
 
-![清水舞台2](/content/travel/osaka/day3/assets/DSC_1498.webp)
+![清水舞台2](/content/travel/osaka/day3/DSC_1498.webp)
 
 在往前走遍可以看到另外一个清水寺标志性建筑，三重塔，这应该也算是一个比较经典的机位
 
-![三重塔](/content/travel/osaka/day3/assets/DSC_1506.webp)
+![三重塔](/content/travel/osaka/day3/DSC_1506.webp)
 
 但是不知道有没有人考虑过一个问题，就是清水寺为什么叫清水寺，他既然叫这个名字，那肯定有出处，于是在绕了一圈下楼之后便可以看到名字的出处了
 
 比较奇怪的是，感觉我好像几乎没有见到这个招牌，大多数人都是为了看清水舞台来的
 
-![清水1](/content/travel/osaka/day3/assets/DSC_1512-已增强-NR.webp)
+![清水1](/content/travel/osaka/day3/DSC_1512-已增强-NR.webp)
 
 在清水舞台上也可以看到音羽瀑布，这个泉水是可以饮用的，各位来得早（来的迟就要排队了）可以用旁边的长柄勺子取点水喝（用手捧着，不是直接用这个勺子喝的），我来的很早但是我对喝这个泉水没啥兴趣……
 
-![清水2](/content/travel/osaka/day3/assets/DSC_1493.webp)
+![清水2](/content/travel/osaka/day3/DSC_1493.webp)
 
 然后，就没有然后了……  
 我当时都愣了一下，这样绕了一圈就出来了，感觉日本的景点没有国内那种弯弯绕，看完就结束了
@@ -54,32 +54,32 @@ order: 3
 出去的时候刚好可以从二三年坂去看看法观寺，并且好巧不巧拍到一张这样的照片  
 顺带一提，这张照片是经过处理的，本来这个手机旁边有一个游客，但是后来我灵机一动，去京都的苹果直营店借用那边的iPhone把旁边的游客AI去除了（日本的iPhone有这个AI去除人像功能，国行的这个功能被阉割了）
 
-![二三年坂](/content/travel/osaka/day3/assets/DSC_1529.webp)
+![二三年坂](/content/travel/osaka/day3/DSC_1529.webp)
 
 说到法观寺，这也是介绍京都景色的常客了，可能因为周围的建筑都非常矮，显得这个塔非常独特吧
 
-![法观寺](/content/travel/osaka/day3/assets/DSC_1536.webp)
+![法观寺](/content/travel/osaka/day3/DSC_1536.webp)
 
 那么下一站便是伏见稻荷大社，因为旁边有京阪本线，所以还是比较方便——但是又比较坑……  
 因为我到车站的时候来的第一趟车是快车，如果我上车就把伏见稻荷站直接跨过去了，各位坐车的时候注意一下
 
 伏见稻荷站还是挺有特色的，车站风格都是稻荷大社风格，车站旁边还有一个小狐狸
 
-![伏见稻荷站1](/content/travel/osaka/day3/assets/DSC_1590.webp)
+![伏见稻荷站1](/content/travel/osaka/day3/DSC_1590.webp)
 
-![伏见稻荷站2](/content/travel/osaka/day3/assets/IMG_5543.webp)
+![伏见稻荷站2](/content/travel/osaka/day3/IMG_5543.webp)
 
 感觉JR的伏见稻荷站稍微近一些，不过从京阪本线走也并不远，多过一座桥的距离
 
 不知道为什么，伏见稻荷大社和清水寺理论上没啥关联，而且一个是日本神教一个是佛教，但是两者的建筑风格感觉一模一样。但是伏见稻荷大社的狐狸元素多一些
 
-![伏见稻荷大社](/content/travel/osaka/day3/assets/DSC_1552.webp)
+![伏见稻荷大社](/content/travel/osaka/day3/DSC_1552.webp)
 
 伏见稻荷大社是不需要门票可以直接进去的，里面也有很多神社的工作人员（真的能看到不少巫女）
 
 另外里面建筑上会有白色的纸（学名叫做纸垂），这也是日本神社的一个标志性的符号
 
-![纸垂](/content/travel/osaka/day3/assets/DSC_1556.webp)
+![纸垂](/content/travel/osaka/day3/DSC_1556.webp)
 
 另外旁边有很多卖纪念品，包括御守、迷你鸟居的，我买了俩迷你鸟居和一个御守，我一个朋友非常希望我帮他带一个，他觉得伏见稻荷大社的御守是最灵的。至于那个迷你鸟居，按照神社的习俗是写上愿望然后挂在一个绳子上，但是我直接当一个纪念品带回家（我看说明也是可以的）
 
@@ -88,18 +88,18 @@ order: 3
 
 虽然说早有预期，但是人还是非常的多……
 
-![千本鸟居入口](/content/travel/osaka/day3/assets/DSC_1561.webp)
+![千本鸟居入口](/content/travel/osaka/day3/DSC_1561.webp)
 
-![千本鸟居1](/content/travel/osaka/day3/assets/DSC_1562.webp)
+![千本鸟居1](/content/travel/osaka/day3/DSC_1562.webp)
 
-![千本鸟居2](/content/travel/osaka/day3/assets/DSC_1580.webp)
+![千本鸟居2](/content/travel/osaka/day3/DSC_1580.webp)
 
 顺带一提，千本鸟居本身是一座山，但是景色比较千篇一律。虽然这么说，我建议个人即便不爬到山顶也稍微往上走走，因为上面的人少一些，可以自在得拍照/享受一下
 
 我并没有爬到山顶，爬到一半我就下山了，原因很简单——下雨了……  
 不知道是不是山上天气多变，但是我还是选择返回，顺便在路上的Chikawa商店带一些纪念品，这家店是一个特别店，里面有很多商品其他店买不到
 
-![Chikawa](/content/travel/osaka/day3/assets/DSC_1586.webp)
+![Chikawa](/content/travel/osaka/day3/DSC_1586.webp)
 
 之后我回去睡了一觉（早上为了在清水寺的时候人少一些，起床很早）
 
@@ -108,15 +108,15 @@ order: 3
 这里叫做鸭川公园，在《玉子的爱情故事》里有一幕就是发生在这里，我印象中当时玉子（女主）掉到鸭川里的时候，满屏幕的“她坠入了爱河”哈哈哈哈  
 能明显看出来当时处于枯水期，感觉光脚下去也没有问题（开玩笑）
 
-![鸭川公园](/content/travel/osaka/day3/assets/DSC_1632.webp)
+![鸭川公园](/content/travel/osaka/day3/DSC_1632.webp)
 
 在鸭川公园的旁边便是“玉子市场”的原型——出町商店街，这条商店街里还是非常有生活气息的，有卖书的，卖菜的等等，也有动画里卖花的店，但是不得不说我看了一圈没看到有卖年糕的，我甚至在一家卖豆腐的店旁边站了好久，看了半天才发现是卖豆腐的（笑死）
 
-![商店街](/content/travel/osaka/day3/assets/DSC_1676.webp)
+![商店街](/content/travel/osaka/day3/DSC_1676.webp)
 
 不过商店街里的确悬挂着一些动物，比如这个：
 
-![商店街里悬挂的鱼](/content/travel/osaka/day3/assets/DSC_1640.webp)
+![商店街里悬挂的鱼](/content/travel/osaka/day3/DSC_1640.webp)
 
 那么今天的最后一个行程就是八坂神社，这个神社实际上离我住的地方非常近，离清水寺实际上也挺近的，所以说各种意义上绕回头了
 
@@ -124,18 +124,18 @@ order: 3
 
 这个门感觉应该算是正门（朝西），离车站比较近
 
-![八坂神社1](/content/travel/osaka/day3/assets/DSC_1692.webp)
+![八坂神社1](/content/travel/osaka/day3/DSC_1692.webp)
 
 另外一个门朝南，这个方向也是朝清水寺方向，有一些网上的攻略会推荐从清水寺直接走过来，但是清水寺关门比较早，而八坂神社这里晚上比较出片一些，所以我并没有直接从清水寺走过来
 
-![八坂神社2](/content/travel/osaka/day3/assets/DSC_1707.webp)
+![八坂神社2](/content/travel/osaka/day3/DSC_1707.webp)
 
 夜幕降临的时候，八坂神社最出名的就是正对着南门的那个红灯笼，讲道理这个灯笼本身并没有什么特别的，只是比较出片，所以也成为很多人的打卡点
 
-![八坂神社3](/content/travel/osaka/day3/assets/DSC_1771.webp)
+![八坂神社3](/content/travel/osaka/day3/DSC_1771.webp)
 
 但是我最喜欢的还是西门的景色，这样晚上可以拍到神社大门和背后车水马龙同框，我还是挺喜欢这种感觉的，有一种现代和传统碰撞的感觉
 
-![西门1](/content/travel/osaka/day3/assets/DSC_1789.webp)
+![西门1](/content/travel/osaka/day3/DSC_1789.webp)
 
-![西门2](/content/travel/osaka/day3/assets/DSC_1798.webp)
+![西门2](/content/travel/osaka/day3/DSC_1798.webp)
