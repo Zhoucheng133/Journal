@@ -19,12 +19,17 @@ export const travelDestinations: TravelDestination[] = [
     slug: 'beijing',
     title: { zh: '北京', en: 'Beijing' },
     country: { zh: '中国', en: 'China' },
-    cover: '/content/travel/beijing/IMG_20190618_101939.webp',
+    cover: '/content/travel/beijing/day2/IMG_20190618_101939.webp',
     days: [
       {
         slug: 'day1',
         title: { zh: '第1天 · 抵达北京', en: 'Day 1 · Arrival in Beijing' },
-        cover: '/content/travel/beijing/IMG_20190617_124224.webp',
+        cover: '/content/travel/beijing/day1/IMG_20190617_124224.webp',
+      },
+      {
+        slug: 'day2',
+        title: { zh: '第2天 · 从故宫到南锣鼓巷', en: 'Day 2 · From the Palace Museum to Nanluoguxiang' },
+        cover: '/content/travel/beijing/day2/IMG_20190618_101939.webp',
       },
     ],
   },
