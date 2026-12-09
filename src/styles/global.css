@@ -76,7 +76,6 @@ button{cursor:pointer}
 @media(max-width:360px){.header-actions{gap:2px}.header-inner{gap:4px}.header-actions .icon-button{width:27px}}
 
 @media (prefers-reduced-motion:no-preference) {
-  @view-transition { navigation:auto; }
   .site-header { view-transition-name:site-header; }
   ::view-transition-group(*) { animation-duration:200ms; }
   ::view-transition-old(root) { animation:page-out 140ms ease-in both; }

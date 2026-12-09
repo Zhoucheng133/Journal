@@ -20,6 +20,11 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <meta name="description" content={description || t.layout.metaDescription} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{active === 'home' ? "ZhouC's Journal" : title + " · ZhouC's Journal"}</title>
+  <style is:inline>
+    @media (prefers-reduced-motion: no-preference) {
+      @view-transition { navigation: auto; }
+    }
+  </style>
   <script is:inline>
     try {
       const theme = localStorage.getItem('site-theme');
@@ -32,8 +37,14 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
     const entryRoot = document.documentElement;
     window.addEventListener('pagereveal', event => {
       const transition = event.viewTransition;
-      entryRoot.classList.toggle('native-reveal', Boolean(transition));
-      transition?.ready.catch(() => entryRoot.classList.remove('native-reveal'));
+      if (!transition) return;
+      entryRoot.classList.add('native-reveal');
+      try {
+        transition.ready.catch(() => entryRoot.classList.remove('native-reveal'));
+        transition.finished.catch(() => {});
+      } catch {
+        entryRoot.classList.remove('native-reveal');
+      }
     });
     window.addEventListener('pagehide', () => entryRoot.classList.add('page-cached'));
     window.addEventListener('pageshow', event => {
