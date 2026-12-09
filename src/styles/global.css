@@ -23,7 +23,16 @@ button{cursor:pointer}
 ::selection{background:#f7bd93;color:#262722}
 .skip{position:absolute;left:12px;top:-100px;z-index:100;background:var(--surface);padding:10px}.skip:focus{top:8px}
 .header-inner,.page-shell,.site-footer{width:min(1240px,calc(100% - clamp(36px,10vw,160px)));margin-inline:auto}
-.site-header{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
+.site-header{
+  border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent);
+  background:color-mix(in srgb,var(--bg) 72%,transparent);
+  position:sticky;top:0;z-index:5;
+  -webkit-backdrop-filter:blur(14px) saturate(180%);
+  backdrop-filter:blur(14px) saturate(180%);
+}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  .site-header{background:var(--bg)}
+}
 .header-inner{display:flex;gap:30px;align-items:center;height:72px}
 .brand,.footer-brand{display:inline-flex;align-items:center;font-weight:760;letter-spacing:-.03em;font-size:25px;line-height:1}
 .brand img{margin-right:9px}.brand-wordmark{display:inline}.brand-suffix{color:var(--muted);font-weight:540;margin-left:.18em;letter-spacing:-.02em}
