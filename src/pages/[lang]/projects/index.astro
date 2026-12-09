@@ -28,7 +28,7 @@ const platformIcons = {
     <header class="overview">
       <h1>{title}</h1><p>{t.projects.intro}</p>
     </header>
-    <div class="filter-bar" data-filter-bar hidden>
+    <div class="filter-bar" data-filter-bar>
       <label class="query">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
         <input type="search" id="project-search" aria-label={t.projects.search} placeholder={t.projects.search} autocomplete="off" />
@@ -194,7 +194,6 @@ const platformIcons = {
     category.group.removeAttribute('data-reveal-card');
   }
 
-  filterBar.hidden = false;
   autoAnimate(groupList, { duration: 200 });
   for (const { grid } of catalog) autoAnimate(grid, { duration: 200 });
   input.addEventListener('input', updateCatalog);
