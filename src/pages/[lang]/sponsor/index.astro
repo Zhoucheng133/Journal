@@ -1,30 +1,24 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import { sectionLabel } from '../../../data';
+import { getDictionary, LOCALES, type Locale } from '../../../i18n';
 
 export function getStaticPaths() {
-  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+  return LOCALES.map(lang => ({ params: { lang }, props: { lang } }));
 }
 
-const { lang } = Astro.props;
-const copy = lang === 'zh' ? {
-  home: '首页', title: '赞助', intro: '如果这里的文章或开源项目帮到了你，可以请我喝杯咖啡。',
-  card: '信用卡', cardInfo: '通过 Buy Me a Coffee 使用信用卡赞助。',
-  scan: '微信与支付宝', scanInfo: '打开微信或支付宝，扫描对应的收款码。',
-  qrAlt: '微信和支付宝赞助收款码', enlarge: '查看原图',
-} : {
-  home: 'Home', title: 'Sponsor', intro: 'If an article or open-source project helped you, you can buy me a coffee.',
-  card: 'Credit card', cardInfo: 'Contribute by card through Buy Me a Coffee.',
-  scan: 'WeChat Pay & Alipay', scanInfo: 'Scan the corresponding code in WeChat Pay or Alipay.',
-  qrAlt: 'WeChat Pay and Alipay payment codes', enlarge: 'Open full size',
-};
+const { lang } = Astro.props as { lang: Locale };
+const t = getDictionary(lang);
+const title = sectionLabel('sponsor', lang);
+const copy = t.sponsor;
 ---
-<Layout title={copy.title} lang={lang} active="sponsor">
+<Layout title={title} lang={lang} active="sponsor">
   <section class="sponsor">
-    <nav class="crumb" aria-label={lang === 'zh' ? '当前位置' : 'Breadcrumb'}>
-      <a href={`/${lang}/`}>{copy.home}</a><span aria-hidden="true">/</span><span>{copy.title}</span>
+    <nav class="crumb" aria-label={t.common.breadcrumb}>
+      <a href={`/${lang}/`}>{t.common.home}</a><span aria-hidden="true">/</span><span>{title}</span>
     </nav>
     <header>
-      <h1>{copy.title}</h1>
+      <h1>{title}</h1>
       <p>{copy.intro}</p>
     </header>
     <div class="methods">

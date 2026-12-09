@@ -1,20 +1,28 @@
 ---
+import { LOCALES, DEFAULT_LOCALE, localeMeta } from '../i18n';
 interface Props { path: string }
 const { path } = Astro.props;
+const languages = LOCALES.map(id => ({ id, label: localeMeta[id].label, htmlLang: localeMeta[id].htmlLang }));
 ---
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ZhouC's Journal</title>
-    <script define:vars={{ path }}>
+    <script define:vars={{ path, languages, defaultLanguage: DEFAULT_LOCALE }}>
+      const ids = languages.map(language => language.id);
       let saved;
       try { saved = localStorage.getItem('site-language'); } catch {}
-      const preferred = (navigator.languages || [navigator.language]).find(language => /^(zh|en)(-|$)/i.test(language));
-      const lang = ['zh', 'en'].includes(saved) ? saved : preferred?.toLowerCase().startsWith('en') ? 'en' : 'zh';
+      const preferred = (navigator.languages || [navigator.language])
+        .map(value => value.toLowerCase())
+        .map(value => languages.find(language => value === language.id || value.startsWith(language.id + '-')))
+        .find(Boolean);
+      const lang = ids.includes(saved) ? saved : preferred?.id ?? defaultLanguage;
       location.replace('/' + lang + path + location.search + location.hash);
     </script>
-    <noscript><meta http-equiv="refresh" content={`0;url=/zh${path}`} /></noscript>
+    <noscript><meta http-equiv="refresh" content={`0;url=/${DEFAULT_LOCALE}${path}`} /></noscript>
   </head>
-  <body><a draggable="false" href={`/zh${path}`}>中文</a> · <a draggable="false" href={`/en${path}`}>English</a></body>
+  <body>
+    {languages.map((language, index) => <>{index > 0 && ' · '}<a draggable="false" href={`/${language.id}${path}`}>{language.label}</a></>)}
+  </body>
 </html>

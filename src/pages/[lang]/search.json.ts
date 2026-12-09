@@ -2,9 +2,10 @@ import type { APIRoute } from 'astro';
 import { getArticles, getOverviews } from '../../lib/articles';
 import { getProjects } from '../../lib/projects';
 import type { SearchEntry } from '../../lib/search';
+import { getDictionary, LOCALES, type Locale } from '../../i18n';
 
 export function getStaticPaths() {
-  return ['zh', 'en'].map(lang => ({ params: { lang } }));
+  return LOCALES.map(lang => ({ params: { lang } }));
 }
 
 function plainText(markdown: string) {
@@ -18,21 +19,21 @@ function plainText(markdown: string) {
 }
 
 export const GET: APIRoute = async ({ params }) => {
-  const lang = params.lang === 'en' ? 'en' : 'zh';
-  const zh = lang === 'zh';
+  const lang = (params.lang === 'en' ? 'en' : 'zh') as Locale;
+  const t = getDictionary(lang);
   const labels = {
-    home: zh ? '首页' : 'Home',
-    docs: zh ? '开发文档' : 'Development docs',
-    travel: zh ? '游记' : 'Travel journals',
-    projects: zh ? '开发项目' : 'Projects',
-    sponsor: zh ? '赞助' : 'Sponsor',
+    home: t.common.home,
+    docs: t.searchIndex.pages.docs,
+    travel: t.searchIndex.pages.travel,
+    projects: t.searchIndex.pages.projects,
+    sponsor: t.searchIndex.pages.sponsor,
   };
   const entries: SearchEntry[] = Object.entries(labels).map(([key, title]) => ({
     title,
     href: key === 'home' ? `/${lang}/` : `/${lang}/${key}/`,
-    group: zh ? '页面' : 'Page',
+    group: t.searchIndex.groupPage,
     description: '',
-    body: key === 'sponsor' ? 'Buy Me a Coffee WeChat Pay Alipay credit card 微信 支付宝 信用卡 donate' : '',
+    body: key === 'sponsor' ? t.searchIndex.sponsorKeywords : '',
   }));
   const [articles, overviews] = await Promise.all([getArticles(lang), getOverviews(lang)]);
   const byHref = new Map(overviews.map(overview => [overview.href, overview]));

@@ -1,0 +1,45 @@
+{
+  "docs": [
+    {
+      "zh": "Flutter",
+      "en": "Flutter",
+      "path": "docs/flutter"
+    },
+    {
+      "zh": "CSS",
+      "en": "CSS",
+      "path": "docs/css"
+    },
+    {
+      "zh": "JavaScript",
+      "en": "JavaScript",
+      "path": "docs/javascript"
+    },
+    {
+      "zh": "Vue",
+      "en": "Vue",
+      "path": "docs/vue"
+    },
+    {
+      "zh": "React",
+      "en": "React",
+      "path": "docs/react"
+    },
+    {
+      "zh": "Docker",
+      "en": "Docker",
+      "path": "docs/docker"
+    },
+    {
+      "zh": "Tauri",
+      "en": "Tauri",
+      "path": "docs/tauri"
+    },
+    {
+      "zh": "其它工具",
+      "en": "Other tools",
+      "path": "docs/other"
+    }
+  ],
+  "featured": ["vue/pinia", "flutter/publishing-an-app", "javascript/arrays"]
+}

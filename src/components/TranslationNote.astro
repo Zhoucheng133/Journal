@@ -1,8 +1,10 @@
 ---
-interface Props { href: string }
-const { href } = Astro.props;
+import { getDictionary, type Locale } from '../i18n';
+interface Props { href: string; lang: Locale }
+const { href, lang } = Astro.props;
+const t = getDictionary(lang);
 ---
-<p class="translation-note">Machine translation <span aria-hidden="true">·</span> <a {href} hreflang="zh-CN">Read the Chinese original</a></p>
+<p class="translation-note">{t.translationNote.machine} <span aria-hidden="true">·</span> <a {href} hreflang="zh-CN">{t.translationNote.readOriginal}</a></p>
 
 <style>
   .translation-note { color:var(--muted); margin:0 0 1.25rem; font-size:.82rem; line-height:1.6; }

@@ -1,6 +1,7 @@
 ---
 import type { Article, Lang } from '../lib/articles';
 import '../styles/articles.css';
+import { getDictionary } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -9,8 +10,8 @@ interface Props {
   headings: { depth: number; slug: string; text: string }[];
 }
 const { lang, article, siblings, headings } = Astro.props;
-const zh = lang === 'zh';
-const sectionTitle = article.section === 'docs' ? (zh ? '开发文档' : 'Documentation') : (zh ? '游记' : 'Travel journals');
+const t = getDictionary(lang);
+const sectionTitle = article.section === 'docs' ? t.archive.docsTitle : t.archive.travelTitle;
 const sectionUrl = `/${lang}/${article.section}/`;
 const groupUrl = `${sectionUrl}${article.category}/`;
 const position = siblings.findIndex(entry => entry.href === article.href);
@@ -19,8 +20,8 @@ const next = siblings[position + 1];
 const toc = headings.filter(heading => heading.depth <= 3);
 ---
 <div class="article-page">
-  <nav class="article-crumb" aria-label={zh ? '当前位置' : 'Breadcrumb'}>
-    <a href={`/${lang}/`}>{zh ? '首页' : 'Home'}</a><span aria-hidden="true">/</span>
+  <nav class="article-crumb" aria-label={t.common.breadcrumb}>
+    <a href={`/${lang}/`}>{t.common.home}</a><span aria-hidden="true">/</span>
     <a href={sectionUrl}>{sectionTitle}</a><span aria-hidden="true">/</span>
     <a href={groupUrl}>{article.categoryTitle}</a><span aria-hidden="true">/</span>
     <span aria-current="page">{article.title}</span>
@@ -28,19 +29,19 @@ const toc = headings.filter(heading => heading.depth <= 3);
   <div class="reader">
     <div class="reader-body">
       <h1 class="article-title" tabindex="-1">{article.title}</h1>
-      {toc.length > 0 && <details class="small-toc"><summary>{zh ? '本文目录' : 'On this page'}</summary>
+      {toc.length > 0 && <details class="small-toc"><summary>{t.reader.toc}</summary>
         <ul>{toc.map(heading => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul>
       </details>}
       <article class="article-prose"><slot /></article>
-      <nav class="pager" aria-label={zh ? '同分类文章' : 'More in this category'}>
-        {previous && <a href={previous.href}><span>← {zh ? '上一篇' : 'Previous'}</span><strong>{previous.title}</strong></a>}
-        {next && <a class="next" href={next.href}><span>{zh ? '下一篇' : 'Next'} →</span><strong>{next.title}</strong></a>}
+      <nav class="pager" aria-label={t.reader.moreInCategory}>
+        {previous && <a href={previous.href}><span>← {t.reader.previous}</span><strong>{previous.title}</strong></a>}
+        {next && <a class="next" href={next.href}><span>{t.reader.next} →</span><strong>{next.title}</strong></a>}
       </nav>
     </div>
     <aside>
       <div class="sidebar">
-        {toc.length > 0 && <nav aria-label={zh ? '本文目录' : 'On this page'}>
-          <h2>{zh ? '本文目录' : 'On this page'}</h2>
+        {toc.length > 0 && <nav aria-label={t.reader.toc}>
+          <h2>{t.reader.toc}</h2>
           <ul>{toc.map(heading => <li class:list={[{nested: heading.depth === 3}]}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul>
         </nav>}
         <nav aria-label={article.categoryTitle}>

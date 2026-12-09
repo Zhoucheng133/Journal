@@ -1,8 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { getTravelDay, getTravelDestination, travelDestinations } from '../data/travel';
-import { categories } from '../data/dev';
+import { devCategories, getDevCategory, getTravelDay, getTravelDestination, travelDestinations } from '../data';
+import type { Locale } from '../i18n/config';
 
-export type Lang = 'zh' | 'en';
+export type Lang = Locale;
 export type Section = 'docs' | 'travel';
 
 export interface Article {
@@ -29,7 +29,10 @@ function summarize(body: string, title: string): string {
 
 async function entriesFor(lang: Lang) {
   const entries = await getCollection('articles', ({ id }) => id.startsWith(lang + '/'));
-  const categoryOrder = [...Object.keys(categories), ...travelDestinations.map(destination => destination.slug)];
+  const categoryOrder = [
+    ...devCategories.map(category => category.path.split('/').pop()!),
+    ...travelDestinations.map(destination => destination.slug),
+  ];
   const rank = (category: string) => {
     const index = categoryOrder.indexOf(category);
     return index === -1 ? categoryOrder.length : index;
@@ -44,7 +47,7 @@ async function entriesFor(lang: Lang) {
     const base = '/' + [lang, section, category].join('/') + '/';
     return {
       entry, section, category, slug, title, order, body,
-      categoryTitle: destination?.title[lang] ?? categories[category]?.[lang === 'zh' ? 0 : 1] ?? category,
+      categoryTitle: destination?.title[lang] ?? getDevCategory(section, category)?.[lang] ?? category,
       country: destination?.country[lang],
       href: slug === 'overview' ? base : base + slug + '/',
       description: entry.data.description ?? summarize(body, title),

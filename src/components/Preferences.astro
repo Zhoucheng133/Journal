@@ -1,30 +1,31 @@
 ---
 import Icon from './Icon.astro';
-import type { Language } from '../data/site';
-interface Props { lang: Language }
+import { getDictionary, LOCALES, localeMeta, type Locale } from '../i18n';
+interface Props { lang: Locale }
 const { lang } = Astro.props;
-const zh = lang === 'zh';
-const alternate = (language: Language) => Astro.url.pathname.replace(/^\/(zh|en)(?=\/|$)/, '/' + language);
-const languages = [{ id: 'zh', label: '简体中文' }, { id: 'en', label: 'English' }] as const;
+const t = getDictionary(lang);
+const alternate = (language: Locale) => Astro.url.pathname.replace(new RegExp(`^/(?:${LOCALES.join('|')})(?=/|$)`), '/' + language);
+const languages = LOCALES.map(id => ({ id, label: localeMeta[id].label }));
 const themes = [
-  { id: 'light', icon: 'sun', label: zh ? '浅色' : 'Light' },
-  { id: 'dark', icon: 'moon', label: zh ? '深色' : 'Dark' },
-  { id: 'auto', icon: 'auto', label: zh ? '跟随系统' : 'System' },
+  { id: 'light', icon: 'sun', label: t.preferences.light },
+  { id: 'dark', icon: 'moon', label: t.preferences.dark },
+  { id: 'auto', icon: 'auto', label: t.preferences.auto },
 ];
-const languageLabel = zh ? '语言' : 'Language';
-const themeLabel = zh ? '外观' : 'Appearance';
+const languageLabel = t.preferences.language;
+const themeLabel = t.preferences.theme;
+const alternateLang = LOCALES.find(id => id !== lang) ?? lang;
 ---
 
 <div class="preference">
   <button class="preference-trigger" type="button" aria-label={languageLabel} title={languageLabel} aria-controls="language-options" aria-expanded="false">
-    <Icon name="globe" size={17}/><span class="current-language">{zh ? '中文' : 'EN'}</span><span class="caret"><Icon name="down" size={12}/></span>
+    <Icon name="globe" size={17}/><span class="current-language">{localeMeta[lang].short}</span><span class="caret"><Icon name="down" size={12}/></span>
   </button>
   <div class="preference-panel" id="language-options" role="group" aria-label={languageLabel} inert>
     {languages.map(({id, label}) => <a href={alternate(id)} data-language={id} lang={id} hreflang={id} aria-current={id === lang ? 'true' : undefined}>
       <span>{label}</span><span class="check"><Icon name="check" size={15}/></span>
     </a>)}
   </div>
-  <noscript><a href={alternate(zh ? 'en' : 'zh')}>{zh ? 'English' : '简体中文'}</a></noscript>
+  <noscript><a href={alternate(alternateLang)}>{localeMeta[alternateLang].label}</a></noscript>
 </div>
 <div class="preference">
   <button class="preference-trigger theme-trigger" type="button" aria-label={themeLabel} title={themeLabel} aria-controls="theme-options" aria-expanded="false">

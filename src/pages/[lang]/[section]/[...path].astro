@@ -7,6 +7,7 @@ import ArticleReader from '../../../components/ArticleReader.astro';
 import ArticleArchive from '../../../components/ArticleArchive.astro';
 import Icon from '../../../components/Icon.astro';
 import { getArticles, getOverviews, type Lang, type Section, type Article } from '../../../lib/articles';
+import { getDictionary, LOCALES } from '../../../i18n';
 
 interface Props {
   lang: Lang;
@@ -19,7 +20,7 @@ interface Props {
 
 export async function getStaticPaths() {
   const paths: { params: { lang: Lang; section: Section; path?: string }; props: Props }[] = [];
-  for (const lang of ['zh', 'en'] as const) {
+  for (const lang of LOCALES) {
     const all = await getArticles(lang);
     const overviews = await getOverviews(lang);
     for (const section of ['docs', 'travel'] as const) {
@@ -42,8 +43,8 @@ export async function getStaticPaths() {
 }
 
 const { lang, section, category, article, group, overview } = Astro.props;
-const labels = { zh: { docs: '开发文档', travel: '游记' }, en: { docs: 'Dev Docs', travel: 'Travel' } };
-const title = article?.title ?? (category ? group[0]?.categoryTitle : labels[lang][section]);
+const t = getDictionary(lang);
+const title = article?.title ?? (category ? group[0]?.categoryTitle : section === 'travel' ? t.archive.travelTitle : t.archive.docsTitle);
 const content = article ?? overview;
 const rendered = content ? await render(content.entry) : undefined;
 const Content = rendered?.Content;
@@ -52,21 +53,23 @@ const Content = rendered?.Content;
 <Layout {title} {lang} active={section}>
   {article ? (
     <ArticleReader {lang} {article} siblings={group} headings={rendered?.headings ?? []}>
-      {Content && lang === 'en' && content && <TranslationNote href={content.href.replace(/^\/en\//, '/zh/')} />}
+      {Content && lang === 'en' && content && <TranslationNote lang={lang} href={content.href.replace(/^\/en\//, '/zh/')} />}
       {Content && <ArticleMedia {lang}><Content /></ArticleMedia>}
     </ArticleReader>
   ) : (
     <ArticleArchive {lang} {section} {category} categoryTitle={category ? group[0]?.categoryTitle : undefined} articles={group}>
-      {Content && lang === 'en' && content && <TranslationNote href={content.href.replace(/^\/en\//, '/zh/')} />}
+      {Content && lang === 'en' && content && <TranslationNote lang={lang} href={content.href.replace(/^\/en\//, '/zh/')} />}
       {Content && <ArticleMedia {lang}><Content /></ArticleMedia>}
     </ArticleArchive>
   )}
   <button type="button" class="article-back-to-top" hidden>
-    <Icon name="arrow" size={16} />{lang === 'zh' ? '回到顶部' : 'Back to top'}
+    <Icon name="arrow" size={16} />{t.common.backToTop}
   </button>
 </Layout>
 
 <script>
+  import { getDictionary, localeMeta, DEFAULT_LOCALE, type Locale } from '../../../i18n';
+
   const button = document.querySelector<HTMLButtonElement>('.article-back-to-top')!;
   const title = document.querySelector<HTMLElement>('.article-title')!;
   const observer = new IntersectionObserver(([entry]) => {
@@ -80,9 +83,8 @@ const Content = rendered?.Content;
     window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
   });
 
-  const copyLabels = document.documentElement.lang.startsWith('zh')
-    ? { copy: '复制代码', copied: '已复制', failed: '复制失败', text: '复制' }
-    : { copy: 'Copy code', copied: 'Copied', failed: 'Copy failed', text: 'Copy' };
+  const lang = (Object.keys(localeMeta) as Locale[]).find(id => localeMeta[id].htmlLang === document.documentElement.lang) ?? DEFAULT_LOCALE;
+  const copyLabels = getDictionary(lang).codeCopy;
   const copyIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
   const checkIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>';
   const copyStatus = document.createElement('span');

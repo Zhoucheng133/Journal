@@ -6,12 +6,10 @@ import MicrosoftIcon from '@fortawesome/fontawesome-free/svgs/brands/microsoft.s
 import GamepadIcon from '@fortawesome/fontawesome-free/svgs/solid/gamepad.svg';
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
-import { sections } from '../../data/site';
+import { featuredDocs, featuredTravel, sections, socialProfiles, type SocialIcon } from '../../data';
 import { getArticles } from '../../lib/articles';
 import { getProjects } from '../../lib/projects';
-import { featuredTravel } from '../../data/travel';
-import { pinDocs } from '../../data/pin_docs';
-import { socialName, socialProfiles, type SocialIcon } from '../../data/social';
+import { getDictionary, LOCALES, type Locale } from '../../i18n';
 
 const socialIcons: Record<SocialIcon, typeof GitHubIcon> = {
   github: GitHubIcon,
@@ -22,11 +20,11 @@ const socialIcons: Record<SocialIcon, typeof GitHubIcon> = {
 };
 
 export function getStaticPaths() {
-  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+  return LOCALES.map(lang => ({ params: { lang }, props: { lang } }));
 }
 
-const { lang } = Astro.props;
-const zh = lang === 'zh';
+const { lang } = Astro.props as { lang: Locale };
+const t = getDictionary(lang);
 const articles = await getArticles(lang);
 const docs = articles.filter(article => article.section === 'docs');
 const tripCount = new Set(articles.filter(article => article.section === 'travel').map(article => article.category)).size;
@@ -35,32 +33,32 @@ const projectCount = getProjects(lang).length;
 const cards = {
   docs: {
     art: 'terminal',
-    note: zh ? '从框架到工具的实践笔记' : 'Frameworks, tools and techniques',
-    meta: zh ? docs.length + ' 篇笔记' : docs.length + ' notes',
+    note: t.home.cards.docsNote,
+    meta: t.home.cards.docsMeta(docs.length),
   },
   travel: {
     art: 'camera',
-    note: zh ? '用文字和照片记录旅途' : 'Stories and photos from the road',
-    meta: zh ? tripCount + ' 个目的地' : tripCount + ' destinations',
+    note: t.home.cards.travelNote,
+    meta: t.home.cards.travelMeta(tripCount),
   },
   projects: {
     art: 'package',
-    note: zh ? '自己动手做的应用与工具' : 'Independent apps and utilities',
-    meta: zh ? projectCount + ' 个项目' : projectCount + ' projects',
+    note: t.home.cards.projectsNote,
+    meta: t.home.cards.projectsMeta(projectCount),
   },
   sponsor: {
     art: 'coffee',
-    note: zh ? '请我喝杯咖啡，支持创作' : 'Buy me a coffee and support my work',
-    meta: zh ? '支持作者' : 'Support my work',
+    note: t.home.cards.sponsorNote,
+    meta: t.home.cards.sponsorMeta,
   },
 };
 
-const references = pinDocs.flatMap(key =>
+const references = featuredDocs.flatMap(key =>
   docs.filter(article => article.category + '/' + article.slug === key)
 );
 const profiles = socialProfiles.map(profile => ({
   ...profile,
-  name: socialName(profile, lang),
+  name: typeof profile.name === 'string' ? profile.name : profile.name[lang],
   Icon: socialIcons[profile.icon],
 }));
 const socialHasFeatureRow = socialProfiles.length % 2 === 1;
@@ -69,15 +67,15 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   <section class="hero" aria-labelledby="hero-title">
     <div>
       <div class="eyebrow"><i></i> ZHOUC’S PERSONAL JOURNAL</div>
-      <h1 id="hero-title">{zh ? '开发与旅行手记' : 'Code & field notes'}<em>.</em></h1>
+      <h1 id="hero-title">{t.home.heroTitle}<em>.</em></h1>
       <div class="intro">
-        <p>{zh ? '👋 哈咯！欢迎来到我的网站。我会在这里整理开发笔记，分享独立项目，也记录一路上的风景。' : '👋 Hi Welcome to my page. These are my development notes, independent projects and stories from the road.'}</p>
-        <a class="primary" href={`/${lang}/docs/`}>{zh ? '开始阅读' : 'Start reading'} <Icon name="arrow" size={16}/></a>
+        <p>{t.home.intro}</p>
+        <a class="primary" href={`/${lang}/docs/`}>{t.home.startReading} <Icon name="arrow" size={16}/></a>
       </div>
     </div>
     <section aria-labelledby="social-title">
       <div class="section-title">
-        <h2 id="social-title">{zh ? '社交链接' : 'Social links'}</h2>
+        <h2 id="social-title">{t.home.socialLinks}</h2>
         <span class="rule"></span>
       </div>
       <div class={`social${socialHasFeatureRow ? ' social-feature-row' : ''}`}>
@@ -96,7 +94,7 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   </section>
 
   <section class="directory" aria-labelledby="directory-title">
-    <div class="section-title"><h2 id="directory-title">{zh ? '内容索引' : 'Explore the journal'}</h2><span class="rule"></span></div>
+    <div class="section-title"><h2 id="directory-title">{t.home.exploreJournal}</h2><span class="rule"></span></div>
     <div class="directory-grid">
       {sections.map(section => (
         <a draggable="false" class={`directory-card tone-${section.id}`} href={`/${lang}/${section.id}/`}>
@@ -115,9 +113,9 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   <div class="reading">
     <section aria-labelledby="references-title">
       <div class="section-title">
-        <h2 id="references-title">{zh ? '常用文档' : 'Quick references'}</h2>
+        <h2 id="references-title">{t.home.quickReferences}</h2>
         <span class="rule"></span>
-        <a class="more" href={`/${lang}/docs/`}>{zh ? '全部文档' : 'All notes'} <Icon name="arrow" size={14}/></a>
+        <a class="more" href={`/${lang}/docs/`}>{t.home.allNotes} <Icon name="arrow" size={14}/></a>
       </div>
       <div class="link-list">
         {references.map(article => (
@@ -132,9 +130,9 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
     </section>
     <section aria-labelledby="travel-title">
       <div class="section-title">
-        <h2 id="travel-title">{zh ? '旅途片段' : 'From the road'}</h2>
+        <h2 id="travel-title">{t.home.fromTheRoad}</h2>
         <span class="rule"></span>
-        <a class="more" href={`/${lang}/travel/`}>{zh ? '全部游记' : 'All travels'} <Icon name="arrow" size={14}/></a>
+        <a class="more" href={`/${lang}/travel/`}>{t.home.allTravels} <Icon name="arrow" size={14}/></a>
       </div>
       <a class="travel-feature" href={`/${lang}/travel/${featuredTravel.destination}/${featuredTravel.day}/`} draggable="false">
         <img src={featuredTravel.cover} alt={featuredTravel.alt[lang]} width="1500" height="1000" loading="lazy" draggable="false"/>

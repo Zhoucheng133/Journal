@@ -1,36 +1,38 @@
 ---
-interface Props { lang: 'zh' | 'en' }
+import { getDictionary, type Locale } from '../i18n';
+interface Props { lang: Locale }
 const { lang } = Astro.props;
-const zh = lang === 'zh';
-const searchLabel = zh ? '站内搜索' : 'Search this site';
+const t = getDictionary(lang);
+const searchLabel = t.search.siteLabel;
 ---
 <div class="site-search" data-lang={lang}>
   <button class="search-trigger" type="button" aria-label={searchLabel} title={searchLabel} aria-haspopup="dialog" aria-controls="search-dialog">
     <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-    <span>{zh ? '搜索' : 'Search'}</span>
+    <span>{t.search.trigger}</span>
     <kbd data-shortcut>⌘ K</kbd>
   </button>
   <dialog id="search-dialog" aria-label={searchLabel}>
     <div class="search-inner">
       <div class="search-field">
         <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-        <input type="search" role="combobox" aria-label={searchLabel} placeholder={zh ? '搜索文章、分类和项目…' : 'Search articles, topics and projects…'} aria-autocomplete="list" aria-controls="search-results" aria-expanded="true" autocomplete="off" spellcheck="false" />
-        <button class="search-close" type="button" aria-label={zh ? '关闭搜索' : 'Close search'}>
+        <input type="search" role="combobox" aria-label={searchLabel} placeholder={t.search.placeholder} aria-autocomplete="list" aria-controls="search-results" aria-expanded="true" autocomplete="off" spellcheck="false" />
+        <button class="search-close" type="button" aria-label={t.search.close}>
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
         </button>
       </div>
       <div class="search-status" role="status" aria-live="polite"></div>
-      <div class="search-list" id="search-results" role="listbox" aria-label={zh ? '搜索结果' : 'Search results'}></div>
+      <div class="search-list" id="search-results" role="listbox" aria-label={t.search.results}></div>
       <div class="search-help" aria-hidden="true">
-        <span><kbd>↑</kbd><kbd>↓</kbd> {zh ? '选择' : 'Navigate'}</span>
-        <span><kbd>↵</kbd> {zh ? '打开' : 'Open'}</span>
-        <span><kbd>Esc</kbd> {zh ? '关闭' : 'Close'}</span>
+        <span><kbd>↑</kbd><kbd>↓</kbd> {t.search.help.navigate}</span>
+        <span><kbd>↵</kbd> {t.search.help.open}</span>
+        <span><kbd>Esc</kbd> {t.search.help.close}</span>
       </div>
     </div>
   </dialog>
 </div>
 <script>
   import { searchEntries, excerpt, type SearchEntry } from '../lib/search';
+  import { getDictionary, type Locale } from '../i18n';
 
   const root = document.querySelector<HTMLElement>('.site-search')!;
   const dialog = root.querySelector('dialog')!;
@@ -38,7 +40,7 @@ const searchLabel = zh ? '站内搜索' : 'Search this site';
   const input = dialog.querySelector('input')!;
   const list = dialog.querySelector<HTMLElement>('.search-list')!;
   const status = dialog.querySelector<HTMLElement>('.search-status')!;
-  const zh = root.dataset.lang === 'zh';
+  const t = getDictionary(root.dataset.lang as Locale);
   let entries: SearchEntry[] | undefined;
   let request: Promise<void> | undefined;
   let selected = -1;
@@ -65,8 +67,8 @@ const searchLabel = zh ? '站内搜索' : 'Search this site';
     const query = input.value.trim();
     const matches = searchEntries(entries, query);
     status.textContent = query
-      ? (zh ? `找到 ${matches.length} 条结果` : `${matches.length} result${matches.length === 1 ? '' : 's'}`)
-      : (zh ? '快捷导航' : 'Quick navigation');
+      ? t.search.resultsCount(matches.length)
+      : t.search.quickNav;
     list.replaceChildren();
     const fragment = document.createDocumentFragment();
     matches.forEach((entry, index) => {
@@ -96,14 +98,14 @@ const searchLabel = zh ? '站内搜索' : 'Search this site';
   }
 
   async function loadIndex() {
-    status.textContent = zh ? '正在加载搜索索引…' : 'Loading search…';
+    status.textContent = t.search.loading;
     try {
       const response = await fetch(`/${root.dataset.lang}/search.json`);
       if (!response.ok) throw new Error(String(response.status));
       entries = await response.json();
       render();
     } catch {
-      status.textContent = zh ? '加载失败，请关闭并重新打开搜索重试。' : 'Search could not load. Close and reopen to retry.';
+      status.textContent = t.search.loadError;
     }
     request = undefined;
   }

@@ -2,7 +2,8 @@
 import type { Article, Lang, Section } from '../lib/articles';
 import '../styles/articles.css';
 import { articlePreview } from '../lib/article-image';
-import { getTravelDestination } from '../data/travel';
+import { getTravelDestination } from '../data';
+import { getDictionary } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -12,22 +13,22 @@ interface Props {
   categoryTitle?: string;
 }
 const { lang, section, articles, category, categoryTitle } = Astro.props;
-const zh = lang === 'zh';
+const t = getDictionary(lang);
 const travel = section === 'travel';
-const sectionTitle = travel ? (zh ? '游记' : 'Travel journals') : (zh ? '开发文档' : 'Documentation');
+const sectionTitle = travel ? t.archive.travelTitle : t.archive.docsTitle;
 const sectionUrl = `/${lang}/${section}/`;
 const grouped = new Map<string, Article[]>();
 for (const article of articles) {
   if (!grouped.has(article.category)) grouped.set(article.category, []);
   grouped.get(article.category)!.push(article);
 }
-const labelCount = (count: number) => zh ? `${count} 篇` : `${count} ${count === 1 ? 'entry' : 'entries'}`;
-const directoryHeading = travel ? (zh ? '个目的地' : 'destinations') : (zh ? '个分类' : 'categories');
+const labelCount = (count: number) => t.archive.entryCount(count);
+const directoryHeading = travel ? t.archive.destinationsHeading : t.archive.categoriesHeading;
 const countries = travel && !category
   ? Array.from(grouped.entries()).reduce((list, [slug, items]) => {
       const destination = getTravelDestination(slug);
       const key = destination?.country.zh ?? '__other__';
-      const name = destination?.country[lang] ?? (zh ? '其他' : 'Other');
+      const name = destination?.country[lang] ?? t.archive.other;
       let group = list.find(item => item.key === key);
       if (!group) {
         group = { key, name, destinations: [] as [string, Article[]][] };
@@ -39,8 +40,8 @@ const countries = travel && !category
   : [];
 ---
 <div class="article-page archive">
-  <nav class="article-crumb" aria-label={zh ? '当前位置' : 'Breadcrumb'}>
-    <a href={`/${lang}/`}>{zh ? '首页' : 'Home'}</a><span aria-hidden="true">/</span>
+  <nav class="article-crumb" aria-label={t.common.breadcrumb}>
+    <a href={`/${lang}/`}>{t.common.home}</a><span aria-hidden="true">/</span>
     {category ? <><a href={sectionUrl}>{sectionTitle}</a><span aria-hidden="true">/</span><span>{categoryTitle}</span></> : <span>{sectionTitle}</span>}
   </nav>
   <header class="archive-header">
@@ -51,7 +52,7 @@ const countries = travel && !category
     {countries.map(country => <section class="country-group" aria-labelledby={`country-${country.key}`}>
       <div class="country-header">
         <h2 id={`country-${country.key}`}>{country.name}</h2>
-        <p>{zh ? `${country.destinations.length} 个目的地` : `${country.destinations.length} ${country.destinations.length === 1 ? 'destination' : 'destinations'}`}</p>
+        <p>{t.archive.destinationsCount(country.destinations.length)}</p>
       </div>
       <div class="destinations">
         {country.destinations.map(([slug, items]) => {

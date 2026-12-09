@@ -1,4 +1,5 @@
 import catalog from '../data/projects.json';
+import type { Locale } from '../i18n/config';
 
 export const projectCategories = ['application', 'service', 'script', 'deprecated'] as const;
 export type ProjectCategory = (typeof projectCategories)[number];
@@ -19,7 +20,7 @@ interface CatalogProject {
   detail: { en: string; cn: string };
 }
 
-export function getProjects(lang: 'en' | 'zh') {
+export function getProjects(lang: Locale) {
   return (catalog as CatalogProject[]).map((project) => {
     const id = project.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
     const category: ProjectCategory = project.deprecated ? 'deprecated' : project.type;
