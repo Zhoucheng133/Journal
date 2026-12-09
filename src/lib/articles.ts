@@ -1,20 +1,9 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { getTravelDay, getTravelDestination, travelDestinations } from '../data/travel';
+import { categories } from '../data/dev';
 
 export type Lang = 'zh' | 'en';
 export type Section = 'docs' | 'travel';
-
-// Documentation category labels. Travel destinations live in `src/data/travel.ts`.
-const categories: Record<string, readonly [string, string]> = {
-  flutter: ['Flutter', 'Flutter'],
-  css: ['CSS', 'CSS'],
-  javascript: ['JavaScript', 'JavaScript'],
-  vue: ['Vue', 'Vue'],
-  react: ['React', 'React'],
-  docker: ['Docker', 'Docker'],
-  tauri: ['Tauri', 'Tauri'],
-  other: ['其它工具', 'Other tools'],
-};
 
 export interface Article {
   entry: CollectionEntry<'articles'>;
