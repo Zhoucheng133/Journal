@@ -2,7 +2,6 @@
 title: "本地化"
 titleEn: "Localization"
 order: 16
-legacy: "/dev/flutter/15_本地化"
 ---
 
 ## 对系统空间做本地化（例如复制，粘贴等文本）

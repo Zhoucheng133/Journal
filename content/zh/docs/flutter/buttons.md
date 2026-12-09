@@ -2,7 +2,6 @@
 title: "按钮"
 titleEn: "Buttons"
 order: 31
-legacy: "/dev/flutter/30_按钮"
 ---
 
 ## 按钮种类

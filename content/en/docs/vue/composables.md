@@ -2,7 +2,6 @@
 title: "Composable Functions"
 titleEn: "Composables"
 order: 10
-legacy: "/dev/vue/9_Composables"
 hash: 8ba2ae3b8ffb3869f1725b61b85977727c64ad850dd4b73093cef43186016c2e
 ---
 

@@ -2,7 +2,6 @@
 title: "Length Parameters"
 titleEn: "Length Parameters"
 order: 21
-legacy: "/dev/flutter/20_长度参数"
 hash: 297a47501692723f1ab8729694b2ffd8e71e5ccdf0c82a373bef3a21cc337648
 ---
 

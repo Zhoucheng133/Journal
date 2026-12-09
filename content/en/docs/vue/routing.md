@@ -2,7 +2,6 @@
 title: "Routing"
 titleEn: "Routing"
 order: 14
-legacy: "/dev/vue/13_Routing"
 hash: 4a10b64f2c18e87356b865b1e961c8636551845c779a020531b07ced0327ee94
 ---
 

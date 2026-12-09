@@ -2,7 +2,6 @@
 title: "Style Controls"
 titleEn: "Styling components"
 order: 9
-legacy: "/dev/react/9_Style_Controls"
 hash: f690f30668ae56eba0d865d2a67910f30cde62e1eb22a0c112b9413aef93b675
 ---
 

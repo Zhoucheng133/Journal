@@ -2,7 +2,6 @@
 title: "发布App"
 titleEn: "Publishing an app"
 order: 13
-legacy: "/dev/flutter/12_发布app"
 ---
 
 ## iOS

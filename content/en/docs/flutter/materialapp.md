@@ -2,7 +2,6 @@
 title: "Material App"
 titleEn: "MaterialApp"
 order: 25
-legacy: "/dev/flutter/24_materialapp"
 hash: 955db66598262a48ab59158801ba11ff7f5779a322ef15141b644664f400c38e
 ---
 

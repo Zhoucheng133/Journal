@@ -2,7 +2,6 @@
 title: "Menus"
 titleEn: "Menus"
 order: 27
-legacy: "/dev/flutter/26_菜单"
 hash: 7dc7d7c6d3f712e217cbf024592976c460425d29f5ef0ed33ad376f74b39eef6
 ---
 

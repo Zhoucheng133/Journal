@@ -2,7 +2,6 @@
 title: "FontAwesome图标"
 titleEn: "Font Awesome icons"
 order: 6
-legacy: "/dev/javascript/6_fontawesome图标"
 ---
 
 ## 安装

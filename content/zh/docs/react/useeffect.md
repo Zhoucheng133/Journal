@@ -2,7 +2,6 @@
 title: "useEffect"
 titleEn: "useEffect"
 order: 11
-legacy: "/dev/react/11_useeffect"
 ---
 
 useEffect( 回调函数, 依赖项 )

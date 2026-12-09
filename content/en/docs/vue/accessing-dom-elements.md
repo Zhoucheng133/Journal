@@ -2,7 +2,6 @@
 title: "Accessing DOM Elements"
 titleEn: "Accessing DOM elements"
 order: 9
-legacy: "/dev/vue/8_Accessing DOM Elements"
 hash: 2576bbbc516e83bf830e16d4b8451226a47ecdd2326ab3f75069239c54dc8acc
 ---
 

@@ -2,7 +2,6 @@
 title: "与主机通信"
 titleEn: "Communicating with the host"
 order: 4
-legacy: "/dev/docker/4_与主机通信"
 ---
 
 ## 将容器中的文件拷贝到主机

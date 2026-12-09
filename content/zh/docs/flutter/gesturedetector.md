@@ -2,7 +2,6 @@
 title: "GestureDetector"
 titleEn: "GestureDetector"
 order: 3
-legacy: "/dev/flutter/2_gesturedetector"
 ---
 
 使用`Container`作为一个按钮

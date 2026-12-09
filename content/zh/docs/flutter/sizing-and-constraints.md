@@ -2,7 +2,6 @@
 title: "长度参数"
 titleEn: "Sizing and constraints"
 order: 21
-legacy: "/dev/flutter/20_长度参数"
 ---
 
 注意:   

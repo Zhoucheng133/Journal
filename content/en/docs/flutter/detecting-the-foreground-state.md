@@ -2,7 +2,6 @@
 title: "Detecting Foreground State"
 titleEn: "Detecting Foreground State"
 order: 17
-legacy: "/dev/flutter/16_判断前台运行"
 hash: 8c8d0361b9ba8e0a7c600aeb1ae5f8a18d2acf7a93d9203bd84c80d4cb82009d
 ---
 

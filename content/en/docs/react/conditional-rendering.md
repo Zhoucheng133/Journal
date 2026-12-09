@@ -2,7 +2,6 @@
 title: "Conditional rendering"
 titleEn: "Conditional rendering"
 order: 5
-legacy: "/dev/react/5_条件判定"
 hash: 73d30cf36530a83c95e3967329c1e7d08adfd720192d1c6c435aa51691871a3b
 ---
 

@@ -2,7 +2,6 @@
 title: "useState"
 titleEn: "useState"
 order: 8
-legacy: "/dev/react/8_usestate"
 hash: e6756a400ffe5f908a2e848b35257bec86d98dbf9c28ca1d4fbdd3fae590800e
 ---
 

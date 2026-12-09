@@ -2,7 +2,6 @@
 title: "Animations"
 titleEn: "Animations"
 order: 4
-legacy: "/dev/css/4_动画"
 hash: df5a4eace3e76be4086217f5d4a78b4e95cba3f66c7dda1f2631fa8a7791e5ef
 ---
 

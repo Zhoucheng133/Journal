@@ -2,7 +2,6 @@
 title: "判断前台运行"
 titleEn: "Detecting the foreground state"
 order: 17
-legacy: "/dev/flutter/16_判断前台运行"
 ---
 
 注意，一般来说用在移动端上

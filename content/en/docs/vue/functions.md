@@ -2,7 +2,6 @@
 title: "Functions"
 titleEn: "Functions"
 order: 6
-legacy: "/dev/vue/5_functions"
 hash: 8b2252cef6382cbc561a222c837a22759b2850d1ac92c908010354d3d7f9549e
 ---
 

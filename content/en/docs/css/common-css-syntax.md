@@ -2,7 +2,6 @@
 title: "Common Syntax"
 titleEn: "Common CSS syntax"
 order: 1
-legacy: "/dev/css/1_常用语法"
 hash: 497b61182436465508465538e88d920a6b2be3dead03bcd712c6e938e5a29e59
 ---
 

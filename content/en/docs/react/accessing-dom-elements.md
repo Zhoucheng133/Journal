@@ -2,7 +2,6 @@
 title: "Accessing DOM elements"
 titleEn: "Accessing DOM elements"
 order: 10
-legacy: "/dev/react/10_获取dom元素"
 hash: 3cf93141e46b4d3cb3220bda20df35e7418431be106a4dd6ac6d6d1ea9b42273
 ---
 

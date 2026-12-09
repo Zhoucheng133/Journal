@@ -2,7 +2,6 @@
 title: "文件结构"
 titleEn: "Project structure"
 order: 3
-legacy: "/dev/vue/2_文件结构"
 ---
 
 `Vue3`的文件一般如下

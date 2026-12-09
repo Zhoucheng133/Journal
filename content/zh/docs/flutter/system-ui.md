@@ -2,7 +2,6 @@
 title: "系统相关"
 titleEn: "System UI"
 order: 26
-legacy: "/dev/flutter/25_系统相关"
 ---
 
 ## 锁定固定方向

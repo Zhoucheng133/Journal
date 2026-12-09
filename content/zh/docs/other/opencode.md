@@ -2,7 +2,6 @@
 title: "opencode"
 titleEn: "OpenCode"
 order: 9
-legacy: "/dev/other/9.opencode"
 ---
 
 ## 安装

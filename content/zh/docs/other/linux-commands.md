@@ -2,7 +2,6 @@
 title: "Linux常用命令"
 titleEn: "Linux commands"
 order: 1
-legacy: "/dev/other/1_linux命令"
 ---
 
 ## 查看IP地址

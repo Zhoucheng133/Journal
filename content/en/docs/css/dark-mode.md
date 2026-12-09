@@ -2,7 +2,6 @@
 title: "Dark mode"
 titleEn: "Dark mode"
 order: 5
-legacy: "/dev/css/6_Dark mode"
 hash: f5a449e43059e7264d806451b6b3506509f21e08ff72f4a5e4f95b66d24f84bc
 ---
 

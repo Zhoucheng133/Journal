@@ -2,7 +2,6 @@
 title: "各种单位"
 titleEn: "CSS units"
 order: 2
-legacy: "/dev/css/2_各种单位"
 ---
 
 - `px`像素

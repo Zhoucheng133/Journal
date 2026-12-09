@@ -2,7 +2,6 @@
 title: "事件监听"
 titleEn: "Listening for events"
 order: 2
-legacy: "/dev/tauri/2_事件监听"
 ---
 
 ## 深色模式

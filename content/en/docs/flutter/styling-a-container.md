@@ -2,7 +2,6 @@
 title: "Container Styling"
 titleEn: "Styling a Container"
 order: 7
-legacy: "/dev/flutter/6_containerStyling"
 hash: 517eb5b29ad76a1f9936d7f4fc7cac23b273a5d567ac7628af27470c715660b4
 ---
 

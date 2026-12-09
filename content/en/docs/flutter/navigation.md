@@ -2,7 +2,6 @@
 title: "Routing"
 titleEn: "Navigation"
 order: 23
-legacy: "/dev/flutter/22_路由"
 hash: f543c11885f38703ba2539eafd16fd405b63b3bde4d0ad44ae4d8ec16b038a8e
 ---
 

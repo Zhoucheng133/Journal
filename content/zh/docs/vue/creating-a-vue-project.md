@@ -2,7 +2,6 @@
 title: "创建vue项目"
 titleEn: "Creating a Vue project"
 order: 1
-legacy: "/dev/vue/0_创建vue项目"
 ---
 
 1. 安装`node.js`  

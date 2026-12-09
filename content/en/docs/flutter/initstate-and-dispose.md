@@ -2,7 +2,6 @@
 title: "initState and dispose"
 titleEn: "initState and dispose"
 order: 22
-legacy: "/dev/flutter/21_initstate和dispose"
 hash: cd96ed6e551b96fcd86690d3ad80397818ff83fdaea92be902e6b0a438c01d97
 ---
 

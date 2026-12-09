@@ -2,7 +2,6 @@
 title: "Type conversion and methods"
 titleEn: "Type conversion and methods"
 order: 1
-legacy: "/dev/javascript/1_Type conversion and methods"
 hash: c2dddc393c6ca15f4b7cfc3321b4d7690a44793d3ff2ecaf46e808303b9d9770
 ---
 

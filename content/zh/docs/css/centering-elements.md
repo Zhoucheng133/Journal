@@ -2,7 +2,6 @@
 title: "居中"
 titleEn: "Centering elements"
 order: 7
-legacy: "/dev/css/7_居中对齐"
 ---
 
 ## 将元素放置于页面中间

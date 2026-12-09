@@ -2,7 +2,6 @@
 title: "Component"
 titleEn: "Components"
 order: 7
-legacy: "/dev/react/7_组件"
 hash: 07e21fcc49616df06a3dd8e6f0742a692e6424e25cf26e36a7de4ab6030176a4
 ---
 

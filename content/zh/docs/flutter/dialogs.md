@@ -2,7 +2,6 @@
 title: "Dialog 弹窗"
 titleEn: "Dialogs"
 order: 18
-legacy: "/dev/flutter/17_dialog"
 ---
 
 注意，本文使用的是Flutter原生的Material风格Dialog和iOS风格的Dialog

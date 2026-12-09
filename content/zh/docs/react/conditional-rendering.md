@@ -2,7 +2,6 @@
 title: "条件判定"
 titleEn: "Conditional rendering"
 order: 5
-legacy: "/dev/react/5_条件判定"
 ---
 
 ## 判定渲染与否

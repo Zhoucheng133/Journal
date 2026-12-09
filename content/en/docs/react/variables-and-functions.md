@@ -2,7 +2,6 @@
 title: "Variables and functions"
 titleEn: "Variables and functions"
 order: 3
-legacy: "/dev/react/3_变量和函数"
 hash: 3108d0cf926da5de0d193972b25c9ae6cfdf81a95d1b19d46cae208f6190be63
 ---
 

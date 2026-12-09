@@ -2,7 +2,6 @@
 title: "Building Images"
 titleEn: "Building images"
 order: 2
-legacy: "/dev/docker/2_Building Images"
 hash: 29db1e1729e379e609bb51cf4037f32df04cb57de16f34238041fa1e460f05a4
 ---
 

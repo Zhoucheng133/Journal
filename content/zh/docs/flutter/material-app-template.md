@@ -2,7 +2,6 @@
 title: "Material 模板"
 titleEn: "Material app template"
 order: 1
-legacy: "/dev/flutter/0_模板"
 ---
 
 ## pubspec.yaml

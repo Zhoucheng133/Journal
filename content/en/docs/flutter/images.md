@@ -2,7 +2,6 @@
 title: "Images"
 titleEn: "Images"
 order: 15
-legacy: "/dev/flutter/14_图片"
 hash: 5058ebc04b2c81d1b939892c932a31b918a240be1a5c6ec84092f39722083c4d
 ---
 

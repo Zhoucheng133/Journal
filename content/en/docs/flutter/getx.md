@@ -2,7 +2,6 @@
 title: "GetX"
 titleEn: "GetX"
 order: 5
-legacy: "/dev/flutter/4_getx"
 hash: 18d90fd0332b60362fe22f1ad1848de050af158a515e0e58d3e4b6b41bfea4e9
 ---
 

@@ -2,7 +2,6 @@
 title: "Hooks"
 titleEn: "Hooks"
 order: 12
-legacy: "/dev/vue/11_hooks"
 ---
 
 可以使用外部的TypeScript或者JavaScript

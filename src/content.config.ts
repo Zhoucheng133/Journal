@@ -8,7 +8,6 @@ const articles = defineCollection({
     title: z.string(),
     titleEn: z.string().optional(),
     order: z.number().default(0),
-    legacy: z.string().optional(),
     description: z.string().optional(),
   }),
 });

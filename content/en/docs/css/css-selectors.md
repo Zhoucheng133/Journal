@@ -2,7 +2,6 @@
 title: "Common CSS Symbols"
 titleEn: "CSS selectors"
 order: 8
-legacy: "/dev/css/8_Common_CSS_Symbols"
 hash: 0cd80853ba051aa903cc82bd892cb4ec29740b6e2aeb30ec9929e8d01f16ff51
 ---
 

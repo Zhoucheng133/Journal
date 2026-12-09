@@ -2,7 +2,6 @@
 title: "Scaffold"
 titleEn: "Scaffold"
 order: 10
-legacy: "/dev/flutter/9_scaffold"
 ---
 
 对于`MaterialApp`，见 [24: MaterialApp](/zh/docs/flutter/materialapp/)

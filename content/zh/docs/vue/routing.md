@@ -2,7 +2,6 @@
 title: "路由"
 titleEn: "Routing"
 order: 14
-legacy: "/dev/vue/13_路由"
 ---
 
 ## 安装Router

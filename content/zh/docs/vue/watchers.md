@@ -2,7 +2,6 @@
 title: "监听属性"
 titleEn: "Watchers"
 order: 8
-legacy: "/dev/vue/7_监听属性"
 ---
 
 和`Vue2`的监听相同，`Vue3`中也可以监听数据

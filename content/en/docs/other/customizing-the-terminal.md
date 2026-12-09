@@ -2,7 +2,6 @@
 title: "Customizing the Terminal"
 titleEn: "Customizing the terminal"
 order: 4
-legacy: "/dev/other/4_Customizing the Terminal"
 hash: ee85b4ada71f896340f8ac87a24ad46e23354410f8ac3a1b2fd562eb879ecb47
 ---
 

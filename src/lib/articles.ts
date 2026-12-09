@@ -29,7 +29,6 @@ export interface Article {
   description: string;
   body: string;
   image?: string;
-  legacy?: string;
 }
 
 function summarize(body: string, title: string): string {
@@ -49,13 +48,13 @@ async function entriesFor(lang: Lang) {
   return entries.map((entry): Article => {
     const [, section, category, slug] = entry.id.split('/') as [Lang, Section, string, string];
     const body = entry.body ?? '';
-    const { order, legacy } = entry.data;
+    const { order } = entry.data;
     const destination = section === 'travel' ? getTravelDestination(category) : undefined;
     const day = section === 'travel' ? getTravelDay(category, slug) : undefined;
     const title = day?.title[lang] ?? entry.data.title;
     const base = '/' + [lang, section, category].join('/') + '/';
     return {
-      entry, section, category, slug, title, order, body, legacy,
+      entry, section, category, slug, title, order, body,
       categoryTitle: destination?.title[lang] ?? categories[category]?.[lang === 'zh' ? 0 : 1] ?? category,
       country: destination?.country[lang],
       href: slug === 'overview' ? base : base + slug + '/',

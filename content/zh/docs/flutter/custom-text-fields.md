@@ -2,7 +2,6 @@
 title: "自定义TextField"
 titleEn: "Custom text fields"
 order: 6
-legacy: "/dev/flutter/5_自定义textfield"
 ---
 
 ## 边框设置

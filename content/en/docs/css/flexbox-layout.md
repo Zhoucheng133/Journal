@@ -2,7 +2,6 @@
 title: "Flexbox layout"
 titleEn: "Flexbox layout"
 order: 5
-legacy: "/dev/css/5_flex布局"
 hash: eb872a41e323f8c4262e4f3097a3e0f13a8bdd5a8053fe81b5e9999ccaafd45f
 ---
 

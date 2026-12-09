@@ -2,7 +2,6 @@
 title: "Material App"
 titleEn: "MaterialApp"
 order: 25
-legacy: "/dev/flutter/24_materialapp"
 ---
 
 ## Material App基本结构

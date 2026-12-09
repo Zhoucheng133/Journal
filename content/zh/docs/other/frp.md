@@ -2,7 +2,6 @@
 title: "Frp"
 titleEn: "FRP"
 order: 7
-legacy: "/dev/other/7_frp"
 ---
 
 `frp` 是一个内网穿透的工具，分为两个部分

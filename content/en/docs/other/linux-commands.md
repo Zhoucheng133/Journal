@@ -2,7 +2,6 @@
 title: "Common Linux Commands"
 titleEn: "Linux commands"
 order: 1
-legacy: "/dev/other/1_linux_commands"
 hash: ea8b0e644ea9a7407e43c74f6773f86a2ee66b9c633113e5346abf64213fca0c
 ---
 

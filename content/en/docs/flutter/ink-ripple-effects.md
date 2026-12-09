@@ -2,7 +2,6 @@
 title: "Water ripple effect"
 titleEn: "Ink ripple effects"
 order: 28
-legacy: "/dev/flutter/27_水波纹效果"
 hash: 61491575a3961eb6e7c265f834c86fbec84ff8ce92a70cd1fc49d88f6603d136
 ---
 

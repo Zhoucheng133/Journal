@@ -2,7 +2,6 @@
 title: "Lists"
 titleEn: "Lists"
 order: 24
-legacy: "/dev/flutter/23_Lists"
 hash: 0f8e98115d9d347223c8a77c578a9b1014407a722edbbeed41c949de778fa5df
 ---
 

@@ -2,7 +2,6 @@
 title: "图片"
 titleEn: "Images"
 order: 15
-legacy: "/dev/flutter/14_图片"
 ---
 
 ## 添加外部图片

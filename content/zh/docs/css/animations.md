@@ -2,7 +2,6 @@
 title: "动画"
 titleEn: "Animations"
 order: 4
-legacy: "/dev/css/4_动画"
 ---
 
 ## 定义一个动画

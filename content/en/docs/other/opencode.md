@@ -2,7 +2,6 @@
 title: "OpenCode"
 titleEn: "OpenCode"
 order: 9
-legacy: "/dev/other/9.opencode"
 hash: 45ae913a4137fec958390a69f1034c53ed269ac9dada7add68f7d627f255f214
 ---
 

@@ -2,7 +2,6 @@
 title: "Custom Text Field"
 titleEn: "Custom text fields"
 order: 6
-legacy: "/dev/flutter/5_自定义textfield"
 hash: fd86d9948376899798049f3e6360712836a09a61dbe16353bcd41e869d9f9b75
 ---
 

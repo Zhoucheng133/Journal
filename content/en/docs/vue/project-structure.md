@@ -2,7 +2,6 @@
 title: "Project Structure"
 titleEn: "Project structure"
 order: 3
-legacy: "/dev/vue/2_ProjectStructure"
 hash: 916f04f43ac4c72e0229ed578281b6f4c8fba7dfbd6117b9a19c15897b082438
 ---
 

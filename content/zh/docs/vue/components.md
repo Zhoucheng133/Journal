@@ -2,7 +2,6 @@
 title: "组件"
 titleEn: "Components"
 order: 4
-legacy: "/dev/vue/3_组件"
 ---
 
 你可以使用`Vue2`的属性写法，详细内容见`【Vue2】组件`

@@ -2,7 +2,6 @@
 title: "Localization"
 titleEn: "Localization"
 order: 16
-legacy: "/dev/flutter/15_Localization"
 hash: d4ed87bcad72c221692ad9d7bd234e4e387f3bec13dfcdfdd2de0b4b3cce50fb
 ---
 

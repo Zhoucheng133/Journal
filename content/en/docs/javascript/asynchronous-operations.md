@@ -2,7 +2,6 @@
 title: "Asynchronous Processing"
 titleEn: "Asynchronous operations"
 order: 2
-legacy: "/dev/javascript/2_异步处理"
 hash: e7bcf46bc48326e898041da191944971baea933fee5ec14263ddcf6ca6f8e5d5
 ---
 

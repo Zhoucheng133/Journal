@@ -2,7 +2,6 @@
 title: "获取DOM元素"
 titleEn: "Accessing DOM elements"
 order: 9
-legacy: "/dev/vue/8_获取dom元素"
 ---
 
 ```vue

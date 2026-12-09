@@ -2,7 +2,6 @@
 title: "useEffect"
 titleEn: "useEffect"
 order: 11
-legacy: "/dev/react/11_useeffect"
 hash: 41049339b3475a11a45b7721b5f518abb185aea52e70ee0c9b2ac6b2923ebcac
 ---
 

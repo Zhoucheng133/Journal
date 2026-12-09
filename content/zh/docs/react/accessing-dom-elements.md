@@ -2,7 +2,6 @@
 title: "获取DOM元素"
 titleEn: "Accessing DOM elements"
 order: 10
-legacy: "/dev/react/10_获取dom元素"
 ---
 
 ```js

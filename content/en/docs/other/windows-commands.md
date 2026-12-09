@@ -2,7 +2,6 @@
 title: "Common Windows Commands"
 titleEn: "Windows commands"
 order: 3
-legacy: "/dev/other/3_windowscommands"
 hash: c6d490e3b43d3c744fbac0d9d1a2148d0636f8ed1002e3a9aa179453b4f787fd
 ---
 

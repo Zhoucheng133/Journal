@@ -2,7 +2,6 @@
 title: "Menu 菜单"
 titleEn: "Menus"
 order: 27
-legacy: "/dev/flutter/26_菜单"
 ---
 
 ## 通过PopupMenuButton

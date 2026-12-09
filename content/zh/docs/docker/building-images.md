@@ -2,7 +2,6 @@
 title: "创建镜像"
 titleEn: "Building images"
 order: 2
-legacy: "/dev/docker/2_创建镜像"
 ---
 
 ## 使用命令创建Docker镜像

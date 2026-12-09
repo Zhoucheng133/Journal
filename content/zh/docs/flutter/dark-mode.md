@@ -2,7 +2,6 @@
 title: "深色模式"
 titleEn: "Dark mode"
 order: 30
-legacy: "/dev/flutter/29_深色模式"
 ---
 
 ## 设置MaterialApp

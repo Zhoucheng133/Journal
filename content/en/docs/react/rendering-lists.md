@@ -2,7 +2,6 @@
 title: "Traversing Lists"
 titleEn: "Rendering lists"
 order: 4
-legacy: "/dev/react/4_Traversing Lists"
 hash: 10eb915002645537f34a8fa0298eeed922687eec27d257c579fe1665edc1b94d
 ---
 

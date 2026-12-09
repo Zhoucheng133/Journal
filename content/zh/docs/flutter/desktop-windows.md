@@ -2,7 +2,6 @@
 title: "桌面端窗口"
 titleEn: "Desktop windows"
 order: 9
-legacy: "/dev/flutter/8_桌面端窗口"
 ---
 
 ## 使用`window_manager`

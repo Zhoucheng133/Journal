@@ -2,7 +2,6 @@
 title: "CSS Units"
 titleEn: "CSS units"
 order: 2
-legacy: "/dev/css/2_各种单位"
 hash: 1a44f4e87aa574327562e71fd601bd0377666dba6a2be037c4f602ab488f5ec7
 ---
 

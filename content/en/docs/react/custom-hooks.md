@@ -2,7 +2,6 @@
 title: "Custom Hooks"
 titleEn: "Custom hooks"
 order: 12
-legacy: "/dev/react/12_自定义hook"
 hash: 5279811d2e65eb5c2afae3bb5de6102c733ef3b52f93cd98e7b16569cfc41554
 ---
 

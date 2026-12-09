@@ -2,7 +2,6 @@
 title: "Pinia"
 titleEn: "Pinia"
 order: 13
-legacy: "/dev/vue/12_pinia"
 hash: 21f688effa48d99c618a5ec89e955fc41246003b85359b82126f50e9a49e64ef
 ---
 

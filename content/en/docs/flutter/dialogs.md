@@ -2,7 +2,6 @@
 title: "Dialog Pop-up"
 titleEn: "Dialogs"
 order: 18
-legacy: "/dev/flutter/17_dialog"
 hash: 0aac7d798b3a7723b2956126b21f17ffc06645c5387a4586eebbee50676c6966
 ---
 

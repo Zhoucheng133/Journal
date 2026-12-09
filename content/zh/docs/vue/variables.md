@@ -2,7 +2,6 @@
 title: "变量"
 titleEn: "Variables"
 order: 5
-legacy: "/dev/vue/4_变量"
 ---
 
 与`Vue2`不同，`Vue3`的变量分为`固定变量`和`响应式变量`

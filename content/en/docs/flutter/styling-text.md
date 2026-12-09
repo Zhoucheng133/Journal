@@ -2,7 +2,6 @@
 title: "Styling text"
 titleEn: "Styling text"
 order: 8
-legacy: "/dev/flutter/7_styling_text"
 hash: d9e7dfff446ecd8c016c3041fd9c69421040388690cf4a528506cdff1affcb44
 ---
 

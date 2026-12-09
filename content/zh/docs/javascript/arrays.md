@@ -2,7 +2,6 @@
 title: "数组"
 titleEn: "Arrays"
 order: 3
-legacy: "/dev/javascript/3_数组"
 ---
 
 `JavaScript`中的数组可以包含多个不同类型的值，譬如：

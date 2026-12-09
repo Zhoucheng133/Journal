@@ -2,7 +2,6 @@
 title: "GetX"
 titleEn: "GetX"
 order: 5
-legacy: "/dev/flutter/4_getx"
 ---
 
 GetX是在`Flutter`中创建全局变量/自定义路由/多语言支持等功能的一个依赖

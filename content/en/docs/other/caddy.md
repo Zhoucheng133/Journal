@@ -2,7 +2,6 @@
 title: "Caddy"
 titleEn: "Caddy"
 order: 6
-legacy: "/dev/other/6_caddy"
 hash: 5c7cb17e69ec0ce490f17df2c79b5797cea9cf4e9316d0437ca0e06e2916e201
 ---
 

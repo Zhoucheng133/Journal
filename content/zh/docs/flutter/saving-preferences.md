@@ -2,7 +2,6 @@
 title: "保存设置"
 titleEn: "Saving preferences"
 order: 2
-legacy: "/dev/flutter/1_保存设置"
 ---
 
 ## 导入包

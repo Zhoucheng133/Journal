@@ -2,7 +2,6 @@
 title: "Scaffold"
 titleEn: "Scaffold"
 order: 10
-legacy: "/dev/flutter/9_scaffold"
 hash: ea64b9fb0c63aaf27e10ed60deceacc836d4e6bb63379adb36bf90c9d11820b9
 ---
 

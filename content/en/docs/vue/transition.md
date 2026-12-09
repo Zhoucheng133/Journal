@@ -2,7 +2,6 @@
 title: "Transition"
 titleEn: "Transition"
 order: 16
-legacy: "/dev/vue/15_transition"
 hash: b55576e71f529b06c01cee239b09a07f7989cea054b2d39b40c7e4927cff4628
 ---
 

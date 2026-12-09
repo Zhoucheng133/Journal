@@ -2,7 +2,6 @@
 title: "Jotai"
 titleEn: "Jotai"
 order: 13
-legacy: "/dev/react/13_jotai"
 hash: a17c6b94def9564781ae75c97f8262589b07395e84ba930ae8905054516765da
 ---
 

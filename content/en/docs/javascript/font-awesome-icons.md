@@ -2,7 +2,6 @@
 title: "Font Awesome icons"
 titleEn: "Font Awesome icons"
 order: 6
-legacy: "/dev/javascript/6_font-awesome-icons"
 hash: 9f687492dec80fe8f5e2e852b4e7b8552a631443f3a17a84d782820b5486def1
 ---
 

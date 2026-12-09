@@ -2,7 +2,6 @@
 title: "nginx"
 titleEn: "NGINX"
 order: 5
-legacy: "/dev/other/5_nginx"
 hash: d12e79805578184a80ddf2da327b98b6c6e2d452820a190d4d9bd13c6c08613e
 ---
 

@@ -2,7 +2,6 @@
 title: "Arrays"
 titleEn: "Arrays"
 order: 3
-legacy: "/dev/javascript/3_数组"
 hash: 66f20322d52421ab3e4752e962f5c7d9bfe61f8ecec1f260dd24fcd189906f83
 ---
 

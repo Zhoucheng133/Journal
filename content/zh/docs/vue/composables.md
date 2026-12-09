@@ -2,7 +2,6 @@
 title: "组合式函数"
 titleEn: "Composables"
 order: 10
-legacy: "/dev/vue/9_组合式函数"
 ---
 
 组合式函数表示的一个可以重复使用的逻辑代码

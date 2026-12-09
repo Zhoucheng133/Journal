@@ -2,7 +2,6 @@
 title: "Desktop windows"
 titleEn: "Desktop windows"
 order: 9
-legacy: "/dev/flutter/8_Desktop windows"
 hash: 58bb80d2bf0dcb53676b410a419f44fd265f2cbf3c2fef7f60ba4e801dde01fc
 ---
 

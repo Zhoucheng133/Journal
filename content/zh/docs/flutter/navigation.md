@@ -2,7 +2,6 @@
 title: "路由"
 titleEn: "Navigation"
 order: 23
-legacy: "/dev/flutter/22_路由"
 ---
 
 Flutter自带的`Router`（路由），可以在不同页面之间转换

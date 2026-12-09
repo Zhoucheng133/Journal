@@ -2,7 +2,6 @@
 title: "遍历列表"
 titleEn: "Rendering lists"
 order: 4
-legacy: "/dev/react/4_遍历列表"
 ---
 
 ```js

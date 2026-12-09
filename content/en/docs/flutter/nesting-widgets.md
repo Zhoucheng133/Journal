@@ -2,7 +2,6 @@
 title: "Nested Widget"
 titleEn: "Nesting widgets"
 order: 19
-legacy: "/dev/flutter/18_嵌套widget"
 hash: d200418f6cb681e83c038aa24c0ad1f9c8c6f1bd3f1b771d75ac9c2ff351df6d
 ---
 

@@ -2,7 +2,6 @@
 title: "Components"
 titleEn: "Components"
 order: 4
-legacy: "/dev/vue/3_Components"
 hash: 4293f5a209bff90f51805409c2e44219c8ca519bd4f321129c219083a4c5881a
 ---
 

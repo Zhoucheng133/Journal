@@ -2,7 +2,6 @@
 title: "钩子函数"
 titleEn: "Lifecycle hooks"
 order: 11
-legacy: "/dev/vue/10_钩子函数"
 ---
 
 ## onMounted

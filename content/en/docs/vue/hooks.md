@@ -2,7 +2,6 @@
 title: "Hooks"
 titleEn: "Hooks"
 order: 12
-legacy: "/dev/vue/11_hooks"
 hash: 7f5e0c16ccfcb5bdee48eb3b33bbc889106947cdc4361e615c25fe2d0f8b9b8e
 ---
 

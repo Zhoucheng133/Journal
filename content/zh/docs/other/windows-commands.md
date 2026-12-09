@@ -2,7 +2,6 @@
 title: "Windows常用命令"
 titleEn: "Windows commands"
 order: 3
-legacy: "/dev/other/3_windows命令"
 ---
 
 ## 设置终端代理

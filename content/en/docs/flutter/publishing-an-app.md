@@ -2,7 +2,6 @@
 title: "Publishing an App"
 titleEn: "Publishing an App"
 order: 13
-legacy: "/dev/flutter/12_Publish App"
 hash: 1ded71b96bab2a16449c3785584d22a52b2f0a3f8d8ead089775d811dd6d6dda
 ---
 

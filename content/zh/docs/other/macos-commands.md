@@ -2,7 +2,6 @@
 title: "Mac常用命令"
 titleEn: "macOS commands"
 order: 2
-legacy: "/dev/other/2_mac命令"
 ---
 
 ## 设置终端代理

@@ -2,7 +2,6 @@
 title: "启动页"
 titleEn: "Splash screens"
 order: 14
-legacy: "/dev/flutter/13_启动页"
 ---
 
 ## 安装`flutter_native_splash`

@@ -2,7 +2,6 @@
 title: "Centering elements"
 titleEn: "Centering elements"
 order: 7
-legacy: "/dev/css/7_居中对齐"
 hash: ffb70ebe0bda3dbbde0d37ab78e47e2c0d27da2f002d1d82e12fa0ad51f5d7de
 ---
 

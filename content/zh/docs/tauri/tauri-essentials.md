@@ -2,7 +2,6 @@
 title: "常用"
 titleEn: "Tauri essentials"
 order: 1
-legacy: "/dev/tauri/1_常用"
 ---
 
 ## 修复WebView空白页

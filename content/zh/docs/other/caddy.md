@@ -2,7 +2,6 @@
 title: "Caddy"
 titleEn: "Caddy"
 order: 6
-legacy: "/dev/other/6_caddy"
 ---
 
 相比`nginx`，Caddy配置更加简单，而且支持自动SSL

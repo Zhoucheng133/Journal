@@ -2,7 +2,6 @@
 title: "Variables"
 titleEn: "Variables"
 order: 5
-legacy: "/dev/vue/4_Variables"
 hash: 88f077960f37a44809cbf1d8698957a44779c10ea3531b0a508ec7a388153fe8
 ---
 

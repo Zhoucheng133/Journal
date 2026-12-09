@@ -2,7 +2,6 @@
 title: "网络请求"
 titleEn: "Network requests"
 order: 4
-legacy: "/dev/flutter/3_网络请求"
 ---
 
 如果是JSON格式的请求，可以直接套用下面的代码

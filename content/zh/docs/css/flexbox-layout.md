@@ -2,7 +2,6 @@
 title: "Flex布局"
 titleEn: "Flexbox layout"
 order: 5
-legacy: "/dev/css/5_flex布局"
 ---
 
 ## 水平Flex

@@ -2,7 +2,6 @@
 title: "水波纹效果"
 titleEn: "Ink ripple effects"
 order: 28
-legacy: "/dev/flutter/27_水波纹效果"
 ---
 
 ## 添加一个水波纹效果

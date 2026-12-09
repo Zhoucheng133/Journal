@@ -2,7 +2,6 @@
 title: "SSH and SFTP"
 titleEn: "SSH and SFTP"
 order: 8
-legacy: "/dev/other/8_ssh"
 hash: 2561e94439270d27c354395dd1743eaed78778109422a5840df8d6ca5c189169
 ---
 

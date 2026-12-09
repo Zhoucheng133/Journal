@@ -2,7 +2,6 @@
 title: "Embedded Binary Files"
 titleEn: "Bundling executables"
 order: 32
-legacy: "/dev/flutter/31_Embedded Binary Files"
 hash: b11f8adc4bb76dc9254597b8c9f7e2b05dcd74316928fb34b1dec93db0ab5174
 ---
 

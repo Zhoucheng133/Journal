@@ -2,7 +2,6 @@
 title: "App icons"
 titleEn: "App icons"
 order: 11
-legacy: "/dev/flutter/10_app图标"
 hash: aedeb4508e65beabff359d0c43ba45f52342a23d27cca5f852e4af17820e3ea3
 ---
 

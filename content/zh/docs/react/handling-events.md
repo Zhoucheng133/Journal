@@ -2,7 +2,6 @@
 title: "事件绑定"
 titleEn: "Handling events"
 order: 6
-legacy: "/dev/react/6_事件绑定"
 ---
 
 一般使用`on`+事件名称，比如`onClick`就是点击事件

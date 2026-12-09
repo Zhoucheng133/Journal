@@ -2,7 +2,6 @@
 title: "网络请求"
 titleEn: "Network requests"
 order: 4
-legacy: "/dev/javascript/4_网络请求"
 ---
 
 ## 安装`axios`

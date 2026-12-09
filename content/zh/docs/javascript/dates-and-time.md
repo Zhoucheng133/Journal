@@ -2,7 +2,6 @@
 title: "时间和日期"
 titleEn: "Dates and time"
 order: 5
-legacy: "/dev/javascript/5_时间和日期"
 ---
 
 ## 获取现在的时间

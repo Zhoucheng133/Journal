@@ -2,7 +2,6 @@
 title: "Dates and Time"
 titleEn: "Dates and time"
 order: 5
-legacy: "/dev/javascript/5_Dates_and_Time"
 hash: e97019085fc8d980bcee9057909f917cde34268013c78bbcb07aa491d271033a
 ---
 

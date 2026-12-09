@@ -2,7 +2,6 @@
 title: "连接到动态库"
 titleEn: "Linking dynamic libraries"
 order: 29
-legacy: "/dev/flutter/28_连接到动态库"
 ---
 
 注意: 下面的示例主要针对的是使用Golang生成的动态库

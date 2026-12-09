@@ -2,7 +2,6 @@
 title: "Watchers"
 titleEn: "Watchers"
 order: 8
-legacy: "/dev/vue/7_监听属性"
 hash: c7728b5028190d88fda547a35fa7507dae1adf489bf1e6b908954f6d272fb85a
 ---
 

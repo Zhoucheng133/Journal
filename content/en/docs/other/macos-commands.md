@@ -2,7 +2,6 @@
 title: "Mac Common Commands"
 titleEn: "macOS commands"
 order: 2
-legacy: "/dev/other/2_mac命令"
 hash: 1a6fc47c35f934be3821c47b197daa045efe8b93ba3209ed10820c4a18708fef
 ---
 

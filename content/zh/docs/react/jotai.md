@@ -2,7 +2,6 @@
 title: "Jotai"
 titleEn: "Jotai"
 order: 13
-legacy: "/dev/react/13_jotai"
 ---
 
 ## 安装

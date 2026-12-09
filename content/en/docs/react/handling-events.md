@@ -2,7 +2,6 @@
 title: "Event Binding"
 titleEn: "Handling events"
 order: 6
-legacy: "/dev/react/6_Event Binding"
 hash: 65e25274c9d00e892ca5b22832210cde6a05c072570d094a3fb6830c6ae2eb40
 ---
 

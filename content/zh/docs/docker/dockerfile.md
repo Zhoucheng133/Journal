@@ -2,7 +2,6 @@
 title: "Dockerfile"
 titleEn: "Dockerfile"
 order: 1
-legacy: "/dev/docker/1_dockerfile"
 ---
 
 ## Dockerfile的作用

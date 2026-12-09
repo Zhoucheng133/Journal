@@ -2,7 +2,6 @@
 title: "initState和dispose"
 titleEn: "initState and dispose"
 order: 22
-legacy: "/dev/flutter/21_initstate和dispose"
 ---
 
 ## initState

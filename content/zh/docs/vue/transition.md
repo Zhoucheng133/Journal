@@ -2,7 +2,6 @@
 title: "Transition"
 titleEn: "Transition"
 order: 16
-legacy: "/dev/vue/15_transition"
 ---
 
 ## 使用

@@ -2,7 +2,6 @@
 title: "Grid布局"
 titleEn: "Grid layout"
 order: 3
-legacy: "/dev/css/3_grid布局"
 ---
 
 ## 一般网格

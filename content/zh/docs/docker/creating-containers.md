@@ -2,7 +2,6 @@
 title: "创建容器"
 titleEn: "Creating containers"
 order: 3
-legacy: "/dev/docker/3_创建容器"
 ---
 
 ```bash

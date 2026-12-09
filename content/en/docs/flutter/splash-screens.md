@@ -2,7 +2,6 @@
 title: "Splash screens"
 titleEn: "Splash screens"
 order: 14
-legacy: "/dev/flutter/13_启动页"
 hash: 9b24675c5f9afb4f56ebcd0239173584c2ae84831c919b36000aadfaacaf7f86
 ---
 

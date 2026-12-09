@@ -2,7 +2,6 @@
 title: "Text样式"
 titleEn: "Styling text"
 order: 8
-legacy: "/dev/flutter/7_text样式"
 ---
 
 ## 颜色

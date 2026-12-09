@@ -2,7 +2,6 @@
 title: "Linking dynamic libraries"
 titleEn: "Linking dynamic libraries"
 order: 29
-legacy: "/dev/flutter/28_连接到动态库"
 hash: e24cbf15f8f208d301bedabd97910c42210ad22205347a8bffb8d4b26f3eaeda
 ---
 

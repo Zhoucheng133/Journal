@@ -2,7 +2,6 @@
 title: "System-Related"
 titleEn: "System UI"
 order: 26
-legacy: "/dev/flutter/25_System-Related"
 hash: 9c692c4780411ceeb5806fb8bf48dd9987dadbb6b1b446fc4c2a56d6cdaddebf
 ---
 

@@ -2,7 +2,6 @@
 title: "自定义Hook"
 titleEn: "Custom hooks"
 order: 12
-legacy: "/dev/react/12_自定义hook"
 ---
 
 类似于Vue3的组合式函数，可以用于存储可以重复使用的方法

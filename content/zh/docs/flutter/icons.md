@@ -2,7 +2,6 @@
 title: "图标"
 titleEn: "Icons"
 order: 20
-legacy: "/dev/flutter/19_图标"
 ---
 
 注意图标来源，此文档以`Material 3`图标为例

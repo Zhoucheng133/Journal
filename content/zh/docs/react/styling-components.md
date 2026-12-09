@@ -2,7 +2,6 @@
 title: "样式控制"
 titleEn: "Styling components"
 order: 9
-legacy: "/dev/react/9_样式控制"
 ---
 
 ## 静态样式

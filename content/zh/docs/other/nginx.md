@@ -2,7 +2,6 @@
 title: "nginx"
 titleEn: "NGINX"
 order: 5
-legacy: "/dev/other/5_nginx"
 ---
 
 ## 安装

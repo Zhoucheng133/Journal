@@ -2,7 +2,6 @@
 title: "Dockerfile"
 titleEn: "Dockerfile"
 order: 1
-legacy: "/dev/docker/1_dockerfile"
 hash: 0108cd7bd4676f6e97df15a89c313c8726501976548ad6cd64d2cf6dbdaef64a
 ---
 

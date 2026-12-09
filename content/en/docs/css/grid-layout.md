@@ -2,7 +2,6 @@
 title: "Grid layout"
 titleEn: "Grid layout"
 order: 3
-legacy: "/dev/css/3_grid布局"
 hash: 768491c8b0647858c21c7f7cc6fa3b123c77b10e57a8b35c495fb8ad47a4bf92
 ---
 

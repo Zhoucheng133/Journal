@@ -2,7 +2,6 @@
 title: "剪贴板"
 titleEn: "Clipboard"
 order: 15
-legacy: "/dev/vue/14_剪贴板"
 ---
 
 1. 安装`vue-clipboard3`依赖

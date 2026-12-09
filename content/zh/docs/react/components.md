@@ -2,7 +2,6 @@
 title: "组件"
 titleEn: "Components"
 order: 7
-legacy: "/dev/react/7_组件"
 ---
 
 **注意，组件的命名为大驼峰**

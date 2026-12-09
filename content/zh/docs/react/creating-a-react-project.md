@@ -2,7 +2,6 @@
 title: "创建React项目"
 titleEn: "Creating a React project"
 order: 1
-legacy: "/dev/react/1_创建react项目"
 ---
 
 1. 安装`node.js`  

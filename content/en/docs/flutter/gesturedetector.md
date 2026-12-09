@@ -2,7 +2,6 @@
 title: "GestureDetector"
 titleEn: "GestureDetector"
 order: 3
-legacy: "/dev/flutter/2_gesturedetector"
 hash: 9c4186d783932d72c6509021b7f23f5da2b1820773ebe5a548bb6924b42aba30
 ---
 

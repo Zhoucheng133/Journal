@@ -2,7 +2,6 @@
 title: "内嵌二进制文件"
 titleEn: "Bundling executables"
 order: 32
-legacy: "/dev/flutter/31_内嵌二进制文件"
 ---
 
 > [!NOTE]

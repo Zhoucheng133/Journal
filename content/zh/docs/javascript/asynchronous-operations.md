@@ -2,7 +2,6 @@
 title: "异步处理"
 titleEn: "Asynchronous operations"
 order: 2
-legacy: "/dev/javascript/2_异步处理"
 ---
 
 ## 为什么会有异步操作

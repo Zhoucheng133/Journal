@@ -2,7 +2,6 @@
 title: "Buttons"
 titleEn: "Buttons"
 order: 31
-legacy: "/dev/flutter/30_buttons"
 hash: 66070488d66af6d161473ce74afc4f2d2f2d77453749ee8e9a95f7e0b3c0bf8f
 ---
 

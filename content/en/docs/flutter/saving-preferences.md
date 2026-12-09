@@ -2,7 +2,6 @@
 title: "Save Settings"
 titleEn: "Saving preferences"
 order: 2
-legacy: "/dev/flutter/1_保存设置"
 hash: 1bbfa8687d2e473edf42ae2ba8e7f25482a7592a24a23bbc71dab19c55dfb8ef
 ---
 

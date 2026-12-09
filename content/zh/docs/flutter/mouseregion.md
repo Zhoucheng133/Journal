@@ -2,7 +2,6 @@
 title: "MouseRegion"
 titleEn: "MouseRegion"
 order: 12
-legacy: "/dev/flutter/11_mouseregion"
 ---
 
 ## 修改鼠标样式

@@ -2,7 +2,6 @@
 title: "pinia"
 titleEn: "Pinia"
 order: 13
-legacy: "/dev/vue/12_pinia"
 ---
 
 ## 与Hook区别

@@ -2,7 +2,6 @@
 title: "Icons"
 titleEn: "Icons"
 order: 20
-legacy: "/dev/flutter/19_Icons"
 hash: b535ef4603614d0daed5dc2e1a0fdb8d7b4624a32b18a3af48122af1e53dffda
 ---
 

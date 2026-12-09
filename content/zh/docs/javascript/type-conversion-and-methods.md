@@ -2,7 +2,6 @@
 title: "类型转换和方法"
 titleEn: "Type conversion and methods"
 order: 1
-legacy: "/dev/javascript/1_类型转换和方法"
 ---
 
 ## JSON相关

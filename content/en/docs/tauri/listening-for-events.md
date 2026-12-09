@@ -2,7 +2,6 @@
 title: "Listening for Events"
 titleEn: "Listening for events"
 order: 2
-legacy: "/dev/tauri/2_Event_Listening"
 hash: aad7bda7078721ff2a6cd9fd45390c28ec91522152a5c3e5abab22a7c77bde84
 ---
 

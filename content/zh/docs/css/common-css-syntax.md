@@ -2,7 +2,6 @@
 title: "常用语法"
 titleEn: "Common CSS syntax"
 order: 1
-legacy: "/dev/css/1_常用语法"
 ---
 
 ## 磨砂玻璃效果

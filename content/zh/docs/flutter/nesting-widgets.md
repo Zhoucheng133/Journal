@@ -2,7 +2,6 @@
 title: "嵌套Widget"
 titleEn: "Nesting widgets"
 order: 19
-legacy: "/dev/flutter/18_嵌套widget"
 ---
 
 方便随时调用，可以在一个Widget中调用另外一个Widget

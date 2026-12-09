@@ -2,7 +2,6 @@
 title: "各种符号"
 titleEn: "CSS selectors"
 order: 8
-legacy: "/dev/css/8_各种符号"
 ---
 
 <!-- - `.a .b{}` .b属于.a的后代 -->

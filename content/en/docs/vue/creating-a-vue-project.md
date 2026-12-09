@@ -2,7 +2,6 @@
 title: "Creating a Vue project"
 titleEn: "Creating a Vue project"
 order: 1
-legacy: "/dev/vue/0_创建vue项目"
 hash: c9c1193bd0f8bce220737e45054c66e2a178290f6256db2d9949dd72623c820f
 ---
 

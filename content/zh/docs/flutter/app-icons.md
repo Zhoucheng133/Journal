@@ -2,7 +2,6 @@
 title: "App图标"
 titleEn: "App icons"
 order: 11
-legacy: "/dev/flutter/10_app图标"
 ---
 
 ## Flutter launcher icons

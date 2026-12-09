@@ -2,7 +2,6 @@
 title: "ssh和sftp"
 titleEn: "SSH and SFTP"
 order: 8
-legacy: "/dev/other/8_ssh"
 ---
 
 ## 修改ssh密码

@@ -2,7 +2,6 @@
 title: "Container样式"
 titleEn: "Styling a Container"
 order: 7
-legacy: "/dev/flutter/6_container样式"
 ---
 
 ## 颜色

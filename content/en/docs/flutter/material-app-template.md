@@ -2,7 +2,6 @@
 title: "Material Template"
 titleEn: "Material app template"
 order: 1
-legacy: "/dev/flutter/0_Template"
 hash: be10749e26ea75fbf4361d34345f9858adf02cbe2e9e5838e95d9a7f00b66a8e
 ---
 

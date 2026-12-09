@@ -2,7 +2,6 @@
 title: "终端美化工具"
 titleEn: "Customizing the terminal"
 order: 4
-legacy: "/dev/other/4_终端美化工具"
 ---
 
 ## Windows (oh-my-posh)

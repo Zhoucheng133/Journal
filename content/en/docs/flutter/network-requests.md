@@ -2,7 +2,6 @@
 title: "Network Requests"
 titleEn: "Network requests"
 order: 4
-legacy: "/dev/flutter/3_Network Requests"
 hash: 70ba706a59ac1ee6fdea4a78330a447f035da5c6e230464e3dcfa1381f0c2bdf
 ---
 

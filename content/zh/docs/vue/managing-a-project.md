@@ -2,7 +2,6 @@
 title: "管理项目"
 titleEn: "Managing a project"
 order: 2
-legacy: "/dev/vue/1_管理项目"
 ---
 
 ## 运行项目

@@ -2,7 +2,6 @@
 title: "Computed properties"
 titleEn: "Computed properties"
 order: 7
-legacy: "/dev/vue/6_Computed Properties"
 hash: 89147e9b6ab91311e3f686de5d458c5bebad87b6f0e7e545df85bc9e0ffccabb
 ---
 

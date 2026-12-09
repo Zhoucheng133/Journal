@@ -2,7 +2,6 @@
 title: "Frp"
 titleEn: "FRP"
 order: 7
-legacy: "/dev/other/7_frp"
 hash: 9610ac388240bedd380e4969f701d77aa8b28992283bb743adc5e7933187aec4
 ---
 

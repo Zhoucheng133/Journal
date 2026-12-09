@@ -2,7 +2,6 @@
 title: "Communicating with the host"
 titleEn: "Communicating with the host"
 order: 4
-legacy: "/dev/docker/4_Communicating with the host"
 hash: 0edd737dc1a1325f343a616c4283becf51b38193a93cd885ecc4dbf01c94b023
 ---
 

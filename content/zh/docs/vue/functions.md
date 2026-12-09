@@ -2,7 +2,6 @@
 title: "函数"
 titleEn: "Functions"
 order: 6
-legacy: "/dev/vue/5_函数"
 ---
 
 `Vue3`的函数直接定义在`script`标签中，并且可以直接使用

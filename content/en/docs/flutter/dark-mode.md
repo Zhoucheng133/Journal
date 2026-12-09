@@ -2,7 +2,6 @@
 title: "Dark mode"
 titleEn: "Dark mode"
 order: 30
-legacy: "/dev/flutter/29_Dark mode"
 hash: 9c4f6da35473f6c88be5ab2a9cea5a11ceeaed87d273e8d8f96b071ba8208aef
 ---
 

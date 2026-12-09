@@ -2,7 +2,6 @@
 title: "Creating containers"
 titleEn: "Creating containers"
 order: 3
-legacy: "/dev/docker/3_Creating containers"
 hash: 47ea12d9895154d177c72882dc21bad6c396a2f490073779685418e968afab46
 ---
 

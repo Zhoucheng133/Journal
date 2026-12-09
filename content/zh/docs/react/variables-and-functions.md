@@ -2,7 +2,6 @@
 title: "变量和函数"
 titleEn: "Variables and functions"
 order: 3
-legacy: "/dev/react/3_变量和函数"
 ---
 
 React使用JSX语法，注意，使用`{  }`来表示，而不是Vue的`{{  }}`

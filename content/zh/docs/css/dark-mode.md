@@ -2,7 +2,6 @@
 title: "深色模式"
 titleEn: "Dark mode"
 order: 5
-legacy: "/dev/css/6_深色模式"
 ---
 
 ## 自动深色模式判定

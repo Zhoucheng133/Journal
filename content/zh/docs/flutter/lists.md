@@ -2,7 +2,6 @@
 title: "列表"
 titleEn: "Lists"
 order: 24
-legacy: "/dev/flutter/23_列表"
 ---
 
 ## 固定列表

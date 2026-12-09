@@ -2,7 +2,6 @@
 title: "计算属性"
 titleEn: "Computed properties"
 order: 7
-legacy: "/dev/vue/6_计算属性"
 ---
 
 注意，和`Vue2`一样，在很多时候使用计算属性和使用函数在一定程度上效果相同，但是如果你需要显示在页面上，请使用计算属性而非函数
