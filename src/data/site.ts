@@ -9,5 +9,4 @@ export const sections = [
 
 export const github = 'https://github.com/Zhoucheng133';
 
-// 填入完整备案号后，页脚会显示工信部备案查询链接。
 export const icpFilingNumber: string = '苏ICP备2026075704号';

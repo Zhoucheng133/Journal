@@ -1,4 +1,4 @@
-import { github } from '../lib/site';
+import { github } from './site';
 
 export type SocialTone = 'neutral' | 'pink' | 'blue';
 export type SocialIcon = 'github' | 'bilibili' | 'osu' | 'docker' | 'microsoft';

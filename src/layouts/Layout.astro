@@ -3,7 +3,7 @@ import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import Search from '../components/Search.astro';
 import Preferences from '../components/Preferences.astro';
-import { github, icpFilingNumber, sections, type Language } from '../lib/site';
+import { github, icpFilingNumber, sections, type Language } from '../data/site';
 interface Props { title: string; lang: Language; active?: string; description?: string }
 const { title, lang, active = 'home', description } = Astro.props;
 const zh = lang === 'zh';
