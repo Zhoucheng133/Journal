@@ -1,8 +1,8 @@
 ---
-title: "Project Structure"
+title: "File Structure"
 titleEn: "Project structure"
 order: 3
-hash: 916f04f43ac4c72e0229ed578281b6f4c8fba7dfbd6117b9a19c15897b082438
+hash: 031b92a0c03749b131957f745ff4144e7b068bab1f839b83339bf6cf4bcf950c
 ---
 
 Typical `Vue3` files are structured as follows:

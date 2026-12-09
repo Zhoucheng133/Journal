@@ -2,10 +2,10 @@
 title: "Hong Kong"
 titleEn: "Hong Kong"
 order: 0
-hash: a78ffc3a832b96339c808fe1d13bc4bcef58f3ba0273db3b4f7768b2447e4a17
+hash: f248c787635a36e401120972ea7473a54b7c83ac57b67f0f277d35f18b2d5f54
 ---
 
-> **Note** Time Period  
+> [!NOTE] Dates  
 > March 2, 2026 – March 4, 2026  
 > Some photos were taken between October 14, 2026, and October 15, 2026.
 

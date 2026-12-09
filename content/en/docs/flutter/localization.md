@@ -2,7 +2,7 @@
 title: "Localization"
 titleEn: "Localization"
 order: 16
-hash: d4ed87bcad72c221692ad9d7bd234e4e387f3bec13dfcdfdd2de0b4b3cce50fb
+hash: fd63fffc3fc0eab04e30a331a6f2d3f972ccb7171e077e90791158dc9da4f6a9
 ---
 
 ## Localizing System Space (e.g., Copying, Pasting Text)

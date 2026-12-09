@@ -2,7 +2,7 @@
 title: "Variables"
 titleEn: "Variables"
 order: 5
-hash: 88f077960f37a44809cbf1d8698957a44779c10ea3531b0a508ec7a388153fe8
+hash: cfc2b0239bdd394cfa6aadd47159c24b9edb37299a736711ef7c4a8c023392cf
 ---
 
 Unlike `Vue2`, in `Vue3`, variables are divided into `fixed variables` and `reactive variables`.
@@ -26,7 +26,7 @@ let text="Hello Vue3!";
 ```
 
 
-**Note: No matter how you assign a value to the variable `text`, the displayed `text` will not change in any way.**
+**Note: No matter how you assign a value to the variable `text`, the displayed `text` will not change at all.**
 
 ### Reactive Variables
 
@@ -49,7 +49,7 @@ let text=reactive(["apple", "banana"])
 ```
 
 
-**Note:** `ref` can be used to create all types of reactive variables, whereas `reactive` is limited to creating reactive variables for objects and arrays.
+>Note that `ref` can be used to create all reactive variables, while `reactive` can only create reactive variables for objects and arrays.
 
 ## Using Variables
 
@@ -77,9 +77,9 @@ Both lines of code above display "Hello Vue3!", with no difference between them.
 
 ### Using in the script Tag
 
-In the `script tag`, all **fixed variables** can be used directly, but **reactive variables** need to have their values changed accordingly.
+In the `script tag`, all `fixed variables` can be used directly, but `reactive variables` need to have their values changed accordingly.
 
-Below is an **incorrect** example: **fixed variables cannot have their values modified**.
+Below is an **incorrect** example: `fixed variables cannot be modified`.
 ```vue
 <template>
   <div>{{ num }}</div>
@@ -98,7 +98,7 @@ function changeNum(){
 ```
 
 
-For **reactive variables** created using `ref`, you must use `.value` to change their value.
+For `reactive variables` created using `ref`, you must use `.value` to change their value.
 
 ```vue
 <template>
@@ -118,7 +118,7 @@ function changeNum(){
 ```
 
 
-For **reactive variables** created using `reactive`, you can directly modify the values within an **array or object**.
+For `reactive variables` created using `reactive`, you can directly modify values within the **array or object**.
 
 ```vue
 <template>
@@ -141,7 +141,7 @@ function changeNum(){
 ```
 
 
-**Note!** You cannot assign a new value directly to the entire **reactive variable** created with `reactive`.
+**Note!** You cannot assign a new value directly to an entire `reactive variable` created with `reactive`.
 
 **Here is an incorrect example:**
 

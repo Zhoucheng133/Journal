@@ -2,7 +2,7 @@
 title: "Menus"
 titleEn: "Menus"
 order: 27
-hash: 7dc7d7c6d3f712e217cbf024592976c460425d29f5ef0ed33ad376f74b39eef6
+hash: 245d6752c86a93db48f9855bb9aee88a0e41740329f5f3c197ed669868ea9d76
 ---
 
 ## Using PopupMenuButton
@@ -26,7 +26,7 @@ return PopupMenuButton<int>(
 )
 ```
 
-## Function Calls
+## Through Function Calls
 
 ```dart
 

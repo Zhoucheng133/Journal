@@ -1,8 +1,8 @@
 ---
-title: "Traversing Lists"
+title: "Iterating Through Lists"
 titleEn: "Rendering lists"
 order: 4
-hash: 10eb915002645537f34a8fa0298eeed922687eec27d257c579fe1665edc1b94d
+hash: ed51ef57667aeafcba51ea7abafaa5c79064549961c1a73ae0163a217f3c187c
 ---
 
 ```js

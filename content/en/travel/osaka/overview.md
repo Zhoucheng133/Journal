@@ -2,10 +2,10 @@
 title: "Kansai"
 titleEn: "Kansai"
 order: 0
-hash: 9b7457e32ef4087427ffe9bcb2314060157dcdebf95139fd09519e9b50ca7ad8
+hash: 4e58a954907d09adf738422460bc8020583a6313e1c17ddc23f819c15a9f24b4
 ---
 
-> **Note** Time  
+> [!NOTE] Time Period  
 > October 10, 2025 – October 15, 2025
 
 ## Vlog

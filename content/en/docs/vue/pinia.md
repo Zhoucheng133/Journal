@@ -1,8 +1,8 @@
 ---
-title: "Pinia"
+title: "pinia"
 titleEn: "Pinia"
 order: 13
-hash: 21f688effa48d99c618a5ec89e955fc41246003b85359b82126f50e9a49e64ef
+hash: 3d8cb16a5b8b95be7a60751102bb7874f96ceb4454b5365426f9fde7c49e7145
 ---
 
 ## Difference from Hooks
@@ -63,7 +63,7 @@ let {num, add}=useAdd();
 ```
 
 
-The variable `num` inside it will not increment when `add` is called in `App.vue`. In other words, even though the same file is being called and the variable names are identical, the actual variables remain independent for each instance. Pinia was created to solve this problem.
+The variable `num` inside it will not increment when `add` is called in `App.vue`. In other words, although the same file is being called and the variable names are identical, the actual variables remain independent for each instance. Pinia was created to solve this problem.
 
 ## Installing Pinia
 

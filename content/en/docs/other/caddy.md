@@ -2,7 +2,7 @@
 title: "Caddy"
 titleEn: "Caddy"
 order: 6
-hash: 5c7cb17e69ec0ce490f17df2c79b5797cea9cf4e9316d0437ca0e06e2916e201
+hash: 632aaaba63180a14690dab7df33287ca601a28b4e63670f8815384d58e836cd2
 ---
 
 Compared to `nginx`, Caddy is simpler to configure and supports automatic SSL.
@@ -74,11 +74,11 @@ For example:
 sudo caddy add-package github.com/caddy-dns/alidns
 ```
 
-## Restart Caddy
+## Restarting Caddy
 
 ```bash
 caddy reload
 
-# Alternatively
-sudo systemctl reload caddy
+# Alternatively  
+sudo systemctl reload caddy  
 ```

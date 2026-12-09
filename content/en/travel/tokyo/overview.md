@@ -2,10 +2,10 @@
 title: "Tokyo"
 titleEn: "Tokyo"
 order: 0
-hash: ad32ba37d231ae2e5239651066950c4635a39dfedc6565c2995122d7b953fa5d
+hash: 8200e77a5e0ca5a8d5efeabddf748235aea2faf16b3d7c86ac6b623943f25293
 ---
 
-> **Tip** Time  
+> [!NOTE] Date  
 > April 9, 2023 – April 14, 2023
 
 ## General Itinerary

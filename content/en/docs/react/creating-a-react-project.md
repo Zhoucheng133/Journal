@@ -1,12 +1,12 @@
 ---
-title: "Creating a React Project"
+title: "Creating a React project"
 titleEn: "Creating a React project"
 order: 1
-hash: 393e34f5f88ced7645fef02430954a6228a338a9a753551a840d3f9ad5307c5e
+hash: 44ac08a4fedb57df79c7abd14f268a5fa6cef1552e4944a098e69a75537bab44
 ---
 
 1. Install `node.js`  
-   Note: Do not use a version of `node.js` older than 18, as it will not be able to create React projects.
+   Note: Do not use a version of `node.js` older than 18, as it cannot be used to create React projects.
 2. Use the following command to create a Vue3 project:
    ```bash
    yarn create react-app my_react_app

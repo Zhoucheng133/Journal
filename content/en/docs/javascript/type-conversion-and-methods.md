@@ -2,21 +2,21 @@
 title: "Type conversion and methods"
 titleEn: "Type conversion and methods"
 order: 1
-hash: c2dddc393c6ca15f4b7cfc3321b4d7690a44793d3ff2ecaf46e808303b9d9770
+hash: 4e193c40ecfde1fbe6e47350b3fc3952d82bcf429ee7d183c8690a9a11beb71a
 ---
 
 ## JSON-Related Content
 
-### Convert JSON to String
+### Converting JSON to a String
 
-**Generally used for storing information, such as `localStorage`**
+**Generally used for storing information, such as in `localStorage`**
 
 ```js
 var jsonObject = { "name": "John", "age": 30, "city": "New York" };
 var jsonString = JSON.stringify(jsonObject);
 ```
 
-### Convert Strings to JSON
+### Converting Strings to JSON
 
 ```js
 var jsonString = '{"name": "John", "age": 30, "city": "New York"}';
@@ -26,7 +26,7 @@ var jsonObject = JSON.parse(jsonString);
 
 **The `JSON.stringify()` and `JSON.parse()` methods can also convert arrays.**
 
-## Number-Related
+## Number-Related Content
 
 ### Floating-Point to Integer Conversion
 
@@ -147,7 +147,7 @@ if (!isNaN(num)) {
 
 ### Common Methods
 
-- `String.at(x)`: Returns a specific character in the string, starting from index 0. You can use `-` to refer to characters from the end.
+- `String.at(x)`: Returns a specific character in the string, starting from index 0. You can use `-` to indicate the last character.
 - `String.concat(s1, s2)`: Returns a new string formed by concatenating two strings.
 - `String.endsWith(s)`: Returns `true` or `false` depending on whether the string ends with the character (or string) `s`.
 - `String.includes(s)`: Returns `true` or `false` depending on whether the string contains the character (or string) `s`.
@@ -163,5 +163,5 @@ if (!isNaN(num)) {
 
 **Difference between `slice()` and `substring()`**
 
-- `substring()` treats any negative value as `0`, while `slice()` interprets it as the number of characters from the end.
+- `substring()` treats any negative value as `0`, whereas `slice()` interprets it as the last few characters from the end of the string.
 - `substring()` automatically reverses the order if given invalid indices, so there is no distinction between `start` and `end`. In contrast, `slice()` strictly follows the order; reversing the indices will return an empty string.

@@ -2,7 +2,7 @@
 title: "Accessing DOM elements"
 titleEn: "Accessing DOM elements"
 order: 10
-hash: 3cf93141e46b4d3cb3220bda20df35e7418431be106a4dd6ac6d6d1ea9b42273
+hash: 0bc6af961da1b7acceffe66b813110398bef36b076118e34db7ce601ee6459b6
 ---
 
 ```js

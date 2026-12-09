@@ -2,7 +2,7 @@
 title: "Routing"
 titleEn: "Routing"
 order: 14
-hash: 4a10b64f2c18e87356b865b1e961c8636551845c779a020531b07ced0327ee94
+hash: 379523803e2181ebf06884df60dc8feec8ad7a3196b59fbe0e50f8af1317964f
 ---
 
 ## Installing Router
@@ -13,9 +13,9 @@ Use the following command to install:
 yarn add vue-router
 ```
 
-## Creating Routes
+## Create a Route
 
-Create a folder `router/index.ts` (`index.js`) under `src`.
+Create the folder `router/index.ts` (`index.js`) under `src`.
 
 ```ts
 // src/router/index.ts
@@ -106,7 +106,7 @@ import { RouterLink } from 'vue-router'
 
 ## Passing Parameters
 
-There are two types of parameters for routes: `query` and `param`.
+Routing has two types of parameters: `query` and `param`.
 
 ### Passing Query Parameters
 
@@ -246,7 +246,7 @@ const linkto=()=>{
 
 ## Route Guards
 
-Commonly used for authentication before a route transition occurs.
+Commonly used for authentication before route navigation occurs.
 
 ```js
 import {createRouter, createWebHistory} from "vue-router";

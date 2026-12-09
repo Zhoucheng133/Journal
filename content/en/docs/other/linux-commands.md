@@ -1,8 +1,8 @@
 ---
-title: "Common Linux Commands"
+title: "Linux Commands"
 titleEn: "Linux commands"
 order: 1
-hash: ea8b0e644ea9a7407e43c74f6773f86a2ee66b9c633113e5346abf64213fca0c
+hash: 5ccd13ac3d9f2b980e26d09dd9c5cfb860523a126d9ad7244afa82cda6a04fde
 ---
 
 ## View IP Addresses
@@ -36,7 +36,7 @@ kill <进程ID>
 You can use htop
 ```bash
 
-# If not installed
+# If it's not installed
 sudo apt install htop
 
 sudo htop

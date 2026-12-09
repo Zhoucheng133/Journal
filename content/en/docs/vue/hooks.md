@@ -2,7 +2,7 @@
 title: "Hooks"
 titleEn: "Hooks"
 order: 12
-hash: 7f5e0c16ccfcb5bdee48eb3b33bbc889106947cdc4361e615c25fe2d0f8b9b8e
+hash: 2d316079737ceb6b6a178a4885f12da2115ec12e6d9230cded74318410d1a535
 ---
 
 You can use external TypeScript or JavaScript

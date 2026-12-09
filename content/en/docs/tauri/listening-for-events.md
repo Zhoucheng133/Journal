@@ -1,8 +1,8 @@
 ---
-title: "Listening for Events"
+title: "Event Listening"
 titleEn: "Listening for events"
 order: 2
-hash: aad7bda7078721ff2a6cd9fd45390c28ec91522152a5c3e5abab22a7c77bde84
+hash: 95f3ae725e942b1631e7d85a8b8b9856bd29876d2012a9a76b33fb72732da3a8
 ---
 
 ## Dark Mode

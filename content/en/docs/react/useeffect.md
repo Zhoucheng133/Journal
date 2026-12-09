@@ -2,7 +2,7 @@
 title: "useEffect"
 titleEn: "useEffect"
 order: 11
-hash: 41049339b3475a11a45b7721b5f518abb185aea52e70ee0c9b2ac6b2923ebcac
+hash: 9478155befe0f0ca3dafb87826ff6208e4d0b68128eb948bfaad23e0041351ab
 ---
 
 useEffect( callback function, dependencies )
@@ -11,7 +11,7 @@ useEffect( callback function, dependencies )
 
 Similar to Vue's `mounted`, these are operations executed when the component is mounted.
 
-At this point, the dependency array is an empty array: `useEffect(() => { function body }, [])`
+At this point, the dependency array is an empty array: `useEffect(()=>{ function body }, [])`
 
 ```js
 import React, { useEffect } from 'react';
@@ -45,7 +45,7 @@ export default App;
 
 Similar to Vue's `updated`, this runs when the component updates.
 
-At this point, dependencies are empty (no dependencies required): `useEffect(()=>{ function body })`
+At this point, dependencies are empty (no dependencies required): `useEffect(() => { function body })`
 
 **Note: This also executes during component mounting.**
 
@@ -74,7 +74,7 @@ export default App;
 
 Similar to Vue's `watch`, this executes when specific variables change.
 
-In this case, the dependency is the variable that needs to be watched: `useEffect(() => { function body }, [variable1, variable2, ...])`
+In this case, the dependency is the variable that needs to be monitored: `useEffect(() => { function body }, [variable1, variable2, ...])`
 
 **Note:** This will also execute when the component mounts.
 

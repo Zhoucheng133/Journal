@@ -1,11 +1,11 @@
 ---
-title: "Grid layout"
+title: "Grid Layout"
 titleEn: "Grid layout"
 order: 3
-hash: 768491c8b0647858c21c7f7cc6fa3b123c77b10e57a8b35c495fb8ad47a4bf92
+hash: 7a707414bb79319ef93a3feffb47aef6245a401ddd65ca204274f0b2ee4c0584
 ---
 
-## General Grid
+## General Grids
 
 Imagine the outer `Container` as a grid divided into columns of length `x` and rows of width `y`. Content is then placed based on how many columns and rows it occupies, for example:
 
@@ -27,11 +27,11 @@ First, determine the size of the outer `Container` and set its `display` propert
   ```
 
 
-Next, add `grid` properties:
+Next, add the following `grid` properties:
 
 - ~~`grid-gap`~~ (deprecated) or `gap`: The spacing between grid cells; defaults to 0.
-- `grid-template-columns`: Specifies how many columns the horizontal direction should be divided into.
-- `grid-template-rows`: Specifies how many rows the vertical direction should be divided into.
+- `grid-template-columns`: Specifies how many columns should be created horizontally.
+- `grid-template-rows`: Specifies how many rows should be created vertically.
 
 Note that `grid-template-columns` and `grid-template-rows` are not followed by numbers but by values similar to arrays*.
 
@@ -39,7 +39,7 @@ Note that `grid-template-columns` and `grid-template-rows` are not followed by n
 
 1. `30 px`: Using pixels
 2. `auto`: Automatic width
-3. `1 fr`: Division based on proportions (fixed length/width)
+3. `1 fr`: Proportional division (fixed length/width)
 
 This gives us the CSS for the `Container` structure:
 
@@ -68,11 +68,11 @@ Now we can create `cells` within this grid.
 
 - ### Inner Cells
 
-For inner `cells`, first determine their position based on the diagram above. For example, suppose I want a cell that spans 2 columns and 2 rows, located in the middle-bottom area of the grid.
+For inner `cells`, first determine their position based on the diagram above. For example, suppose I want a cell that spans 2 columns and 2 rows, located in the middle-bottom of the grid.
 
-This means the desired `cell` spans columns 2 to 4 (i.e., -3 to -1) and rows 2 to 4 (i.e., -4 to -2).
+This means the desired `cell` should span columns 2 to 4 (i.e., -3 to -1) and rows 2 to 4 (i.e., -4 to -2).
 
-The corresponding code is:
+The corresponding code would be:
 
   ```css
   .cell{
@@ -89,7 +89,7 @@ This gives us the cell with the desired position and size:
 
 <img src="/content/dev/css/assets/grid3.webp" width="400px">
 
-Additional resource: For a Grid layout design tool (with equal spacing), [visit this Gitee page](https://gitee.com/Ryan-zhou/grid-layout-gui).
+Bonus: For a Grid layout design tool (equal spacing), [jump to Gitee here](https://gitee.com/Ryan-zhou/grid-layout-gui).
 
 ## Designed as Separate Rows/Columns
 

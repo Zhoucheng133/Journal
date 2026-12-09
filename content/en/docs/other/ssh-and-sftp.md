@@ -2,7 +2,7 @@
 title: "SSH and SFTP"
 titleEn: "SSH and SFTP"
 order: 8
-hash: 2561e94439270d27c354395dd1743eaed78778109422a5840df8d6ca5c189169
+hash: 60ab0fdd21cedb06ff3cfbf47dc566145877b7cf2b2c9d31a802536ae9cebc3c
 ---
 
 ## Change the SSH Password
@@ -20,10 +20,10 @@ sudo passwd 用户名
 
 ## Create an SFTP
 
-You can use Docker to create one.
+You can create one using Docker
 
-> **Important**
-> Pay attention to the username and directory mapping relationship.
+> [!IMPORTANT]
+> Note the username and directory mapping relationship
 
 ```bash
 

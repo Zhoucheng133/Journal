@@ -2,7 +2,7 @@
 title: "useState"
 titleEn: "useState"
 order: 8
-hash: e6756a400ffe5f908a2e848b35257bec86d98dbf9c28ca1d4fbdd3fae590800e
+hash: 9d60ecb57f95ad04acd961b95c396ae21a3dd0f816adb31bfed8f336e361e715
 ---
 
 `useState` is a state variable, similar to `ref` in Vue 3. By default, variables created in React are non-state variables (meaning the page will not update after the variable changes).

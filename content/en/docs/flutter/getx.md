@@ -2,7 +2,7 @@
 title: "GetX"
 titleEn: "GetX"
 order: 5
-hash: 18d90fd0332b60362fe22f1ad1848de050af158a515e0e58d3e4b6b41bfea4e9
+hash: b37a838394be92e29f7e1d2c7e58fc40a45c433a54dfd1b7fb76fe0ff0436fed
 ---
 
 GetX is a dependency in `Flutter` for implementing features such as global variables, custom routing, and multilingual support.
@@ -35,8 +35,8 @@ class Controller extends GetxController{
 
 ### Using in Widgets
 
-> **Tip**
-> For GetX variables that are not of type `Map` or `List`, you need to add `.value`.  
+> [!NOTE]
+> For GetX variables that are not of type `Map` or `List`, you need to append `.value`.  
 > This is not required for `Map` or `List` types.
 
 #### General Variables
@@ -290,14 +290,14 @@ return Navigator(
 ```
 
 
-Ensure that the ID is carried over during navigation.
+Ensure that the `id` is carried over during navigation.
 ```dart
 Get.toNamed("/settings", id: 1);
 ```
 
 ## Multilingual Support
 
-> **Important**
+> [!IMPORTANT]
 > You must first set up localization in the [Localization](/zh/docs/flutter/localization/) article.
 
 ### Basic Usage
@@ -375,7 +375,7 @@ var locale=Locale('en', 'US');
 Get.updateLocale(locale);
 ```
 
-### To Add a Language Switching Feature
+### If you need to add a language switching feature
 
 ```dart
 // 自定义的语言类
@@ -442,7 +442,7 @@ Future<void> main() async {
 ```
 
 
-Add to `GetMaterialApp`:
+Add this to `GetMaterialApp`:
 
 ```dart
 return Obx(()=>
@@ -475,7 +475,7 @@ const Map<String, String> zhCN = {
 ```
 
 
-Use `.trParams` to represent:
+Use `.trParams` to represent...
 
 ```dart
 return Text('totalPhotos'.trParams({'count': count }),)
@@ -485,7 +485,7 @@ return Text('totalPhotos'.trParams({'count': count }),)
 
 You can retrieve the root `context` using `Get.context`.
 
-> **Tip**  
+> [!TIP]
 > The type of `Get.context` is `BuildContext?`. To use it, the root node must be a `GetMaterialApp`.  
 > If the root node is indeed a `GetMaterialApp`, you can obtain the root `context` by using `Get.context!`.
 

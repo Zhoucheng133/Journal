@@ -2,7 +2,7 @@
 title: "Watchers"
 titleEn: "Watchers"
 order: 8
-hash: c7728b5028190d88fda547a35fa7507dae1adf489bf1e6b908954f6d272fb85a
+hash: df90deab54a3d7cc284e2b25abc212a95814d9d87637a5d72747602bee3d367f
 ---
 
 Similar to data listening in `Vue2`, you can also listen to data in `Vue3`.

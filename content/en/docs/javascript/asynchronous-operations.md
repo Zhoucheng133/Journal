@@ -2,7 +2,7 @@
 title: "Asynchronous Processing"
 titleEn: "Asynchronous operations"
 order: 2
-hash: e7bcf46bc48326e898041da191944971baea933fee5ec14263ddcf6ca6f8e5d5
+hash: d6de60215408b3886ec1b18d605a9254be4f10ce2ec31551e3cd54093ae9eebf
 ---
 
 ## Why Asynchronous Operations Exist
@@ -16,7 +16,7 @@ const response = axios.get("https://xxxx.com")
 
 The code above performs a network request, which is an asynchronous operation. This means its execution does not block the main program's flow.
 
-This raises a question: How can I ensure that the asynchronous operation completes before executing the rest of the main program? Consider the following scenario:
+This raises a question: How can I execute the code for the asynchronous operation first, and then proceed with the rest of the main program? For instance, consider the following scenario:
 
 ```javascript
 function httpRequest(){
@@ -26,15 +26,15 @@ function httpRequest(){
 ```
 
 
-If we ignore the asynchronous nature of this code, the function might return an empty value because `axios.get()` has not yet completed when it returns `response` (which hasn't been assigned a value).
+If we ignore the asynchronous nature of this process, the function might return an empty value because `axios.get()` has not yet completed when it returns `response` (which hasn't been assigned a value).
 
 ## Various Usage Scenarios
 
 ### Promise
 
-`Promise` is an object type, similar to `int` or `double`, that represents the result of an asynchronous operation. As stated on [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise):
+`Promise` is an object type, similar in nature to `int` or `double`, that represents the outcome of an asynchronous operation. As stated on [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise):
 
-> A **`Promise`** object represents a promise that an asynchronous operation will eventually complete (or fail), along with its resulting value.
+> A **`Promise`** object represents the eventual completion (or failure) of an asynchronous operation and its resulting value.
 
 So, what exactly constitutes a `Promise`?
 
@@ -47,7 +47,7 @@ new Promise(()=>{
 ```
 
 
-Here’s the complete usage example:
+Here’s how it’s used in full:
 
 ```js
 new Promise((resolve, reject)=>{
@@ -62,10 +62,10 @@ new Promise((resolve, reject)=>{
 
 This involves several parameters:
 
-The use of `await` and `async` will be covered in later sections.
+The use of `await` and `async` will be covered later.
 
-- `resolve`
-  Specifies the value to return upon successful completion, typically used as follows:
+- `resolve`  
+  Specifies the value to return upon success. It is typically used as follows:
 
   ```js
   async function test(){
@@ -80,8 +80,8 @@ The use of `await` and `async` will be covered in later sections.
   ```
 
 
-- `reject`
-  Indicates that an error should be thrown, which can be used like this:
+- `reject`  
+  Indicates that an error should be thrown, and can be used like this:
 
   ```js
   async function test(){
@@ -100,7 +100,7 @@ The use of `await` and `async` will be covered in later sections.
 
 ### then
 
-Indicates what needs to be executed after the Promise. **Note that a resolve value is required for execution.**
+Indicates what needs to be executed after the Promise. **Note that execution requires a resolve value.**
 
 ```js
 async function test() {
@@ -148,7 +148,7 @@ When using `Promise` alongside regular code, you often need to perform operation
 
 This is where `await` comes into play.
 
-`await` cannot be used on its own; it must be paired with `async`. The `async` keyword should be added to a function, as shown below:
+`await` cannot be used on its own; it must be paired with `async`. The `async` keyword should be added to a function, as shown in the example below:
 
 ```js
 async function httpRequest(){
@@ -160,7 +160,7 @@ async function httpRequest(){
 
 However, note that `await` must be followed by a `Promise instance`. In the previous example, `axios.get()` is a `Promise` instance.
 
-It's also important to remember that JavaScript code typically executes sequentially in most cases. Therefore, forcibly adding `await` and `async` to non-asynchronous code will result in errors or have no meaningful effect.
+It's also important to remember that JavaScript code typically executes sequentially. Therefore, forcibly adding `await` and `async` to non-asynchronous code will result in errors or have no effect.
 
 **The following examples are incorrect**:
 
@@ -187,7 +187,7 @@ async function test(){
 ```
 
 
-Let's look at the correct approach:
+Here’s the correct approach:
 
 ```js
 async function httpRequest(){

@@ -2,7 +2,7 @@
 title: "Scaffold"
 titleEn: "Scaffold"
 order: 10
-hash: ea64b9fb0c63aaf27e10ed60deceacc836d4e6bb63379adb36bf90c9d11820b9
+hash: 4191a41a550fe64a83444577fb237563873a58c31b79d19666bbb4b3fc9cff29
 ---
 
 For `MaterialApp`, see [24: MaterialApp](/zh/docs/flutter/materialapp/)
@@ -107,8 +107,8 @@ return Scaffold(
 
 ## Some Issues
 
-> **Tip**
-> For `BottomNavigationBar`, it may be lifted up by the soft keyboard when in use. In this case, you need to modify it as follows:
+> [!NOTE]
+> For `BottomNavigationBar`, it may be lifted by the soft keyboard when in use. In this case, you need to modify it as follows:
 
 ```dart
 return Scaffold(
@@ -119,7 +119,7 @@ return Scaffold(
 ```
 
 
-> **Tip**
+> [!NOTE]
 > In newer versions of Flutter, the AppBar might be affected by ListView. In this case, you need to modify it as follows:
 
 ```dart

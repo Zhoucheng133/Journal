@@ -2,7 +2,7 @@
 title: "Arrays"
 titleEn: "Arrays"
 order: 3
-hash: 66f20322d52421ab3e4752e962f5c7d9bfe61f8ecec1f260dd24fcd189906f83
+hash: 8b978b4e29ec27aed53e87bc7e32298fd181efefbb3845972e8490782447a0a2
 ---
 
 Arrays in `JavaScript` can contain multiple values of different types, for example:
@@ -87,7 +87,7 @@ console.log(a.findIndex(item => item>5))
 
 Note:
 
-1. If there are multiple matches, only the first one will be returned:
+1. If there are multiple matches, only the first one will be returned.
 2. If no match is found, it will return **-1**.
 
 ## includes
@@ -111,7 +111,7 @@ arr.includes("a", -2); // false
 ```
 
 
-Note: Multiple parameters cannot be used with an array:
+Note: Multiple parameters cannot be passed as an array:
 
 ```js
 var a=[1,2,3,4,5,6];
@@ -120,7 +120,7 @@ console.log([1,2])
 ```
 
 
-To check for multiple values, simply separate them with a comma (`,`):
+To check for multiple values, separate them directly with a comma `,`:
 
 ```js
 var a=[1,2,3,4,5,6];
@@ -266,7 +266,7 @@ console.log(array1);
 ```
 
 
-Additionally, the `shift` method returns a value: it returns the removed element.
+Additionally, the `shift` method returns a value: the removed element.
 
 ```js
 const array1 = [1, 4, "hello", 16];
@@ -304,7 +304,7 @@ array.splice(start, deleteCount, item1, item2, ...)
 
 
 - `start`: The position where the operation begins
-- `deleteCount`: The number of elements to delete (use 0 if no deletion is needed)
+- `deleteCount`: The number of elements to delete (0 if no deletion is needed)
 - `item`: The element to insert (if applicable)
 
 ### Insert Elements
@@ -345,7 +345,7 @@ array1[2]="hello, javascript";
 
 ### Return Value
 
-`splice` only returns a value when elements are deleted. If no elements are deleted, it returns an empty array:
+`splice` returns a value only if elements are deleted; otherwise, it returns an empty array:
 
 ```js
 const array1 = [1, 4, "hello", 16];
@@ -354,7 +354,7 @@ console.log(array1.splice(3, 0, "javascript"));
 ```
 
 
-When elements are deleted, it returns the deleted elements (as an array):
+When elements are deleted, the method returns the deleted elements (as an array):
 
 ```js
 const array1 = [1, 4, "hello", 16];

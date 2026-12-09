@@ -2,10 +2,10 @@
 title: "Variables and functions"
 titleEn: "Variables and functions"
 order: 3
-hash: 3108d0cf926da5de0d193972b25c9ae6cfdf81a95d1b19d46cae208f6190be63
+hash: 8f09b386fb1307132c7d377d6928478ae061fee3b5424d0f411d6594cbe85c5f
 ---
 
-React uses JSX syntax—note that it is represented with `{  }`, rather than Vue's `{{  }}`.
+React uses JSX syntax; note that it is represented with `{  }`, rather than Vue's `{{  }}`.
 
 ## Undefined Variables
 

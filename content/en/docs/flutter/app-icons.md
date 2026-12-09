@@ -1,17 +1,17 @@
 ---
-title: "App icons"
+title: "App Icons"
 titleEn: "App icons"
 order: 11
-hash: aedeb4508e65beabff359d0c43ba45f52342a23d27cca5f852e4af17820e3ea3
+hash: 6aee5e81a2dc63bb67d0a2cc0ad188135d55c21998615b2f9973a003a3e0c6fa
 ---
 
 ## Flutter Launcher Icons
 
-This is a dependency that enables quick creation of icons across different platforms, eliminating the need to create them manually.
+This dependency enables quick creation of icons across different platforms, eliminating the need to create them manually.
 
 ## Install Dependencies
 
-Run the following command in your project's terminal:
+Run the following in your project's command line:
 
 ```bash
 flutter pub add flutter_launcher_icons

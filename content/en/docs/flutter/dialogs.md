@@ -1,8 +1,8 @@
 ---
-title: "Dialog Pop-up"
+title: "Dialog Box"
 titleEn: "Dialogs"
 order: 18
-hash: 0aac7d798b3a7723b2956126b21f17ffc06645c5387a4586eebbee50676c6966
+hash: af7fd3bacca42cea75bad908b12a3b59365464c604e7ecb65317f918a99f93bc
 ---
 
 Note: This document uses Flutter's native Material-style Dialog and the iOS-style Dialog.
@@ -163,7 +163,7 @@ void initState(){
 }
 ```
 
-## Disable Closing by Clicking on Blank Space
+## Disable Closing by Clicking on Blank Areas
 
 ```dart
 showDialog(

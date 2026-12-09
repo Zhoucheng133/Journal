@@ -2,7 +2,7 @@
 title: "Dates and Time"
 titleEn: "Dates and time"
 order: 5
-hash: e97019085fc8d980bcee9057909f917cde34268013c78bbcb07aa491d271033a
+hash: da56678bfe53c0084757b84282f3078478d504ab2f30acf5b90d864675cf6c33
 ---
 
 ## Get the Current Time
@@ -58,7 +58,7 @@ console.log(dayjs(dateNow).format("YYYY-MM-DD hh:mm"))
 ```
 
 
-For detailed formatting documentation, [see here](https://day.js.org/docs/zh-CN/display/format).
+For detailed formatting documentation, [see here](https://day.js.org/docs/zh-CN/display/format)
 
 ## Calculation Time
 

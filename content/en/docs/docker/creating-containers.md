@@ -2,7 +2,7 @@
 title: "Creating containers"
 titleEn: "Creating containers"
 order: 3
-hash: 47ea12d9895154d177c72882dc21bad6c396a2f490073779685418e968afab46
+hash: 77e4559741660c295d1c338969fcddc10bac30a05e7ae4bba73e7d8648ece562
 ---
 
 ```bash

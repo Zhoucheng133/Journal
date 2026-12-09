@@ -1,8 +1,8 @@
 ---
-title: "Component"
+title: "Components"
 titleEn: "Components"
 order: 7
-hash: 07e21fcc49616df06a3dd8e6f0742a692e6424e25cf26e36a7de4ab6030176a4
+hash: 31dae6820cd5009220152a0a1f4755cd0d90993e1a511b4f53b311223ce897e2
 ---
 
 Note: Component names use camel case.
@@ -27,7 +27,7 @@ function App() {
 export default App;
 ```
 
-## Passing Data from Parent to Child Components
+## Passing Data from Parent to Child Component
 
 ```js
 // 传递传递参数的形式是一个Object对象
@@ -70,7 +70,7 @@ export default App;
 
 
 
-Note that if child tags are used, the `children` prop will be automatically passed (not commonly used).
+Note that if a child tag is used, the `children` prop will be automatically passed (not commonly used).
 
 ```js
 function Button(props){

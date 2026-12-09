@@ -2,14 +2,14 @@
 title: "Dockerfile"
 titleEn: "Dockerfile"
 order: 1
-hash: 0108cd7bd4676f6e97df15a89c313c8726501976548ad6cd64d2cf6dbdaef64a
+hash: 4106a0142debfefa3233db142bb20050af5b66b63a67a60a9d58416f78477a7d
 ---
 
 ## Purpose of the Dockerfile
 
 The Dockerfile acts as an installer responsible for retrieving the virtual machine from `docker.io` and executing related instructions to run it.
 
-## Add Ignored Files
+## Add Files to Ignore
 
 Since projects inevitably contain content that needs to be ignored (such as `node_modules`), you can create a `.dockerignore` file in the project root directory to specify files to ignore. The syntax is the same as for `.gitignore`.
 
@@ -29,10 +29,10 @@ CMD <执行程序的命令>
 - <Working Directory>: Typically arbitrary.
 - <Local Directory>: Usually `.` to represent all files in the current directory (excluding files listed in `.dockerignore`).
 - <Operations to Perform Before Running the Program>: For example, `pip install -r requirements` or `npm install`, etc.
-- <Ports to Expose>: Required for setting up a server; this port will be directly mapped to the host's port number.
-- <Command to Run the Program>: For example, `python main.py`, etc.
+- <Ports to Expose>: Required for setting up a server; these ports will be directly mapped to the host machine's port numbers.
+- <Command to Execute the Program>: For example, `python main.py`, etc.
 
-> **Tip**
+> [!NOTE]
 > If you need to use time-related functionality, note that Docker virtual machines default to displaying UTC+0 time. You can customize the timezone using the command below:
 
 ```dockerfile

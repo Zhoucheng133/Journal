@@ -1,8 +1,8 @@
 ---
-title: "Desktop windows"
+title: "Desktop Windows"
 titleEn: "Desktop windows"
 order: 9
-hash: 58bb80d2bf0dcb53676b410a419f44fd265f2cbf3c2fef7f60ba4e801dde01fc
+hash: 23b61f143c49677185fc720864547a02d17b5747cfc3f2fd00f0fe0ef6af4665
 ---
 
 ## Using `window_manager`

@@ -2,7 +2,7 @@
 title: "Dark mode"
 titleEn: "Dark mode"
 order: 5
-hash: f5a449e43059e7264d806451b6b3506509f21e08ff72f4a5e4f95b66d24f84bc
+hash: 493345e28f71859a999ad398aae9305e3460b7c08fae97658d6281df4e05e146
 ---
 
 ## Automatic Dark Mode Detection

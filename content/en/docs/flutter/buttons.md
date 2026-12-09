@@ -2,7 +2,7 @@
 title: "Buttons"
 titleEn: "Buttons"
 order: 31
-hash: 66070488d66af6d161473ce74afc4f2d2f2d77453749ee8e9a95f7e0b3c0bf8f
+hash: 4304485bd22ebec0c57eb13ed02d5c4de7c26f1ac00c738c5055222dd88ce6f6
 ---
 
 ## Button Types

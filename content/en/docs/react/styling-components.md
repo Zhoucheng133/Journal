@@ -1,8 +1,8 @@
 ---
-title: "Style Controls"
+title: "Style Control"
 titleEn: "Styling components"
 order: 9
-hash: f690f30668ae56eba0d865d2a67910f30cde62e1eb22a0c112b9413aef93b675
+hash: a7a73fe457d5676b06d9825acee022afaf0e866a879c9dd52637b9113571e475
 ---
 
 ## Static Styles

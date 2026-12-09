@@ -2,7 +2,7 @@
 title: "Styling text"
 titleEn: "Styling text"
 order: 8
-hash: d9e7dfff446ecd8c016c3041fd9c69421040388690cf4a528506cdff1affcb44
+hash: 3c078b5d50433b5df56583d13fdf7af48f61b102bea2265b6609670e285bd446
 ---
 
 ## Colors
@@ -86,7 +86,7 @@ Install google_fonts:
 flutter pub add google_fonts
 ```
 
-Set as the default font
+Set it as the default font
 ```dart
 return MaterialApp(
   theme: ThemeData(
@@ -98,9 +98,9 @@ return MaterialApp(
 
 
 > [!warning]
-> Newer versions of Flutter disable network requests by default on macOS, but Google Fonts require a network request to load fonts. Therefore, you need to enable it.
+> Newer versions of Flutter disable network requests by default on macOS, but Google Fonts require a network request to load fonts. Therefore, you need to enable this feature.
 
-You need to add this in `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
+You need to add the following in `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
 
 ```entitlements
 <key>com.apple.security.network.client</key>

@@ -2,7 +2,7 @@
 title: "Splash screens"
 titleEn: "Splash screens"
 order: 14
-hash: 9b24675c5f9afb4f56ebcd0239173584c2ae84831c919b36000aadfaacaf7f86
+hash: a71ec1ca7a04ecc351663f68f0e1ce809db044c0264b9432d1efeaacdf67f9ed
 ---
 
 ## Installing `flutter_native_splash`

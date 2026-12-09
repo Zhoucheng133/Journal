@@ -2,11 +2,10 @@
 title: "Jotai"
 titleEn: "Jotai"
 order: 13
-hash: a17c6b94def9564781ae75c97f8262589b07395e84ba930ae8905054516765da
+hash: 7756dd8cb2533a483b1cfc00d2117e5ccf4b7fafd32fe2c23bc77f202c3947ee
 ---
 
 ## Installation
-
 ```bash
 npm install jotai
 
@@ -26,9 +25,9 @@ export const countAtom = atom(0);
 export const textAtom = atom('Hello Jotai');
 ```
 
-### Usage within a Hook
+### Usage Within a Hook
 
-> **Tip**
+> [!NOTE]
 > Cannot be used outside of a Hook
 
 ```tsx
@@ -51,7 +50,7 @@ export function Counter() {
 
 ### Using Outside a Hook
 
-> **Tip**  
+> [!NOTE]
 > It can also be used inside a Hook, provided that the variable is defined using `useAtom` or `useAtomValue`.
 
 ```tsx

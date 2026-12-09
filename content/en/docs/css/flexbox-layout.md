@@ -1,8 +1,8 @@
 ---
-title: "Flexbox layout"
+title: "Flexbox Layout"
 titleEn: "Flexbox layout"
 order: 5
-hash: eb872a41e323f8c4262e4f3097a3e0f13a8bdd5a8053fe81b5e9999ccaafd45f
+hash: 6f0ae05c9b1ba62674aeb66ef84da61d382eef4adc598be8f961653acff55f5c
 ---
 
 ## Horizontal Flex
@@ -51,7 +51,7 @@ The default layout is horizontal. The code below demonstrates a horizontal layou
   }
   ```
 
-- Vertically centered
+- Centered vertically
   ```css
   .box{
     display: flex;
@@ -153,4 +153,4 @@ Note: If `flex-direction: column` is not set, the default main axis is horizonta
 
 The code above produces an effect where `item1`, `item2`, and `item3` occupy `1/4`, `2/4`, and `1/4` of the box's width, respectively.
 
-Note: By default, `flex: 0` means the element is given only its minimum required space. If only one element has a `flex` value specified, regardless of that value, it will occupy as much of the remaining space along the main axis as possible.
+Note: By default, `flex: 0` means the element is given the minimum possible space. If only one element has a `flex` parameter specified, regardless of its value, it will occupy as much remaining space along the main axis as possible.

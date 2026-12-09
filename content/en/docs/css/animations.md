@@ -2,7 +2,7 @@
 title: "Animations"
 titleEn: "Animations"
 order: 4
-hash: df5a4eace3e76be4086217f5d4a78b4e95cba3f66c7dda1f2631fa8a7791e5ef
+hash: ce70386a3cca6797b0233edf8c5f7ef10341aa096a67122f88ed46c9afb9ea92
 ---
 
 ## Define an Animation
@@ -20,7 +20,7 @@ hash: df5a4eace3e76be4086217f5d4a78b4e95cba3f66c7dda1f2631fa8a7791e5ef
 }
 ```
 
-## Add Animation
+## Add Animations
 
 ```css
 .div{
@@ -55,7 +55,7 @@ hash: df5a4eace3e76be4086217f5d4a78b4e95cba3f66c7dda1f2631fa8a7791e5ef
 
 ## Notes
 
-For animations that are not displayed at fixed intervals (e.g., animations triggered by clicking a button), you can use `transition`:
+For animations that are not displayed at fixed times (e.g., animations triggered by clicking a button), you can use `transition`:
 ```css
 .div{
   transition: all .3 ease-in-out;

@@ -2,7 +2,7 @@
 title: "Font Awesome icons"
 titleEn: "Font Awesome icons"
 order: 6
-hash: 9f687492dec80fe8f5e2e852b4e7b8552a631443f3a17a84d782820b5486def1
+hash: 67e3dfdfe8ad528dbd641df1568eeed7b7be98ea798bd9cd71e12877a6456b5a
 ---
 
 ## Installation

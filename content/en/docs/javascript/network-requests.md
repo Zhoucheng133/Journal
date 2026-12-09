@@ -2,7 +2,7 @@
 title: "Network requests"
 titleEn: "Network requests"
 order: 4
-hash: 9c32f9b65665c9ee7736b8ca13e1eb9ef5acc13ccca8cef3737ff59fe1c77657
+hash: 4f898af800f95f58abf630994977dc7206a788ec6e853eb6c35a3bafbaf676cf
 ---
 
 ## Install `axios`

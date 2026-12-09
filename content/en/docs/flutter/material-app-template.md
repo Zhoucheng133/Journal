@@ -2,12 +2,12 @@
 title: "Material Template"
 titleEn: "Material app template"
 order: 1
-hash: be10749e26ea75fbf4361d34345f9858adf02cbe2e9e5838e95d9a7f00b66a8e
+hash: 97118436f8fe3f81e97fadbc77b1c0ed34587ac8dc723264588f700bd45bfdd6
 ---
 
 ## pubspec.yaml
 
-Copy the fonts to the `fonts` directory. Download them [here](https://www.alibabafonts.com/#/font).
+Copy the fonts to the `fonts` directory. Download them from [here](https://www.alibabafonts.com/#/font).
 
 ```yaml
 flutter:

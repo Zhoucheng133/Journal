@@ -1,11 +1,11 @@
 ---
-title: "Network Requests"
+title: "Network requests"
 titleEn: "Network requests"
 order: 4
-hash: 70ba706a59ac1ee6fdea4a78330a447f035da5c6e230464e3dcfa1381f0c2bdf
+hash: 8072a4613b5a2deb3a48372ee077c9bf8676766fc798b7665ee62c3c29a166a5
 ---
 
-For JSON-formatted requests, you can directly use the code below:
+If the request is in JSON format, you can directly use the code below:
 
 ```dart
 // 超时3秒会自动执行catch
@@ -35,10 +35,10 @@ Future<Map<String, dynamic>> httpRequest(String url, {int timeoutInSeconds = 3})
 ```
 
 
-> **Note**
-> Newer versions of Flutter disable network requests by default on macOS, so you need to enable them.
+> [!NOTE]
+> The new version of Flutter disables network requests by default on macOS, so you need to enable them.
 
-You must add the following to `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
+You need to add the following to `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
 
 ```entitlements
 <key>com.apple.security.network.client</key>

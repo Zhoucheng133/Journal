@@ -1,8 +1,8 @@
 ---
-title: "Container Styling"
+title: "Styling a Container"
 titleEn: "Styling a Container"
 order: 7
-hash: 517eb5b29ad76a1f9936d7f4fc7cac23b273a5d567ac7628af27470c715660b4
+hash: 03628becd5adbe1f280b7789428e099f0fe298d8096e9fd37ff1556641974f3b
 ---
 
 ## Colors
@@ -17,7 +17,7 @@ return Container{
 ```
 
 > [!warning]
-> Note: Do not use it like this.
+> Note: This usage is not allowed.
 
 ```dart
 return Container{
@@ -126,7 +126,7 @@ Container(
 );
 ```
 
-## A Container with an Image
+## Container with an Image
 
 ```dart
 return Container(
@@ -138,11 +138,11 @@ return Container(
 );
 ```
 
-## Containers That Require Transition Animations
+## Containers Requiring Transition Animations
 
 You can use `AnimatedContainer` instead of `Container` to create a `Container` with transition animations.
 
-For example, transitioning between colors:
+For example, for color transitions:
 ```dart
 
 // 将Color作为属性传入AnimatedContainer
@@ -158,9 +158,9 @@ return AnimatedContainer(
 ```
 
 
-This way, when you modify the `containerColor` variable, the `Container` will display a color transition effect.
+This way, when you modify the `containerColor` variable, the `Container` will display a smooth color transition effect.
 
-## Clicking the Ripples Effect
+## Clicking on the Ripples Effect
 
 ```dart
 // 注意，外层不要使用纯色的内容

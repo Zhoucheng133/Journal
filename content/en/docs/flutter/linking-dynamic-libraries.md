@@ -2,7 +2,7 @@
 title: "Linking dynamic libraries"
 titleEn: "Linking dynamic libraries"
 order: 29
-hash: e24cbf15f8f208d301bedabd97910c42210ad22205347a8bffb8d4b26f3eaeda
+hash: eeb4a5ef16523b34af01d5057fe8314c969660cb70151d541d09b54594427f8c
 ---
 
 Note: The following examples primarily focus on dynamic libraries generated using Golang.
@@ -58,11 +58,11 @@ func GetData(path *C.char) *C.char {
 Export the dynamic library using the command below:
 ```bash
 
-# macOS
+# macOS  
 go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dylib
 
-# Windows
-go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dll
+# Windows  
+go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dll  
 ```
 
 ## Packaging the Dynamic Library into the App
@@ -164,7 +164,7 @@ await compute(isolateFunction, [param1, param2]);
 
 ### Continuous Operation
 
-Prevent program freezes during execution
+Prevent the program from freezing during execution
 
 ```dart
 static void isolateFunction(List params){
@@ -183,7 +183,7 @@ await Isolate.spawn(isolateFunction, [param1, param2]);
 ### Strings as Arguments
 
 > [!warning]
-> If `.toNativeUtf8()` is used within `isolate` or `compute`, an assertion will be made for this argument.
+> If `.toNativeUtf8()` is used in `isolate` or `compute`, an assertion will be made on this argument.
 
 ```dart
 static void isolateFunction(List params){

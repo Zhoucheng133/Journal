@@ -2,7 +2,7 @@
 title: "Lists"
 titleEn: "Lists"
 order: 24
-hash: 0f8e98115d9d347223c8a77c578a9b1014407a722edbbeed41c949de778fa5df
+hash: 8e85071e2dc0edd0c6e98f47c2a469075827dea6a3c860b83aac2e82c6274f9a
 ---
 
 ## Fixed List
@@ -16,7 +16,7 @@ return ListView(
 ```
 
 
-If you need to use a styled scrollbar:
+If you need to use a styled scrollbar
 
 ```dart
 

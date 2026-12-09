@@ -1,8 +1,8 @@
 ---
 title: "Common Syntax"
-titleEn: "Common CSS syntax"
+titleEn: "Common CSS Syntax"
 order: 1
-hash: 497b61182436465508465538e88d920a6b2be3dead03bcd712c6e938e5a29e59
+hash: baa46de96b964d3a21a0b20b2499d5aaca46d62c6c87ec89d9604c6293a46519
 ---
 
 ## Frosted Glass Effect
@@ -14,7 +14,7 @@ backdrop-filter: blur(15px);
 ```
 
 
-The level of blur can be adjusted by modifying the parameter following `blur`.
+The degree of blur can be adjusted by modifying the parameter following `blur`.
 
 ## Element Clipping
 

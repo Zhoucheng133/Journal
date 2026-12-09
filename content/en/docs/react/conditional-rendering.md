@@ -2,7 +2,7 @@
 title: "Conditional rendering"
 titleEn: "Conditional rendering"
 order: 5
-hash: 73d30cf36530a83c95e3967329c1e7d08adfd720192d1c6c435aa51691871a3b
+hash: b9da687260213c44e6b691be10013f9321a96e8c2f58912c1277a8ee761ee865
 ---
 
 ## Determine Whether to Render
@@ -29,7 +29,7 @@ export default App;
 
 ## Ternary Expression
 
-Display A when the condition is `true`, and display B when the condition is `false`.
+Display A if the condition is `true`, and display B if it is `false`.
 
 ```js
 // App.js

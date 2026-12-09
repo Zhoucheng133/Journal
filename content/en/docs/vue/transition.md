@@ -2,7 +2,7 @@
 title: "Transition"
 titleEn: "Transition"
 order: 16
-hash: b55576e71f529b06c01cee239b09a07f7989cea054b2d39b40c7e4927cff4628
+hash: 95ebaa8b4a1b0699e9f519000bea299be50d3c9385d4fb065ffcc8caefd1f2cc
 ---
 
 ## Usage
@@ -28,7 +28,7 @@ CSS classes for controlling animations are named as follows:
 - `<name>-leave-active`: The entire duration of the leave animation
 - `<name>-leave-to`: The ending state of the leave animation
 
-For example, the gradient animation in the previous sample should be implemented with CSS like this:
+For example, the gradient animation in the sample above should be implemented with CSS like this:
 
 ```css
 /* name为fade */

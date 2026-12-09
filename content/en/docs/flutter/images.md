@@ -2,7 +2,7 @@
 title: "Images"
 titleEn: "Images"
 order: 15
-hash: 5058ebc04b2c81d1b939892c932a31b918a240be1a5c6ec84092f39722083c4d
+hash: 1bda5581381f68e7f4da02da10f41de6f51439b9300ded34171c48022258bebd
 ---
 
 ## Adding External Images
@@ -56,7 +56,7 @@ return Image.network(
 
 ## Modify Cache Size
 
-> **Tip**  
+> [!NOTE]
 > If the images are large and numerous, displaying them directly may consume excessive memory.
 
 ```dart

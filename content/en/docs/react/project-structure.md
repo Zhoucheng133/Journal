@@ -2,7 +2,7 @@
 title: "File Structure"
 titleEn: "Project structure"
 order: 2
-hash: 41d03abe6d195834d98d1d7e72e92d9bb129245f03e4807834a3c42cebac14a3
+hash: 752ebee315d7838587f2a52f07a3a4ba9f6f665a4968faae670ba828089606dd
 ---
 
 In a newly created React project, within the `src` directory, only these two files are necessary:

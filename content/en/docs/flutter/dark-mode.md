@@ -2,7 +2,7 @@
 title: "Dark mode"
 titleEn: "Dark mode"
 order: 30
-hash: 9c4f6da35473f6c88be5ab2a9cea5a11ceeaed87d273e8d8f96b071ba8208aef
+hash: e4ac1e861f4bee8b004882f857c7335a419b1e39c14e4492fc01baa7a6cd57b5
 ---
 
 ## Setting Up MaterialApp

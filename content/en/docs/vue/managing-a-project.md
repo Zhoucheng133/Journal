@@ -2,7 +2,7 @@
 title: "Managing a project"
 titleEn: "Managing a project"
 order: 2
-hash: 572ae11e5def558f1c052770e5eb1c6ffef69c5402af3c4eed9d999062de0bee
+hash: f5062258a06601f3e04a0ea44ed485582f287378fcbbf0a06e55940d04afde2e
 ---
 
 ## Run the Project
@@ -21,7 +21,7 @@ npm run build
 npm install xxx
 ```
 
-## Delete Dependencies
+## Remove Dependencies
 ```bash
 npm uninstall xxx
 ```

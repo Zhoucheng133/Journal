@@ -1,8 +1,8 @@
 ---
-title: "Frp"
+title: "FRP"
 titleEn: "FRP"
 order: 7
-hash: 9610ac388240bedd380e4969f701d77aa8b28992283bb743adc5e7933187aec4
+hash: 0108ad53f3ade35127d854ca8f493023f0a91cb57acc5356735d47dcd40dbb8b
 ---
 
 `frp` is a tool for internal network traversal, consisting of two components:
@@ -48,7 +48,7 @@ hash: 9610ac388240bedd380e4969f701d77aa8b28992283bb743adc5e7933187aec4
    -c /etc/frp/frps.toml
    ```
 
-4. Check the running status of the frp server.
+4. Check the operational status of the frp server.
    ```bash
    sudo docker logs frps
    ```

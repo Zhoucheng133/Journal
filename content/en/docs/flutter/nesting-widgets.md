@@ -2,14 +2,14 @@
 title: "Nested Widget"
 titleEn: "Nesting widgets"
 order: 19
-hash: d200418f6cb681e83c038aa24c0ad1f9c8c6f1bd3f1b771d75ac9c2ff351df6d
+hash: 79ec62c4b41e1064bbc4ba85e58eafb5ef9a0817115d865953f1d4d01a918f22
 ---
 
 For easy access at any time, you can call one Widget from another Widget.
 
 ## Basic Usage
 
-Parent Widget
+Parent-level Widget
 
 ```dart
 class MyApp extends StatefulWidget {
@@ -33,7 +33,7 @@ class _MyAppState extends State<MyApp> {
 ```
 
 
-Child Widget
+Child-level Widget
 
 ```dart
 class childContent extends StatefulWidget {
@@ -261,8 +261,8 @@ class _childContentState extends State<childContent> {
 ```
 
 
-> **Tip**
-> A `VoidCallback`-type callback function can only accept **one parameter**. If you need to pass multiple parameters, you can package them into a `Map` and pass that instead:
+> [!NOTE]
+> When using a `VoidCallback`-type callback function, you can only pass **one parameter**. If multiple parameters are needed, they can be packaged into a `Map` and passed as a single argument:
 
 ```dart
 void callBackFunction(){

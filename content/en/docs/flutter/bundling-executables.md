@@ -2,11 +2,11 @@
 title: "Embedded Binary Files"
 titleEn: "Bundling executables"
 order: 32
-hash: b11f8adc4bb76dc9254597b8c9f7e2b05dcd74316928fb34b1dec93db0ab5174
+hash: bebd6b8a7b76f210c884f6cbdfb5f254be31af7780996c0d298114d88d306e1f
 ---
 
-> **Note**  
-> This applies only to desktop systems and is not supported on mobile devices.
+> [!NOTE]
+> For desktop systems only; mobile platforms are not supported.
 
 ## For Windows Systems
 

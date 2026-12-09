@@ -1,8 +1,8 @@
 ---
-title: "Publishing an App"
-titleEn: "Publishing an App"
+title: "Publishing an app"
+titleEn: "Publishing an app"
 order: 13
-hash: 1ded71b96bab2a16449c3785584d22a52b2f0a3f8d8ead089775d811dd6d6dda
+hash: 6a179bde13b8beaf542c8cf75c1f6c564b926d5eb575f8f05843a87e383afc4c
 ---
 
 ## iOS

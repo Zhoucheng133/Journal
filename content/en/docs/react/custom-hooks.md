@@ -2,7 +2,7 @@
 title: "Custom Hooks"
 titleEn: "Custom hooks"
 order: 12
-hash: 5279811d2e65eb5c2afae3bb5de6102c733ef3b52f93cd98e7b16569cfc41554
+hash: f30facebaa34956909fa563b7d4aa8a5ca39415ba0badab0b840c6e7d1f0c745
 ---
 
 Similar to a composable function in Vue 3, this can be used to store reusable methods.
