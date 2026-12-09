@@ -105,7 +105,7 @@ return Scaffold(
 
 ## 一些问题
 
-> **提示**
+> [!NOTE]
 > 对于`BottomNavigationBar`，会出现当使用软键盘的时候被软键盘托起，这时候需要这样修改：
 
 ```dart
@@ -116,7 +116,7 @@ return Scaffold(
 );
 ```
 
-> **提示**
+> [!NOTE]
 > 新版本的Flutter中AppBar可能会受到ListView的影响，这时候需要这样修改
 
 ```dart

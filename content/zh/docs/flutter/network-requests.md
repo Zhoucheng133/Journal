@@ -34,7 +34,7 @@ Future<Map<String, dynamic>> httpRequest(String url, {int timeoutInSeconds = 3})
 }
 ```
 
-> **注意**
+> [!NOTE]
 > 新版本的Flutter在macOS平台上默认禁用了网络请求，因此你需要设置它
 
 你需要在`macos/Runner/Release.entitlements`和`macos/Runner/DebugProfile.entitlements`中添加

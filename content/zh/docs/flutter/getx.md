@@ -35,7 +35,7 @@ class Controller extends GetxController{
 
 ### 在Widget中使用
 
-> **提示**
+> [!NOTE]
 > 对于非`Map`或者`List`类型的GetX变量需要添加上`.value`  
 > `Map`或者`List`不需要
 
@@ -291,7 +291,7 @@ Get.toNamed("/settings", id: 1);
 
 ## 多语言
 
-> **重要**
+> [!IMPORTANT]
 > 你需要先前往[本地化](/zh/docs/flutter/localization/)文章中设置本地化
 
 ### 基本使用
@@ -471,7 +471,7 @@ return Text('totalPhotos'.trParams({'count': count }),)
 
 通过`Get.context`可以获取到根`context`
 
-> **提示**
+> [!TIP]
 > Get.context的类型是`BuildContext?`，如果要使用，必须满足根节点是`GetMaterialApp`  
 > 如果满足根节点是`GetMaterialApp`，可以这样使用`Get.context!`得到根`context`
 

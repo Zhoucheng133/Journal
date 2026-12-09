@@ -26,7 +26,7 @@ export const textAtom = atom('Hello Jotai');
 
 ### 在Hook内使用
 
-> **提示**
+> [!NOTE]
 > 不可以在Hook外使用
 
 ```tsx
@@ -49,7 +49,7 @@ export function Counter() {
 
 ### 在Hook外使用
 
-> **提示**
+> [!NOTE]
 > 可以在Hook内使用，前提是这个变量必须使用`useAtom`或者`useAtomValue`定义
 
 ```tsx

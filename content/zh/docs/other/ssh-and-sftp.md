@@ -21,7 +21,7 @@ sudo passwd 用户名
 
 可以使用docker创建
 
-> **重要**
+> [!IMPORTANT]
 > 注意用户名和目录映射关系
 
 ```bash

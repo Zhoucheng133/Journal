@@ -5,7 +5,7 @@ order: 32
 legacy: "/dev/flutter/31_内嵌二进制文件"
 ---
 
-> **提示**
+> [!NOTE]
 > 只针对桌面系统，不支持移动端
 
 ## 对于Windows系统

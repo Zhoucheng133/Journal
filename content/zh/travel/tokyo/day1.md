@@ -12,7 +12,7 @@ order: 1
 
 轨道交通在B1楼，这层的人非常非常多，虽然我手机上已经开通了一张西瓜卡，但是我需要拿一下我申请的JR Pass，我买的`东京广域Pass`
 
-> **提示** 东京广域Pass已绝版
+> [!NOTE] 东京广域Pass已绝版
 > 如果你不是那种喜欢无聊坐火车的人，现在的JR Pass大多数是不划算的
 
 ![机场车站](/content/travel/tokyo/day1/assets/IMG_1978.webp)

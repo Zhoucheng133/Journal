@@ -254,7 +254,7 @@ class _childContentState extends State<childContent> {
 }
 ```
 
-> **提示**
+> [!NOTE]
 > 使用`VoidCallback`类型的回调函数只能添加**一个参数**，如果需要携带多个参数，可以将其打包成`Map`类型的参数传递：
 
 ```dart
