@@ -9,7 +9,7 @@ hash: 7a707414bb79319ef93a3feffb47aef6245a401ddd65ca204274f0b2ee4c0584
 
 Imagine the outer `Container` as a grid divided into columns of length `x` and rows of width `y`. Content is then placed based on how many columns and rows it occupies, for example:
 
-<img src="/content/dev/css/assets/grid1.webp" width="400px">
+<img src="/content/dev/css/grid1.webp" width="400px">
 
 We divide the outer `Container` into a 7-column by 5-row grid. If we need content spanning 4 columns and 3 rows in the top-left corner, we should design it as follows:
 
@@ -62,7 +62,7 @@ Using the code above creates a grid where all cells are **equal in size**.
 
 The following code produces an empty grid without any content:
 
-<img src="/content/dev/css/assets/grid2.webp" width="400px">
+<img src="/content/dev/css/grid2.webp" width="400px">
 
 Now we can create `cells` within this grid.
 
@@ -87,7 +87,7 @@ The corresponding code would be:
 
 This gives us the cell with the desired position and size:
 
-<img src="/content/dev/css/assets/grid3.webp" width="400px">
+<img src="/content/dev/css/grid3.webp" width="400px">
 
 Bonus: For a Grid layout design tool (equal spacing), [jump to Gitee here](https://gitee.com/Ryan-zhou/grid-layout-gui).
 
@@ -95,7 +95,7 @@ Bonus: For a Grid layout design tool (equal spacing), [jump to Gitee here](https
 
 This can be used as an alternative to `flex` layouts, for example, for separate rows:
 
-<img src="/content/dev/css/assets/grid4.webp"  width="400px">
+<img src="/content/dev/css/grid4.webp"  width="400px">
 
 The corresponding code is as follows (`Container`):
 
