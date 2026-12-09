@@ -18,7 +18,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <meta name="description" content={description || t.layout.metaDescription} />
-  <link rel="icon" type="image/svg+xml" href="/journal/mark.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{active === 'home' ? "ZhouC's Journal" : title + " · ZhouC's Journal"}</title>
   <script is:inline>
     try {
@@ -45,7 +45,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <a class="skip" href="#main">{t.layout.skip}</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href={sectionHref('home')} class="brand" draggable="false"><img draggable="false" alt="" src="/journal/mark.svg" width="32" height="32" /><span class="brand-wordmark">ZhouC's<span class="brand-suffix"> Journal</span></span></a>
+      <a href={sectionHref('home')} class="brand" draggable="false"><img draggable="false" alt="" src="/favicon.svg" width="32" height="32" /><span class="brand-wordmark">ZhouC's<span class="brand-suffix"> Journal</span></span></a>
       <nav id="site-nav" class="site-nav" aria-label={t.layout.mainNav}>
         {nav.map(item => <a href={sectionHref(item.id)} aria-current={active === item.id ? 'page' : undefined}>{item.label}</a>)}
       </nav>
@@ -60,7 +60,7 @@ const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id
   <div class="menu-backdrop" aria-hidden="true"></div>
   <main class="page-shell" id="main"><slot/></main>
   <footer class="site-footer">
-    <a class="footer-brand" href={sectionHref('home')} draggable="false"><img draggable="false" src="/journal/mark.svg" width="23" height="23" alt=""/> ZhouC's Journal</a>
+    <a class="footer-brand" href={sectionHref('home')} draggable="false"><img draggable="false" src="/favicon.svg" width="23" height="23" alt=""/> ZhouC's Journal</a>
     <span>© {new Date().getFullYear()} ZhouC</span>
     {icpFilingNumber && <a class="footer-filing" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{icpFilingNumber}</a>}
     <a class="footer-link" href={github} target="_blank" rel="me noopener noreferrer">GitHub <Icon name="diagonal" size={13}/></a>
