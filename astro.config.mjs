@@ -1,12 +1,14 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import { unified } from '@astrojs/markdown-remark';
-import { remarkAlert } from 'remark-github-blockquote-alert';
+import { satteri } from '@astrojs/markdown-satteri';
+import satteriCallouts from 'satteri-callouts';
 
 export default defineConfig({
   markdown: {
-    processor: unified({ remarkPlugins: [remarkAlert] }),
+    processor: satteri({
+      hastPlugins: [satteriCallouts({ theme: 'github' })],
+    }),
     shikiConfig: {
       themes: { light: 'github-light', dark: 'github-dark' },
       defaultColor: false,
