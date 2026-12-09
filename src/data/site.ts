@@ -7,6 +7,6 @@ export const sections = [
   { id: 'sponsor', zh: '赞助', en: 'Sponsor' },
 ] as const;
 
-export const github = 'https://github.com/Zhoucheng133';
+export const github = 'https://github.com/Zhoucheng133/Journal';
 
 export const icpFilingNumber: string = '苏ICP备2026075704号';
