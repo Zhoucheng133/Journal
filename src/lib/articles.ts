@@ -47,7 +47,7 @@ async function entriesFor(lang: Lang) {
     const { order } = entry.data;
     const destination = section === 'travel' ? getTravelDestination(category) : undefined;
     const day = section === 'travel' ? getTravelDay(category, slug) : undefined;
-    const title = day?.title[lang] ?? entry.data.title;
+    const title = entry.data.title;
     const base = '/' + [lang, section, category].join('/') + '/';
     return {
       entry, section, category, slug, title, order, body,

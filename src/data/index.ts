@@ -38,7 +38,6 @@ export type LocalizedText = { zh: string; en: string };
 
 export interface TravelDay {
   slug: string;
-  title: LocalizedText;
   cover?: string;
 }
 
