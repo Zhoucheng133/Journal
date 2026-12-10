@@ -74,6 +74,7 @@
 .article-image-frame { display:block; position:relative; }
 .article-prose .article-image-frame { width:fit-content; max-width:min(100%,600px); margin:1.4rem auto; border-radius:6px; }
 .article-prose .article-image-link { cursor:zoom-in; }
+.article-prose .article-image-link:focus { outline:none; }
 .article-image-frame > img { margin:0; }
 /* The skeleton is rendered server-side and cleared by JS once the image settles.
    Gated on `.js` so a scriptless (or failed-script) page never hides the image. */
