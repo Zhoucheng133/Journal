@@ -1,8 +1,7 @@
 ---
 title: "Routing"
-titleEn: "Navigation"
 order: 23
-hash: 8c75d0e2d88a994f6211264d7e4ad569b84d3bcaf38bf9a1135be18bb166ae71
+hash: b844493bb2597cacd3238fb26b1a68bf280f8f66b7e814da710e2f6c2fc05de4
 ---
 
 Flutter's built-in `Router` enables navigation between different pages.

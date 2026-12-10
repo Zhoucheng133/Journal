@@ -1,6 +1,5 @@
 ---
 title: "Material 模板"
-titleEn: "Material app template"
 order: 1
 ---
 

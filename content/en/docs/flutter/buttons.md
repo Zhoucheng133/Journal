@@ -1,8 +1,7 @@
 ---
 title: "Buttons"
-titleEn: "Buttons"
 order: 31
-hash: 4304485bd22ebec0c57eb13ed02d5c4de7c26f1ac00c738c5055222dd88ce6f6
+hash: b01e210cd2d2c8b5b11c9740ccda5ce458760ce32077e6dcfca209c1a7a731f0
 ---
 
 ## Button Types
@@ -10,8 +9,8 @@ hash: 4304485bd22ebec0c57eb13ed02d5c4de7c26f1ac00c738c5055222dd88ce6f6
 |Button|Notes|
 |-|-|
 |TextButton|A plain text button|
-|FilledButton|A button with a solid fill color|
-|ElevatedButton|A button with both a solid fill and an elevated effect|
+|FilledButton|A button with a fill color|
+|ElevatedButton|A button with both a fill color and elevation effect|
 |IconButton|An icon button*|
 
 *The `child` of an IconButton is still a Widget

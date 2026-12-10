@@ -1,6 +1,5 @@
 ---
 title: "第1天 · 横琴口岸到澳门街头"
-titleEn: "Day 1 · From Hengqin to the streets of Macao"
 order: 1
 ---
 

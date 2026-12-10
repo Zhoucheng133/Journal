@@ -1,8 +1,7 @@
 ---
 title: "Dockerfile"
-titleEn: "Dockerfile"
 order: 1
-hash: 4106a0142debfefa3233db142bb20050af5b66b63a67a60a9d58416f78477a7d
+hash: d27482a334d61f096081f12423bb1e539ce93a3dcd20364fca80655c379bbeca
 ---
 
 ## Purpose of the Dockerfile
@@ -28,9 +27,9 @@ CMD <执行程序的命令>
 - <Base Image>: See [Docker Hub](https://hub.docker.com/), which contains many common development environments.
 - <Working Directory>: Typically arbitrary.
 - <Local Directory>: Usually `.` to represent all files in the current directory (excluding files listed in `.dockerignore`).
-- <Operations to Perform Before Running the Program>: For example, `pip install -r requirements` or `npm install`, etc.
-- <Ports to Expose>: Required for setting up a server; these ports will be directly mapped to the host machine's port numbers.
-- <Command to Execute the Program>: For example, `python main.py`, etc.
+- <Operations to Execute Before Running the Program>: For example, `pip install -r requirements` or `npm install`, etc.
+- <Ports to Expose>: Required for setting up a server; these ports will be directly mapped to the host's port numbers.
+- <Command to Run the Program>: For example, `python main.py`, etc.
 
 > [!NOTE]
 > If you need to use time-related functionality, note that Docker virtual machines default to displaying UTC+0 time. You can customize the timezone using the command below:

@@ -1,6 +1,5 @@
 ---
 title: "遍历列表"
-titleEn: "Rendering lists"
 order: 4
 ---
 

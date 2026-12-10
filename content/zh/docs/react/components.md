@@ -1,6 +1,5 @@
 ---
 title: "组件"
-titleEn: "Components"
 order: 7
 ---
 

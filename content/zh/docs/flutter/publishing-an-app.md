@@ -1,6 +1,5 @@
 ---
 title: "发布App"
-titleEn: "Publishing an app"
 order: 13
 ---
 

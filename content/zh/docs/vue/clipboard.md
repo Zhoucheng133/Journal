@@ -1,6 +1,5 @@
 ---
 title: "剪贴板"
-titleEn: "Clipboard"
 order: 15
 ---
 

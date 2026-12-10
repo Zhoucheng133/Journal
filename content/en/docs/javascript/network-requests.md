@@ -1,8 +1,7 @@
 ---
-title: "Network requests"
-titleEn: "Network requests"
+title: "Network Requests"
 order: 4
-hash: 4f898af800f95f58abf630994977dc7206a788ec6e853eb6c35a3bafbaf676cf
+hash: 4af91192ef23c231eb6b61460511e0dc1fae4cbd0d32f307fffb9240e1d17ce9
 ---
 
 ## Install `axios`
@@ -22,7 +21,7 @@ Or:
 npm install axios
 ```
 
-### Installing from a Separate HTML File
+### Installing in a Separate HTML File
 
 Add this line:
 
@@ -48,7 +47,7 @@ const axios = require("axios");
 ```
 
 
-For standalone HTML pages, you can use it directly.
+For standalone HTML pages, simply use it directly.
 
 ### GET Requests
 

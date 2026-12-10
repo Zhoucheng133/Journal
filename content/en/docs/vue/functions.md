@@ -1,8 +1,7 @@
 ---
 title: "Functions"
-titleEn: "Functions"
 order: 6
-hash: afbe8bf785f468975b0b04e97fc3544293e17a47ec9154fabd76a58185fb4f3a
+hash: 9fd5fdf3e1cf1b3312160bad90a3b69f240e44123fa1d3f8f5f8521f44caa692
 ---
 
 Functions in `Vue3` are defined directly within the `<script>` tag and can be used immediately.

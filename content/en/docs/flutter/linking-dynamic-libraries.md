@@ -1,8 +1,7 @@
 ---
-title: "Linking dynamic libraries"
-titleEn: "Linking dynamic libraries"
+title: "Connecting to Dynamic Libraries"
 order: 29
-hash: eeb4a5ef16523b34af01d5057fe8314c969660cb70151d541d09b54594427f8c
+hash: be84280d372d869a1f3a33e2abcc7dc243a9f58ffa0bd35b28a3eadafd9611b2
 ---
 
 Note: The following examples primarily focus on dynamic libraries generated using Golang.
@@ -61,8 +60,8 @@ Export the dynamic library using the command below:
 # macOS  
 go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dylib
 
-# Windows  
-go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dll  
+# Windows
+go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dll
 ```
 
 ## Packaging the Dynamic Library into the App
@@ -71,8 +70,8 @@ go build -buildmode=c-shared -ldflags="-s -w" -o build/core.dll
 
 ### Windows
 
-Move the dynamic library to the `windows` directory, then add the following at the end of `windows/runner/CMakeLists.txt`.  
-Note: Replace both instances with the DLL filename.
+Move the dynamic library to the `windows` directory and then add it at the end of `windows/runner/CMakeLists.txt`.  
+Note: Replace the two DLL filenames.
 
 ```
 set(DLL_SOURCE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../<动态库名称>.dll")
@@ -164,7 +163,7 @@ await compute(isolateFunction, [param1, param2]);
 
 ### Continuous Operation
 
-Prevent the program from freezing during execution
+Prevent program freezes during execution
 
 ```dart
 static void isolateFunction(List params){
@@ -183,7 +182,7 @@ await Isolate.spawn(isolateFunction, [param1, param2]);
 ### Strings as Arguments
 
 > [!warning]
-> If `.toNativeUtf8()` is used in `isolate` or `compute`, an assertion will be made on this argument.
+> If `.toNativeUtf8()` is used within `isolate` or `compute`, an assertion will be made on this argument.
 
 ```dart
 static void isolateFunction(List params){

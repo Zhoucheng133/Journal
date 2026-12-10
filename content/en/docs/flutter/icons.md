@@ -1,8 +1,7 @@
 ---
 title: "Icons"
-titleEn: "Icons"
 order: 20
-hash: 3db581e615c4f5b8e67e82a6d7d61761d774d69d716f8b7fe3a36b91dd7c1185
+hash: ffb21fe95d615e7272903c72885a2cc82209a1455318e67b8601e3ea633f2780
 ---
 
 Note on icon sources: This document uses `Material 3` icons as examples.

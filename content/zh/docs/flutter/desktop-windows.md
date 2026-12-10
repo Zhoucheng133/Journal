@@ -1,6 +1,5 @@
 ---
 title: "桌面端窗口"
-titleEn: "Desktop windows"
 order: 9
 ---
 

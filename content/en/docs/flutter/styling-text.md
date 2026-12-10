@@ -1,8 +1,7 @@
 ---
-title: "Styling text"
-titleEn: "Styling text"
+title: "Text Styles"
 order: 8
-hash: 3c078b5d50433b5df56583d13fdf7af48f61b102bea2265b6609670e285bd446
+hash: 7eee0be68cf067aa67355f99e9b114850d3ca787853120e69561715d07ec83fd
 ---
 
 ## Colors
@@ -86,7 +85,7 @@ Install google_fonts:
 flutter pub add google_fonts
 ```
 
-Set it as the default font
+Set as the default font
 ```dart
 return MaterialApp(
   theme: ThemeData(
@@ -98,9 +97,9 @@ return MaterialApp(
 
 
 > [!warning]
-> Newer versions of Flutter disable network requests by default on macOS, but Google Fonts require a network request to load fonts. Therefore, you need to enable this feature.
+> Newer versions of Flutter disable network requests by default on macOS, but Google Fonts require a network request to load fonts. Therefore, you need to enable it.
 
-You need to add the following in `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
+You need to add this in `macos/Runner/Release.entitlements` and `macos/Runner/DebugProfile.entitlements`:
 
 ```entitlements
 <key>com.apple.security.network.client</key>
@@ -113,7 +112,7 @@ You need to add the following in `macos/Runner/Release.entitlements` and `macos/
 
 You need to provide your own fonts, which can be downloaded [here](https://www.alibabafonts.com/#/font).
 
-During the download process, you will receive a complete font package that includes bold, light, regular, and other styles. **Note: Import only the necessary fonts into your project, as including too many fonts will increase the size of the packaged app.**
+The download will give you a complete font package, including bold, light, and regular weights, among others. **Note: Import only the necessary fonts into your project, as too many fonts will increase the size of the packaged app.**
 
 ### Configure Fonts
 

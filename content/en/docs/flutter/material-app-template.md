@@ -1,8 +1,7 @@
 ---
 title: "Material Template"
-titleEn: "Material app template"
 order: 1
-hash: 97118436f8fe3f81e97fadbc77b1c0ed34587ac8dc723264588f700bd45bfdd6
+hash: b2a358de8befd70de7cee3f5ab3a2d2acd414d1a8a2e726c8dedb5399cc6744d
 ---
 
 ## pubspec.yaml

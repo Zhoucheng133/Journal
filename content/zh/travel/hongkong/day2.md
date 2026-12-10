@@ -1,6 +1,5 @@
 ---
 title: "第2天 · 从星光大道出发"
-titleEn: "Day 2 · A morning on the Avenue of Stars"
 order: 2
 ---
 

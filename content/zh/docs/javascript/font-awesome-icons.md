@@ -1,6 +1,5 @@
 ---
 title: "FontAwesome图标"
-titleEn: "Font Awesome icons"
 order: 6
 ---
 

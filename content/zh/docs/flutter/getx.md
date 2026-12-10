@@ -1,6 +1,5 @@
 ---
 title: "GetX"
-titleEn: "GetX"
 order: 5
 ---
 

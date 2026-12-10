@@ -1,6 +1,5 @@
 ---
 title: "第5天 · 奈良与大阪"
-titleEn: "Day 5 · Nara and Osaka"
 order: 5
 ---
 

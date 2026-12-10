@@ -1,8 +1,7 @@
 ---
 title: "Commonly Used"
-titleEn: "Tauri essentials"
 order: 1
-hash: d58ccfffed8c3c3ccd308bc01600999d31f3b55ed4c8f68c6b1612226d00e283
+hash: 9b6b136e7f22c6d72b0964424fa483364cc17a50b3a4a624a2fdda96ca9e2e89
 ---
 
 ## Fixing WebView Blank Pages

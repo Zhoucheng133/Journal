@@ -1,6 +1,5 @@
 ---
 title: "函数"
-titleEn: "Functions"
 order: 6
 ---
 

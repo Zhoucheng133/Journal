@@ -1,8 +1,7 @@
 ---
 title: "Hong Kong"
-titleEn: "Hong Kong"
 order: 0
-hash: f248c787635a36e401120972ea7473a54b7c83ac57b67f0f277d35f18b2d5f54
+hash: 8c29f8cb0b942b13ffcce093bb6f259be723ebbb81d38bc31224a7ba0b80d001
 ---
 
 > [!NOTE] Dates  

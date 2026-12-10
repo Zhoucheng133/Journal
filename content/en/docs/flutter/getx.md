@@ -1,8 +1,7 @@
 ---
 title: "GetX"
-titleEn: "GetX"
 order: 5
-hash: b37a838394be92e29f7e1d2c7e58fc40a45c433a54dfd1b7fb76fe0ff0436fed
+hash: 2123f594ace523bf3ee59c74e985678944ac6050e66cf10d9104edebc13448d2
 ---
 
 GetX is a dependency in `Flutter` for implementing features such as global variables, custom routing, and multilingual support.
@@ -211,7 +210,7 @@ class MyApp extends StatefulWidget{
 
 Calling a method of one Widget from another Widget
 
-The example below shows how `B Widget` calls the `printHello()` method of `A Widget`.
+The example below shows `B Widget` calling the `printHello()` method of `A Widget`.
 
 ```dart
 // Controller
@@ -290,7 +289,7 @@ return Navigator(
 ```
 
 
-Ensure that the `id` is carried over during navigation.
+Ensure you include the `id` when navigating.
 ```dart
 Get.toNamed("/settings", id: 1);
 ```

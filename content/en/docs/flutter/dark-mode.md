@@ -1,8 +1,7 @@
 ---
-title: "Dark mode"
-titleEn: "Dark mode"
+title: "Dark Mode"
 order: 30
-hash: e4ac1e861f4bee8b004882f857c7335a419b1e39c14e4492fc01baa7a6cd57b5
+hash: 68929bee23d9ea98bb2f6e7791dc884055eedc7ab4a8b2099eb99029cf98f3fc
 ---
 
 ## Setting Up MaterialApp
@@ -72,7 +71,7 @@ Widget build(BuildContext context) {
 }
 ```
 
-## Switching to Dark Mode for the window_manager Button on Desktop Platforms
+## Switching Dark Mode for the window_manager Button on Desktop Platforms
 
 ```dart
 // 其他按钮同理

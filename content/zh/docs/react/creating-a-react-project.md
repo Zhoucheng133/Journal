@@ -1,6 +1,5 @@
 ---
 title: "创建React项目"
-titleEn: "Creating a React project"
 order: 1
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: "Transition"
-titleEn: "Transition"
 order: 16
 ---
 

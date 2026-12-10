@@ -1,6 +1,5 @@
 ---
 title: "第2天 · 大阪城的一天"
-titleEn: "Day 2 · A day in Osaka"
 order: 2
 ---
 

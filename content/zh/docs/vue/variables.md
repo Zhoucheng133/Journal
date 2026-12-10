@@ -1,6 +1,5 @@
 ---
 title: "变量"
-titleEn: "Variables"
 order: 5
 ---
 

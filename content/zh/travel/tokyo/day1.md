@@ -1,6 +1,5 @@
 ---
 title: "第1天 · 初到东京"
-titleEn: "Day 1 · First impressions of Tokyo"
 order: 1
 ---
 

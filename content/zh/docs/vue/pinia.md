@@ -1,6 +1,5 @@
 ---
 title: "pinia"
-titleEn: "Pinia"
 order: 13
 ---
 

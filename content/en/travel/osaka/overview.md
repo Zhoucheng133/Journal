@@ -1,11 +1,10 @@
 ---
 title: "Kansai"
-titleEn: "Kansai"
 order: 0
-hash: 4e58a954907d09adf738422460bc8020583a6313e1c17ddc23f819c15a9f24b4
+hash: 92959feb7a3e77b045f97e8ed1c208ecedc2bcaa82a45967a49c04f8b6aa67c2
 ---
 
-> [!NOTE] Time Period  
+> [!NOTE] Date  
 > October 10, 2025 – October 15, 2025
 
 ## Vlog
@@ -14,7 +13,7 @@ hash: 4e58a954907d09adf738422460bc8020583a6313e1c17ddc23f819c15a9f24b4
 
 ## General Itinerary
 
-I managed to snag a round-trip direct flight from Shanghai to Kansai Airport for ¥666 on Spring Airlines (yes, ¥666 round trip).
+I managed to snag a round-trip direct flight from Shanghai to Kansai Airport for ¥666 on Spring Airlines (yes, ¥666 round trip!).
 
-For accommodation, I stayed at GLANSIT KYOTO KAWARAMACHI in Kyoto. It’s just around the corner from Kawaramachi Station and separated from Gion Shijo by a single bridge—super convenient.  
-However, this was my first time staying in a capsule hotel, and I have to complain about one thing: the blankets here were too short for me, which felt a bit cramped. Everything else was fine.
+For accommodation, I stayed at GLANSIT KYOTO KAWARAMACHI in Kyoto. It’s just around the corner from Kawaramachi Station and only one bridge away from Gion Shijo—super convenient!  
+However, this was my first time staying in a capsule hotel, and I have to complain about something: the blankets here were too short for me, which felt a bit cramped. Everything else was fine though.

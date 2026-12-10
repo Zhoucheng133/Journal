@@ -1,8 +1,7 @@
 ---
-title: "Centering Elements"
-titleEn: "Centering elements"
+title: "Center"
 order: 7
-hash: 82c38de013f79638dcb3793f3438d155b8ad2d26c22577d3cb5b014464c1ddde
+hash: ca76021b24526b74445e26539afeb11be3ae87c308d305f83e52b93eadc70ccb
 ---
 
 ## Centering Elements on the Page
@@ -38,7 +37,7 @@ transform: translateX(-50%);
 
 ### Vertical Centering
 
-Generally, this is achieved using a `flex` layout.
+Generally, this is achieved using the `flex` layout.
 
 For `fixed` or `absolute` layouts, you can write it like this:
 

@@ -1,8 +1,7 @@
 ---
 title: "System-Related"
-titleEn: "System UI"
 order: 26
-hash: 8e20d85db2c4746df6b458f59edf9231a60f16cd9165b2b0d3e6fa2096c2a5b3
+hash: f29cd9f6cf6836bf9a56d816362ccf7523d8ef2a799fc2f3cb91c31418a52075
 ---
 
 ## Locking to a Fixed Direction
@@ -43,16 +42,16 @@ class MainApp extends StatelessWidget {
 Menu Template
 
 > [!warning]
-> To adapt system buttons to different languages, you must set the language in Xcode. For Simplified Chinese, see the end of this page.
+> To adapt system buttons to different languages, you need to set the language in Xcode. For Simplified Chinese, see the end of this page.
 
-## Section 4/5
+## Section 4/5  
+This section explains how to configure system parameters to optimize performance. Ensure all settings meet your environment requirements and conduct thorough testing before implementation.  
 
-This section will introduce how to configure system parameters to optimize performance. Please ensure all settings comply with security standards to avoid potential risks.
+- Adjust CPU frequency to optimal values  
+- Enable memory compression feature  
+- Limit resource usage by background processes  
 
-- Check version compatibility: Ensure the software and hardware versions match;  
-- Adjust performance parameters: Tune key metrics based on load requirements.  
-
-> **Note**: After modifying the configuration, you must restart the service; otherwise, the changes may not take effect.  
+> Note: Modifying system parameters may affect stability. It is recommended to back up configuration data first.  
 
 ----  
 
@@ -144,19 +143,16 @@ return Platform.isMacOS ? PlatformMenuBar(
             PlatformProvidedMenuItem(
               enabled: true,
 
-```dart
 type: PlatformProvidedMenuItemType.toggleFullScreen,
-)
-]
-)
-]
-)
-]
+            )
+          ]
+        )
+      ]
+    )
+  ]
 ) : Container()
 ```
 
 语言文件，这个文件位于`zh-Hans.lproj/MainMenu.strings`
 
 代码见[GitHub](https://github.com/Zhoucheng133/macOS_CHS/blob/main/MainMenu.strings)
-
-```

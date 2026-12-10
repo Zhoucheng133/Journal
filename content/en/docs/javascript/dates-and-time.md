@@ -1,8 +1,7 @@
 ---
-title: "Dates and Time"
-titleEn: "Dates and time"
+title: "Time and Date"
 order: 5
-hash: da56678bfe53c0084757b84282f3078478d504ab2f30acf5b90d864675cf6c33
+hash: d3989431efa6ea304f66eaf7d7579cce465ca218913c1c96a3f5ed6ce17aa3c0
 ---
 
 ## Get the Current Time
@@ -62,7 +61,7 @@ For detailed formatting documentation, [see here](https://day.js.org/docs/zh-CN/
 
 ## Calculation Time
 
-### Calculate How Long Ago (or After) a Certain Time Was
+### Calculate How Long Ago (or From Now) a Certain Time Was
 
 ```js
 var nowTime=new Date();

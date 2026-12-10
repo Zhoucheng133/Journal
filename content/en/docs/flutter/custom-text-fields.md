@@ -1,8 +1,7 @@
 ---
-title: "Custom text fields"
-titleEn: "Custom text fields"
+title: "Custom TextField"
 order: 6
-hash: 2236c8ab60d31023f77cf328349de322542ae6dd84bf7233e6108c92a4ceabe1
+hash: 8b21bcff3dc2575d726303a6729249e62bc86b06980b1d93287f34f4f4141b7d
 ---
 
 ## Border Settings

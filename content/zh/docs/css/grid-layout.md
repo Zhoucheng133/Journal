@@ -1,6 +1,5 @@
 ---
 title: "Grid布局"
-titleEn: "Grid layout"
 order: 3
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: "嵌套Widget"
-titleEn: "Nesting widgets"
 order: 19
 ---
 

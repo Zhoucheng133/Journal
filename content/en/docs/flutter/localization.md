@@ -1,8 +1,7 @@
 ---
 title: "Localization"
-titleEn: "Localization"
 order: 16
-hash: fd63fffc3fc0eab04e30a331a6f2d3f972ccb7171e077e90791158dc9da4f6a9
+hash: 78034b35a855c9cb1a9330b9f5940e22aecd1de70de3d7c4523eb1e18e5f6bd3
 ---
 
 ## Localizing System Space (e.g., Copying, Pasting Text)
@@ -46,4 +45,4 @@ class _MainAppState extends State<MainApp> {
 ```
 
 
-Note that this modification will not adapt to macOS system menus; you need to change the system language in Xcode.
+Note that this modification will not adapt to macOS system menus; you'll need to change the system language in Xcode.

@@ -1,8 +1,7 @@
 ---
-title: "Lifecycle hooks"
-titleEn: "Lifecycle hooks"
+title: "Hook Functions"
 order: 11
-hash: 5c4431190e3b8641e3356a898258e37277a41eb2ed8a0fb4be780b3e888f4cb8
+hash: 51a915137aa5567de6adf34b11c0505a44fc98454570d57290c3d403e604c71e
 ---
 
 ## onMounted

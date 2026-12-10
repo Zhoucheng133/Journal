@@ -1,6 +1,5 @@
 ---
 title: "创建镜像"
-titleEn: "Building images"
 order: 2
 ---
 

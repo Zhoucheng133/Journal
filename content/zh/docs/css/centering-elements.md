@@ -1,6 +1,5 @@
 ---
 title: "居中"
-titleEn: "Centering elements"
 order: 7
 ---
 

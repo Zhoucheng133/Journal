@@ -1,8 +1,7 @@
 ---
 title: "Scaffold"
-titleEn: "Scaffold"
 order: 10
-hash: 4191a41a550fe64a83444577fb237563873a58c31b79d19666bbb4b3fc9cff29
+hash: b0729b919d78d411dcd6ceca1f7019726c88d6c3319bb3fcdcb2db6ad26eb112
 ---
 
 For `MaterialApp`, see [24: MaterialApp](/zh/docs/flutter/materialapp/)

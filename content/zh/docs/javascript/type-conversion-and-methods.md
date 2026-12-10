@@ -1,6 +1,5 @@
 ---
 title: "类型转换和方法"
-titleEn: "Type conversion and methods"
 order: 1
 ---
 

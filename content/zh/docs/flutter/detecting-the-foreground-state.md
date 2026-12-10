@@ -1,6 +1,5 @@
 ---
 title: "判断前台运行"
-titleEn: "Detecting the foreground state"
 order: 17
 ---
 

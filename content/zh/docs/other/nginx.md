@@ -1,6 +1,5 @@
 ---
 title: "nginx"
-titleEn: "NGINX"
 order: 5
 ---
 

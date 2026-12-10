@@ -1,8 +1,7 @@
 ---
-title: "Customizing the terminal"
-titleEn: "Customizing the terminal"
+title: "Terminal Beautification Tool"
 order: 4
-hash: 8b7b972fe7991f57858ab930b62a3e9ce7078ae3b15acdec7a9bb44d10fcdf29
+hash: acd3661b05f784273fc07fdd8f79031d8a779614a39a35e79119b77ae9231c11
 ---
 
 ## Windows (oh-my-posh)

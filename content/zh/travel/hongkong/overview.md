@@ -1,6 +1,5 @@
 ---
 title: "香港"
-titleEn: "Hong Kong"
 order: 0
 ---
 

@@ -1,8 +1,7 @@
 ---
 title: "Common Syntax"
-titleEn: "Common CSS Syntax"
 order: 1
-hash: baa46de96b964d3a21a0b20b2499d5aaca46d62c6c87ec89d9604c6293a46519
+hash: 244b35f2ff65c98af1e851ef0a0438b1a2c516d86451734a2aacae7109a05887
 ---
 
 ## Frosted Glass Effect
@@ -14,7 +13,7 @@ backdrop-filter: blur(15px);
 ```
 
 
-The degree of blur can be adjusted by modifying the parameter following `blur`.
+The level of blur can be adjusted by modifying the parameter following `blur`.
 
 ## Element Clipping
 
@@ -90,7 +89,7 @@ This can be achieved with the following code:
 
 For more details on responsive layouts, [click here](https://developer.mozilla.org/zh-CN/docs/Learn/CSS/CSS_layout/Responsive_Design).
 
-## Percentages – Pixels
+## Percentages - Pixels
 
 To implement percentage minus pixels, the following example is **incorrect**:
 
@@ -101,7 +100,7 @@ To implement percentage minus pixels, the following example is **incorrect**:
 ```
 
 
-Correct handling:
+Correct approach:
 
 ```css
 .box{

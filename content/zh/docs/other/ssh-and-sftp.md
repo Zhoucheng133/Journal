@@ -1,6 +1,5 @@
 ---
 title: "ssh和sftp"
-titleEn: "SSH and SFTP"
 order: 8
 ---
 

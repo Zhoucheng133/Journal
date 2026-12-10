@@ -1,6 +1,5 @@
 ---
 title: "图片"
-titleEn: "Images"
 order: 15
 ---
 

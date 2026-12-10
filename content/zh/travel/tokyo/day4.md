@@ -1,6 +1,5 @@
 ---
 title: "第4天 · 前往镰仓"
-titleEn: "Day 4 · A day in Kamakura"
 order: 4
 ---
 

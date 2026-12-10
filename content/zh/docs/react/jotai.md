@@ -1,6 +1,5 @@
 ---
 title: "Jotai"
-titleEn: "Jotai"
 order: 13
 ---
 

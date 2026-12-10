@@ -1,8 +1,7 @@
 ---
-title: "组合式函数"
-titleEn: "Composables"
+title: "Composable Functions"
 order: 10
-hash: 5922887a28c6f29afdac0fb7b1e4b3817c82077162f123264cf4128ff63e3557
+hash: 60e6caa37ea8cfe5d125aaea4f2768ca60fbd716938b188f2d25ed9a4ab18d4d
 ---
 
 A reusable logic code represented by a composable function

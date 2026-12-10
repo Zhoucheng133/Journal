@@ -1,6 +1,5 @@
 ---
 title: "水波纹效果"
-titleEn: "Ink ripple effects"
 order: 28
 ---
 

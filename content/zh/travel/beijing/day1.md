@@ -1,6 +1,5 @@
 ---
 title: "第1天 · 初抵北京"
-titleEn: "Day 1 · Arriving in Beijing"
 order: 1
 ---
 

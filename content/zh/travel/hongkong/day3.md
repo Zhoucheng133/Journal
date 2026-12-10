@@ -1,6 +1,5 @@
 ---
 title: "第3天 · 漫步香港岛"
-titleEn: "Day 3 · Walking Hong Kong Island"
 order: 3
 ---
 

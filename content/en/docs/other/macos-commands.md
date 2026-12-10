@@ -1,8 +1,7 @@
 ---
-title: "Common macOS Commands"
-titleEn: "macOS commands"
+title: "Common Mac Commands"
 order: 2
-hash: a4e4608fdbe673ed4b233d59715717a2b871cd17b9c6f1fd8b1b342646ed1a94
+hash: 77958eb8e4486f0be709f04cfe5a322234cfaed68ab72af09f7345356ac03c5c
 ---
 
 ## Configure Terminal Proxy

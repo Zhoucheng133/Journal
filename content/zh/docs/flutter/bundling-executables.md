@@ -1,6 +1,5 @@
 ---
 title: "内嵌二进制文件"
-titleEn: "Bundling executables"
 order: 32
 ---
 

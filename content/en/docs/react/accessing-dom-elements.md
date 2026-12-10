@@ -1,8 +1,7 @@
 ---
-title: "Accessing DOM elements"
-titleEn: "Accessing DOM elements"
+title: "Getting DOM Elements"
 order: 10
-hash: 0bc6af961da1b7acceffe66b813110398bef36b076118e34db7ce601ee6459b6
+hash: 9741fd892f37ce09fedadc6071759b7478c56cf091b27f1b5b706d432394c5c0
 ---
 
 ```js

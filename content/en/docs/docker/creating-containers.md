@@ -1,8 +1,7 @@
 ---
-title: "Creating containers"
-titleEn: "Creating containers"
+title: "Create Container"
 order: 3
-hash: 77e4559741660c295d1c338969fcddc10bac30a05e7ae4bba73e7d8648ece562
+hash: 8c9810070f3f6c0294650984df5fd3af0e225a6f77c61ae7e91e249a1164cd6f
 ---
 
 ```bash

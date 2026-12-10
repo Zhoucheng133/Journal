@@ -1,8 +1,7 @@
 ---
 title: "initState and dispose"
-titleEn: "initState and dispose"
 order: 22
-hash: ce21ec9a0a8494e63150edb806fd5d3823b99809d18530174eeb43d2375d4505
+hash: b5eadd0d2e93d830e7f53be08b1fd8df456be1703c7fa92aefacedc910c24f13
 ---
 
 ## initState
@@ -50,4 +49,4 @@ When `val` changes from `true` to `false`, `childWidget1`'s `dispose()` and `chi
 
 ## Notes
 
-If you create listeners in `initState()`, such as `ever` or `.listener`, **you must destroy them in the `dispose()` method; otherwise, duplicate listening events will occur.**
+If you create listeners in `initState()`, such as `ever` or `.listener`, **you must destroy them in the `dispose()` method; otherwise, duplicate listening will occur.**

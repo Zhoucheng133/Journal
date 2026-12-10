@@ -1,8 +1,7 @@
 ---
-title: "Styling a Container"
-titleEn: "Styling a Container"
+title: "Container Styles"
 order: 7
-hash: 03628becd5adbe1f280b7789428e099f0fe298d8096e9fd37ff1556641974f3b
+hash: b5de900ffd21f22b1eba874f81653f451c44e1dddb54de0e98568d1710d09fb7
 ---
 
 ## Colors
@@ -17,7 +16,7 @@ return Container{
 ```
 
 > [!warning]
-> Note: This usage is not allowed.
+> Note: Do not use it like this.
 
 ```dart
 return Container{
@@ -61,7 +60,7 @@ retrun Container(
 ```
 
 
-Note that the number of colors and the number of key points must be the same, i.e., `stops.length == colors.length`.
+Note that the number of colors must match the number of key points, i.e., `stops.length == colors.length`.
 
 ## Shadows
 
@@ -138,7 +137,7 @@ return Container(
 );
 ```
 
-## Containers Requiring Transition Animations
+## Containers That Require Transition Animations
 
 You can use `AnimatedContainer` instead of `Container` to create a `Container` with transition animations.
 

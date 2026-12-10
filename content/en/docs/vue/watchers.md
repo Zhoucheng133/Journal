@@ -1,8 +1,7 @@
 ---
-title: "Watchers"
-titleEn: "Watchers"
+title: "Listening Properties"
 order: 8
-hash: df90deab54a3d7cc284e2b25abc212a95814d9d87637a5d72747602bee3d367f
+hash: 8ce63a54675df71addf58d59c302e92bb915e7d0a80b8208b9b0a6c7832c7dbb
 ---
 
 Similar to data listening in `Vue2`, you can also listen to data in `Vue3`.
@@ -40,9 +39,9 @@ watch(sum, (newVal, oldVal)=>{
 
 ## Watched Objects
 
-**If you define an Object using `reactive`, you can watch its variables using the standard variable-watching methods.**
+**If you define an Object using `reactive`, you can watch its variables in the same way as regular variables.**
 
-Like in Vue 2, the default `watch` does not monitor parameter values within **Objects defined with `ref`**. Therefore, simply modifying a key will **not trigger** the watcher.
+Like in Vue 2, the default watcher does not monitor properties within an **Object defined with `ref`**. Therefore, simply modifying a key will **not trigger** the watcher.
 
 To deeply watch an Object, you need to add additional parameters:
 
@@ -68,7 +67,7 @@ watch(obj, (newVal, oldVal){
 ```
 
 
-Similarly, as in Vue 2, if you only modify a specific parameter of an Object defined with `ref`, then `oldValue` and `newValue` will be identical.
+Similarly, as in Vue 2, if you only modify a specific property of an Object defined with `ref`, then `oldValue` and `newValue` will be identical.
 
 ## Stop Listening
 

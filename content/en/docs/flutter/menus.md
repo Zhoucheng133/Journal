@@ -1,8 +1,7 @@
 ---
-title: "Menus"
-titleEn: "Menus"
+title: "Menu"
 order: 27
-hash: 245d6752c86a93db48f9855bb9aee88a0e41740329f5f3c197ed669868ea9d76
+hash: 8ceaae340c961fb6421f584a4177667e64f5a24048ec4342bcdfd23a05f342b5
 ---
 
 ## Using PopupMenuButton

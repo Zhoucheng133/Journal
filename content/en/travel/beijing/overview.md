@@ -1,14 +1,13 @@
 ---
-title: "Background"
-titleEn: "Beijing"
+title: "Beijing"
 order: 0
-hash: 74cf1bbd978e97127409c5964ed99193bcb12124ae03600d5dc6cef52ad48755
+hash: edeb1aea92099920139b259baeb85383540b8a3121f19c6da0442ee4eeafb0a7
 ---
 
 > [!NOTE] Time Period  
 > June 17, 2019 – June 22, 2019  
-> Since I wrote this travelogue long after the actual trip (over 6 years ago), some details might be a bit fuzzy—please bear with me.  
-> Also, all photos from this trip were taken with my phone, and my photography skills back then were… not great.
+> Since it has been over six years since I took this trip and wrote this travelogue, some details of the itinerary may be a bit fuzzy—please bear with me.  
+> Additionally, all photos from this trip were taken with my phone, and my photography skills back then were… not great.
 
 > [!WARNING]
 > This travelogue is incomplete.

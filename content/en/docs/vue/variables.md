@@ -1,8 +1,7 @@
 ---
 title: "Variables"
-titleEn: "Variables"
 order: 5
-hash: cfc2b0239bdd394cfa6aadd47159c24b9edb37299a736711ef7c4a8c023392cf
+hash: 0be1ee76ae272a0d6d8cc5b4871a80026179b0a4bdb319044b20716d0cc172b6
 ---
 
 Unlike `Vue2`, in `Vue3`, variables are divided into `fixed variables` and `reactive variables`.
@@ -143,7 +142,7 @@ function changeNum(){
 
 **Note!** You cannot assign a new value directly to an entire `reactive variable` created with `reactive`.
 
-**Here is an incorrect example:**
+**Below is an incorrect example:**
 
 ```vue
 <template>

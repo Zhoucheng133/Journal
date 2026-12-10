@@ -1,8 +1,7 @@
 ---
 title: "Various Symbols"
-titleEn: "CSS Selectors"
 order: 8
-hash: 65fe8f567f8973e748ce36d57966b9f637a33cd72604475b193445bb7760d4a6
+hash: f628480e6f4302aa9962079b131b8d6d7fa1d42cce5575473af08a59b2f5f75e
 ---
 
 |Example|Function|

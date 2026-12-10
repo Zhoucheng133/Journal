@@ -1,6 +1,5 @@
 ---
 title: "列表"
-titleEn: "Lists"
 order: 24
 ---
 

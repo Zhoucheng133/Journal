@@ -1,11 +1,10 @@
 ---
-title: "Detecting Foreground State"
-titleEn: "Detecting the foreground state"
+title: "Determine Frontend Operation"
 order: 17
-hash: 2405ec836fc60b531b098ab05a61bdfb091746ac730d19bb0d497d838d6f3e22
+hash: 18228485739a4bf4e6f83532afedd917f0283edf7e3cd9ea5643b6dedcb41bb0
 ---
 
-Note: This is generally used on mobile devices.
+Note: Generally used on mobile devices.
 
 ```dart
 // 注意添加 with WidgetsBindingObserver

@@ -1,6 +1,5 @@
 ---
 title: "第1天 · 抵达关西"
-titleEn: "Day 1 · Arrival in Kansai"
 order: 1
 ---
 

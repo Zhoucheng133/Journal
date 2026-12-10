@@ -1,8 +1,7 @@
 ---
 title: "GestureDetector"
-titleEn: "GestureDetector"
 order: 3
-hash: 77e6bd983d41e2b9791fc8f11ea656d6ebc60dbdfd8b3b06e8b75e25fde2c6dd
+hash: 6db1d5dcdfc53b44b284d41bfd638ceb9da726a3da391102e9c90865a8198683
 ---
 
 Using `Container` as a button
@@ -70,7 +69,7 @@ return GestureDetector(
 
 ## Notes
 
-Note that the `Container` might appear "hollow" in some cases, for example:
+Note that the `Container` may appear "hollow" in some cases, for example:
 
 ```dart
 return GestureDetector(
@@ -84,7 +83,7 @@ return GestureDetector(
 ```
 
 
-In such cases, actions will only take effect when clicking on the "Button," which is a `Text`. To resolve this:
+In such cases, actions will only take effect when clicking the "Button," which is a `Text` element. The solution is as follows:
 
 ```dart
 return GestureDetector(

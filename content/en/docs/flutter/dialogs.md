@@ -1,8 +1,7 @@
 ---
-title: "Dialog Box"
-titleEn: "Dialogs"
+title: "Dialog Popup"
 order: 18
-hash: af7fd3bacca42cea75bad908b12a3b59365464c604e7ecb65317f918a99f93bc
+hash: d7e6737c9c281103061da96fbbd5181fd93a335aff9528b8d47e9a77ff5f35a6
 ---
 
 Note: This document uses Flutter's native Material-style Dialog and the iOS-style Dialog.
@@ -11,7 +10,7 @@ Other styles of Dialog are available on [pub.dev](https://pub.dev); refer to the
 
 ## Parameter Passing
 
-Note that if you need to implement the `showDialog` method within a function, you must pass a `context` parameter: `BuildContext context`. Theoretically, if this parameter is not manually provided, Flutter will search for the nearest context in the current scope. **However, this approach is not recommended.** Always ensure you include this parameter when using the method.
+Note that if you need to implement the `showDialog` method within a function, you must pass a `context` parameter: `BuildContext context`. Theoretically, if this parameter is not manually provided, Flutter will search for the nearest context in the current scope. **However, this practice is not recommended.** Always ensure you include this parameter when using the method.
 
 ```dart
 void dialogFunction(BuildContext context){

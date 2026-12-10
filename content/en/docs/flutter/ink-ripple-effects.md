@@ -1,8 +1,7 @@
 ---
-title: "Water ripple effect"
-titleEn: "Ink ripple effects"
+title: "Water Ripple Effect"
 order: 28
-hash: 9d594d1aa5f0f00fbcb61d5346fb4f0a45988515a3e4e12ef090cad2e4d26905
+hash: 921f8b37d6d30fabd857a769c6c5e974c9af44892b8ec01da407b261f2a23d7f
 ---
 
 ## Add a Water Ripple Effect

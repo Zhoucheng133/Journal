@@ -1,13 +1,12 @@
 ---
 title: "Components"
-titleEn: "Components"
 order: 4
-hash: ff94d6fdb41564b82ae9facb46927cdba9911410c9e0bbdc1efe76b13f2eff8e
+hash: f61aa7de480b2f13c189be2576f69264ca740adc2bad9b0bdb179bedb1fda7cc
 ---
 
 You can use the attribute syntax of `Vue2`. For details, see `【Vue2 Components】`.
 
-## Using the Component
+## Using Components
 
 The parent component is written as follows:
 ```vue
@@ -25,7 +24,7 @@ import childPart from './components/childPartView.vue';
 
 Note that parameters passed from the parent component to the child component **cannot** be modified within the child component.
 
-Parent component implementation:
+In the parent component, write it like this:
 ```vue
 <template>
   <childPart :val="val" :handleClick="handleClick" />
@@ -43,7 +42,7 @@ const handleClick=()=>{
 ```
 
 
-Child component implementation:
+In the child component, write it like this:
 ```vue
 <template>
   <div>{{ props.val }}</div>
@@ -55,7 +54,7 @@ const props = defineProps(["val", "handleClick"])
 ```
 
 
-If you need to define the type of this passed parameter (TypeScript), you can do so like this:
+If you need to define the type of this passed parameter (in TypeScript), you can do so as follows:
 
 ```vue
 <template>

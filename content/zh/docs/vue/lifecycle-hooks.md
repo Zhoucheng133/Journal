@@ -1,6 +1,5 @@
 ---
 title: "钩子函数"
-titleEn: "Lifecycle hooks"
 order: 11
 ---
 

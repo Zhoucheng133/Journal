@@ -1,6 +1,5 @@
 ---
 title: "App图标"
-titleEn: "App icons"
 order: 11
 ---
 

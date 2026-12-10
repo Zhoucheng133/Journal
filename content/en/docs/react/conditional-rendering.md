@@ -1,13 +1,12 @@
 ---
-title: "Conditional rendering"
-titleEn: "Conditional rendering"
+title: "Conditional Evaluation"
 order: 5
-hash: b9da687260213c44e6b691be10013f9321a96e8c2f58912c1277a8ee761ee865
+hash: 80f398979582a49d62965af38bb15d3a9e04bec9c919e6d992fd03e492dcfb86
 ---
 
 ## Determine Whether to Render
 
-There are only two possibilities: display or do not display.
+There are only two possibilities: displayed or not displayed.
 
 ```js
 // App.js
@@ -29,7 +28,7 @@ export default App;
 
 ## Ternary Expression
 
-Display A if the condition is `true`, and display B if it is `false`.
+Display A when the condition is `true`, and display B when it is `false`.
 
 ```js
 // App.js

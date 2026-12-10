@@ -1,6 +1,5 @@
 ---
 title: "useState"
-titleEn: "useState"
 order: 8
 ---
 

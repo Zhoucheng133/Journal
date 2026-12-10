@@ -1,6 +1,5 @@
 ---
 title: "第3天 · 京都寺社巡礼"
-titleEn: "Day 3 · Exploring Kyoto’s temples"
 order: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Open Source Code"
-titleEn: "OpenCode"
+title: "opencode"
 order: 9
-hash: e6799428e4e6c6bcd24f699e8ce70acdaddb144783e56fca3f786e9cc6e9268d
+hash: d5c08d70d0da310b0dbf44a42c6d17f5fadb0299b343ef0b3f44f59b698b214b
 ---
 
 ## Installation

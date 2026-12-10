@@ -1,14 +1,13 @@
 ---
-title: "Publishing an app"
-titleEn: "Publishing an app"
+title: "Release App"
 order: 13
-hash: 6a179bde13b8beaf542c8cf75c1f6c564b926d5eb575f8f05843a87e383afc4c
+hash: d133aedfaea343a695064b7acc4fc881f7af491300648440a60bbde28e3da5e9
 ---
 
 ## iOS
 
 1. Install directly on an `iPhone` using Release mode
-2. Publish to the `App Store` or via other methods using `Xcode`
+2. Publish to the `App Store` or use other distribution methods via `Xcode`
 
 ## Android
 

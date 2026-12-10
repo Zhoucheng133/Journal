@@ -1,8 +1,7 @@
 ---
 title: "Material App"
-titleEn: "MaterialApp"
 order: 25
-hash: d5abacf618abfa8fff266c3bd205293da8ab2716bb6fc403d8097917bb0c7bad
+hash: d945faee0b927cc819c7e809952c24048cd18b45860fdee44ccfbbece00cd982
 ---
 
 ## Basic Structure of a Material App

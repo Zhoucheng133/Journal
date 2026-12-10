@@ -1,6 +1,5 @@
 ---
 title: "Text样式"
-titleEn: "Styling text"
 order: 8
 ---
 

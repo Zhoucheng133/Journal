@@ -1,8 +1,7 @@
 ---
 title: "Images"
-titleEn: "Images"
 order: 15
-hash: 1bda5581381f68e7f4da02da10f41de6f51439b9300ded34171c48022258bebd
+hash: 03d9b30a1e728da6c7a5c3aa0878237ba72c40e6b143a49819c17e552c4a1c9a
 ---
 
 ## Adding External Images

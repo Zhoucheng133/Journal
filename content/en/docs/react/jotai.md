@@ -1,11 +1,11 @@
 ---
 title: "Jotai"
-titleEn: "Jotai"
 order: 13
-hash: 7756dd8cb2533a483b1cfc00d2117e5ccf4b7fafd32fe2c23bc77f202c3947ee
+hash: cf1749eeeba26c00c2cec9d2a78d1a2c66a8ca928b0ca23f44ef29121128b8a6
 ---
 
 ## Installation
+
 ```bash
 npm install jotai
 
@@ -48,7 +48,7 @@ export function Counter() {
 }
 ```
 
-### Using Outside a Hook
+### Usage Outside a Hook
 
 > [!NOTE]
 > It can also be used inside a Hook, provided that the variable is defined using `useAtom` or `useAtomValue`.

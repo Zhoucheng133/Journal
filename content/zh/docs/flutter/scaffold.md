@@ -1,6 +1,5 @@
 ---
 title: "Scaffold"
-titleEn: "Scaffold"
 order: 10
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: "网络请求"
-titleEn: "Network requests"
 order: 4
 ---
 

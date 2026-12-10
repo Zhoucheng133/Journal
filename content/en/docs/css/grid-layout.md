@@ -1,17 +1,16 @@
 ---
-title: "Grid layout"
-titleEn: "Grid layout"
+title: "Grid Layout"
 order: 3
-hash: 78fb9e0375d135e92ddf8bf3c034851c02dab83b68dbfe2bd9786f6b3982fa65
+hash: 352423c6b6f08e71b6ca80b4fee043a0865460f9601eaaef9944d197747c8410
 ---
 
 ## General Grid
 
-Imagine the outer `Container` as a grid divided into columns of length `x` and rows of width `y`. Content is then placed based on how many columns and rows it occupies, for example:
+Imagine the outer `Container` as a grid divided into columns of length `x` and rows of width `y`. Content is then placed based on its span across these columns and rows. For example:
 
 <img src="/content/dev/css/grid1.webp" width="400px">
 
-We divide the outer `Container` into a 7-column by 5-row grid. If we need content spanning 4 columns and 3 rows in the top-left corner, we should design it as follows:
+We divide the outer `Container` into a 7-column by 5-row grid, and we need content that spans 4 columns by 3 rows in the top-left corner. To achieve this, follow these steps:
 
 - ### Outer Container
 
@@ -68,9 +67,9 @@ Now we can create `cells` within this grid.
 
 - ### Inner Cells
 
-For inner `cells`, first determine their position based on the diagram above. For example, suppose I want a cell that spans 2 columns and 2 rows, located in the middle-bottom of the grid.
+For inner `cells`, first determine their position based on the diagram above. For example, suppose I want a cell that spans 2 columns and 2 rows, located in the middle-bottom area of the grid.
 
-This means the desired `cell` spans columns 2 to 4 (i.e., -3 to -1) and rows 2 to 4 (i.e., -4 to -2).
+This means the desired `cell` spans from column 2 to 4 (i.e., -3 to -1) and from row 2 to 4 (i.e., -4 to -2).
 
 The corresponding code is:
 

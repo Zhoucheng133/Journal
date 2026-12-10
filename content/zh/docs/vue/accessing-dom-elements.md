@@ -1,6 +1,5 @@
 ---
 title: "获取DOM元素"
-titleEn: "Accessing DOM elements"
 order: 9
 ---
 

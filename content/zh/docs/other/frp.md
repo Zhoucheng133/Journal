@@ -1,6 +1,5 @@
 ---
 title: "Frp"
-titleEn: "FRP"
 order: 7
 ---
 

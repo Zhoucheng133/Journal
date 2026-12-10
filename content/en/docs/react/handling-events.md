@@ -1,8 +1,7 @@
 ---
 title: "Event Binding"
-titleEn: "Handling events"
 order: 6
-hash: 019fa6d88c632524aff3aca11e5d11f59653fdcfebec983daf9aa3af49a093e4
+hash: facc96fc64d94a5b31743fbcd1152bca78aef6fe78003c42aba2a61fffa39959
 ---
 
 Generally, use `on` followed by the event name; for example, `onClick` refers to a click event.

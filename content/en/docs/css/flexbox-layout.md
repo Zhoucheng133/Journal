@@ -1,8 +1,7 @@
 ---
-title: "Flexbox Layout"
-titleEn: "Flexbox layout"
+title: "Flex Layout"
 order: 5
-hash: 6f0ae05c9b1ba62674aeb66ef84da61d382eef4adc598be8f961653acff55f5c
+hash: f6522607d04c7b8e5af2b642e2238c3b9094ebfa76262d995f434589dfd81541
 ---
 
 ## Horizontal Flex
@@ -93,7 +92,7 @@ Sets the horizontal and vertical alignment, which is opposite to the default hor
 
 ## Non-Perfect Alignment
 
-Typically used when different alignment methods are employed within a single box.
+Typically used when different alignment methods are applied within a single box.
 
 ```html
 <div class="box">
@@ -134,7 +133,7 @@ The flex ratio refers to the proportion of space occupied by an element in a Fle
 ```
 
 
-Note: If `flex-direction: column` is not set, the default main axis is horizontal; otherwise, it is vertical.
+Note that if `flex-direction: column` is not set, the default main axis is horizontal; otherwise, it is vertical.
 ```css
 .item1{
   flex: 1;  /** item1元素在主轴占据的比例为1 */
@@ -153,4 +152,4 @@ Note: If `flex-direction: column` is not set, the default main axis is horizonta
 
 The code above produces an effect where `item1`, `item2`, and `item3` occupy `1/4`, `2/4`, and `1/4` of the box's width, respectively.
 
-Note: By default, `flex: 0` means the element is given the minimum possible space. If only one element has a `flex` parameter specified, regardless of its value, it will occupy as much remaining space along the main axis as possible.
+Note that by default, `flex: 0` means the element is given only its minimum required space. If only one element has a `flex` parameter specified, regardless of its value, it will occupy as much remaining space along the main axis as possible.

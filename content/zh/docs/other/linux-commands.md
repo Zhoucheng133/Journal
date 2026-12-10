@@ -1,6 +1,5 @@
 ---
 title: "Linux常用命令"
-titleEn: "Linux commands"
 order: 1
 ---
 

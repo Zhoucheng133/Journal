@@ -1,6 +1,5 @@
 ---
 title: "创建vue项目"
-titleEn: "Creating a Vue project"
 order: 1
 ---
 

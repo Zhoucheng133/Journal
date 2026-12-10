@@ -1,6 +1,5 @@
 ---
 title: "Windows常用命令"
-titleEn: "Windows commands"
 order: 3
 ---
 

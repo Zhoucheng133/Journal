@@ -1,6 +1,5 @@
 ---
 title: "管理项目"
-titleEn: "Managing a project"
 order: 2
 ---
 

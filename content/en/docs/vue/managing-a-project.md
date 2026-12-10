@@ -1,8 +1,7 @@
 ---
-title: "Managing a project"
-titleEn: "Managing a project"
+title: "Manage Projects"
 order: 2
-hash: f5062258a06601f3e04a0ea44ed485582f287378fcbbf0a06e55940d04afde2e
+hash: 0f232da0cecc63ad57de03267a85d099770338c83d54b4826e8d6ebc339f1455
 ---
 
 ## Run the Project

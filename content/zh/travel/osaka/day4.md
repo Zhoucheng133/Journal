@@ -1,6 +1,5 @@
 ---
 title: "第4天 · 从金阁寺到宇治"
-titleEn: "Day 4 · From Kinkaku-ji to Uji"
 order: 4
 ---
 

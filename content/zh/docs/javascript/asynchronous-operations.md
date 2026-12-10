@@ -1,6 +1,5 @@
 ---
 title: "异步处理"
-titleEn: "Asynchronous operations"
 order: 2
 ---
 

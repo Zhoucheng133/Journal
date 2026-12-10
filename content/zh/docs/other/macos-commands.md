@@ -1,6 +1,5 @@
 ---
 title: "Mac常用命令"
-titleEn: "macOS commands"
 order: 2
 ---
 

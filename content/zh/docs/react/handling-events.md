@@ -1,6 +1,5 @@
 ---
 title: "事件绑定"
-titleEn: "Handling events"
 order: 6
 ---
 

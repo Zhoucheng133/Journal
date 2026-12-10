@@ -1,6 +1,5 @@
 ---
 title: "条件判定"
-titleEn: "Conditional rendering"
 order: 5
 ---
 

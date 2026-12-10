@@ -1,6 +1,5 @@
 ---
 title: "终端美化工具"
-titleEn: "Customizing the terminal"
 order: 4
 ---
 

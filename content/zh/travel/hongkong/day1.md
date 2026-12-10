@@ -1,6 +1,5 @@
 ---
 title: "第1天 · 初抵香港"
-titleEn: "Day 1 · Arriving in Hong Kong"
 order: 1
 ---
 

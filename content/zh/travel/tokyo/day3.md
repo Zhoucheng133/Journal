@@ -1,6 +1,5 @@
 ---
 title: "第3天 · 河口湖与富士山"
-titleEn: "Day 3 · Lake Kawaguchi and Mount Fuji"
 order: 3
 ---
 

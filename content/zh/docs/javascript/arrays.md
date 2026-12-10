@@ -1,6 +1,5 @@
 ---
 title: "数组"
-titleEn: "Arrays"
 order: 3
 ---
 

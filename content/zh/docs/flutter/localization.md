@@ -1,6 +1,5 @@
 ---
 title: "本地化"
-titleEn: "Localization"
 order: 16
 ---
 

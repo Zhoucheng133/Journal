@@ -1,8 +1,7 @@
 ---
 title: "SSH and SFTP"
-titleEn: "SSH and SFTP"
 order: 8
-hash: 60ab0fdd21cedb06ff3cfbf47dc566145877b7cf2b2c9d31a802536ae9cebc3c
+hash: ced0c30e442f3a3e03f0d2954df090cf0322c1c1e7ac1e448a271d53c30677a7
 ---
 
 ## Change the SSH Password
@@ -12,7 +11,7 @@ passwd
 ```
 
 
-If it is the password for a specific username
+If it is a password for a specific username
 
 ```bash
 sudo passwd 用户名

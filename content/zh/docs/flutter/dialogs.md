@@ -1,6 +1,5 @@
 ---
 title: "Dialog 弹窗"
-titleEn: "Dialogs"
 order: 18
 ---
 

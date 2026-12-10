@@ -1,6 +1,5 @@
 ---
-title: "背景"
-titleEn: "Beijing"
+title: "北京"
 order: 0
 ---
 

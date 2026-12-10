@@ -1,8 +1,7 @@
 ---
 title: "Computed Properties"
-titleEn: "Computed properties"
 order: 7
-hash: 61ed533320ce328fc8651f7b92c7b218191b32765738ee670dd375e59ea313be
+hash: 5af4164363c37f0f5381ba449d621ca4e7e68032de2e427c598ec0e959397a31
 ---
 
 Note that, similar to Vue2, using computed properties and functions often achieves the same result. However, if you need to display data on the page, use computed properties instead of functions.

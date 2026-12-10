@@ -1,6 +1,5 @@
 ---
 title: "保存设置"
-titleEn: "Saving preferences"
 order: 2
 ---
 

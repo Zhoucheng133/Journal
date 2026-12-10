@@ -1,6 +1,5 @@
 ---
 title: "图标"
-titleEn: "Icons"
 order: 20
 ---
 

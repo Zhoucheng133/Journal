@@ -1,8 +1,7 @@
 ---
 title: "Common Windows Commands"
-titleEn: "Essential Windows Commands"
 order: 3
-hash: fe9290df4a0dfe0747fee93b4923415819781ba3cb6f61b1200e556c903761a8
+hash: 96bea432c8e3a87ec8830dae0e681f59e982cc06b877f9554da937c3a473b8e2
 ---
 
 ## Configure Terminal Proxy

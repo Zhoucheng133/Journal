@@ -1,6 +1,5 @@
 ---
 title: "东京"
-titleEn: "Tokyo"
 order: 0
 ---
 

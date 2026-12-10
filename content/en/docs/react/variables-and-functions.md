@@ -1,8 +1,7 @@
 ---
-title: "Variables and functions"
-titleEn: "Variables and functions"
+title: "Variables and Functions"
 order: 3
-hash: 8f09b386fb1307132c7d377d6928478ae061fee3b5424d0f411d6594cbe85c5f
+hash: ab1cc2d705eaf4861adef8c7bbfeb87f853b711320b8cc1965231ad0cf6d78bb
 ---
 
 React uses JSX syntax; note that it is represented with `{  }`, rather than Vue's `{{  }}`.

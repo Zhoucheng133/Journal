@@ -1,8 +1,7 @@
 ---
 title: "Routing"
-titleEn: "Routing"
 order: 14
-hash: 379523803e2181ebf06884df60dc8feec8ad7a3196b59fbe0e50f8af1317964f
+hash: cfdb91bf4582df57557ea443bfe832d13521f53f53de63a3e5b835668e5ab0ee
 ---
 
 ## Installing Router
@@ -13,9 +12,9 @@ Use the following command to install:
 yarn add vue-router
 ```
 
-## Create a Route
+## Creating Routes
 
-Create the folder `router/index.ts` (`index.js`) under `src`.
+Create a folder `router/index.ts` (`index.js`) under `src`.
 
 ```ts
 // src/router/index.ts
@@ -106,7 +105,7 @@ import { RouterLink } from 'vue-router'
 
 ## Passing Parameters
 
-Routing has two types of parameters: `query` and `param`.
+Routing supports two types of parameters: `query` and `param`.
 
 ### Passing Query Parameters
 

@@ -1,6 +1,5 @@
 ---
 title: "样式控制"
-titleEn: "Styling components"
 order: 9
 ---
 

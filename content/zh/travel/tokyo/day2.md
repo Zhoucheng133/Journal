@@ -1,6 +1,5 @@
 ---
 title: "第2天 · 在东京街头漫步"
-titleEn: "Day 2 · Wandering through Tokyo"
 order: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
 title: "Tokyo"
-titleEn: "Tokyo"
 order: 0
-hash: dbfa74dd1d7ec865f1911d1c34270bd9677cf44d7d9c0bbdb89251998bda45db
+hash: 95a4ca0ca88f2bcaf25362c894d061afbd09e44b311d4aed95f14e531882959d
 ---
 
 > [!NOTE] Time Period  
@@ -10,7 +9,7 @@ hash: dbfa74dd1d7ec865f1911d1c34270bd9677cf44d7d9c0bbdb89251998bda45db
 
 ## General Itinerary
 
-The pandemic had just ended, and there weren't many direct flights from China to Tokyo yet. So I opted for a connecting flight via Macau Airport for both my outbound and return journeys. As a result, it was my first—and only—experience of spending the night at an airport (I never want to go through that again).
+The pandemic had just ended, and there weren't many direct flights from China to Tokyo yet. So I opted for a connecting flight via Macau Airport for both my outbound and return journeys. As a result, it was my first—and only—experience of spending the night at an airport (I don’t want to go through that again).
 
 ![Boarding](/content/travel/tokyo/IMG_1967.webp)
 

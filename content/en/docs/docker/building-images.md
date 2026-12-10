@@ -1,11 +1,10 @@
 ---
-title: "Building images"
-titleEn: "Building images"
+title: "Create Image"
 order: 2
-hash: e1dae00dcbbb8690fe37cb2e81befae9c2df2e74bb8e1076d03732b51a674329
+hash: a0fa1f35cda486abbb1457ae1909d54cc64538d2ae9900c6b40684353f19f92b
 ---
 
-## Creating Docker Images with Commands
+## Using Commands to Create Docker Images
 
 ```bash
 

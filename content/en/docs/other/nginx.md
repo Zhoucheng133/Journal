@@ -1,8 +1,7 @@
 ---
-title: "NGINX"
-titleEn: "NGINX"
+title: "nginx"
 order: 5
-hash: 66a1dfdc68097973834d5e2a10a6582d8c80413d496e84ee462804bbbf8985e5
+hash: c7a451bdd707d68d111b276d921377bd571709fc3298b3833beb7c96eec79de3
 ---
 
 ## Installation
@@ -152,7 +151,7 @@ Add the following to the `application.properties` file:
 server.servlet.context-path=/api
 ```
 
-## Restarting nginx
+## Restart Nginx
 
 ```bash
 sudo systemctl restart nginx

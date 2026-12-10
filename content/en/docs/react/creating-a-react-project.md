@@ -1,8 +1,7 @@
 ---
-title: "Creating a React project"
-titleEn: "Creating a React project"
+title: "Creating a React Project"
 order: 1
-hash: 44ac08a4fedb57df79c7abd14f268a5fa6cef1552e4944a098e69a75537bab44
+hash: 901f681f2e5b8f4b0b05f7586cf01f166cd9af93dc924e7a6b8eecdb1d1e6acb
 ---
 
 1. Install `node.js`  

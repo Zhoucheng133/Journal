@@ -1,8 +1,7 @@
 ---
 title: "File Structure"
-titleEn: "Project structure"
 order: 3
-hash: 031b92a0c03749b131957f745ff4144e7b068bab1f839b83339bf6cf4bcf950c
+hash: bf17d63521e07915f7b3cad5e4fb45782d75bca8b49b6f403539f993dea5d4a1
 ---
 
 Typical `Vue3` files are structured as follows:
@@ -26,7 +25,7 @@ Note that, unlike in Vue 2, the `template` can contain multiple tags and does no
 ```
 
 
-Note: If you need to use Vue 2 syntax, see `【Vue 2】File Structure`. You can use it directly, and both versions can coexist (though this is not recommended).
+Note: If you need to use Vue 2 syntax, see `【Vue2】File Structure`. You can use it directly, and both versions can coexist (though this is not recommended).
 
 ## Style Content
 

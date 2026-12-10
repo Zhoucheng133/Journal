@@ -1,8 +1,7 @@
 ---
 title: "Caddy"
-titleEn: "Caddy"
 order: 6
-hash: 632aaaba63180a14690dab7df33287ca601a28b4e63670f8815384d58e836cd2
+hash: 03a6c902733ceadd96bcbfad95a32fc99b49c299d4846902cd33c0c83976f9a8
 ---
 
 Compared to `nginx`, Caddy is simpler to configure and supports automatic SSL.

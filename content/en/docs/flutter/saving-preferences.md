@@ -1,8 +1,7 @@
 ---
 title: "Save Settings"
-titleEn: "Saving preferences"
 order: 2
-hash: 9f008c56bfd2c70e9c2d3fc7097f7704e9edd03e4a5553d9ef0278be900a4bf0
+hash: 07435955210c4e7f0e758b8c533ef9796cabb42c320352da125eddd15038e384
 ---
 
 ## Importing Packages

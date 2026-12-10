@@ -1,8 +1,7 @@
 ---
-title: "Clipboard"
-titleEn: "Clipboard"
+title: 'Clipboard'
 order: 15
-hash: 1472e67043feb7de6b173aba77b20b4949fa537c18ddf68688f029cd9a58a40c
+hash: 2b2e72b8f13876fa4b95ac3c0979e01bc7a874ab0bcd26828a50b9f06043057a
 ---
 
 1. Install the `vue-clipboard3` dependency

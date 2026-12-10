@@ -1,6 +1,5 @@
 ---
 title: "启动页"
-titleEn: "Splash screens"
 order: 14
 ---
 

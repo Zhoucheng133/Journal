@@ -1,8 +1,7 @@
 ---
-title: "Accessing DOM elements"
-titleEn: "Accessing DOM elements"
+title: "Getting DOM Elements"
 order: 9
-hash: 320027f5c0866ce34946f56d1874f4060ab7150d049af3ba661245521820f2e9
+hash: 6c7dd8cf248af252d9beead123c7b0169fab9c20fe7febb7fb92b945b60dbab4
 ---
 
 ```vue

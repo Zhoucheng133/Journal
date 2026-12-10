@@ -1,13 +1,12 @@
 ---
-title: "FRP"
-titleEn: "FRP"
+title: "Frp"
 order: 7
-hash: 0108ad53f3ade35127d854ca8f493023f0a91cb57acc5356735d47dcd40dbb8b
+hash: 813c0b9b00b424a39e8b741ac3d8c6cb077551749266535367afd2f41fb0e5e9
 ---
 
 `frp` is a tool for internal network traversal, consisting of two components:
-- Client (the device providing the service, which does not require a public IP address)
-- Server (the device being accessed through traversal, which requires a public IP address)
+- Client (the device providing the service; no public IP address required)
+- Server (the device enabling external access; requires a public IP address)
 
 ## Usage
 
@@ -48,7 +47,7 @@ hash: 0108ad53f3ade35127d854ca8f493023f0a91cb57acc5356735d47dcd40dbb8b
    -c /etc/frp/frps.toml
    ```
 
-4. Check the operational status of the frp server.
+4. Check the running status of the frp server.
    ```bash
    sudo docker logs frps
    ```

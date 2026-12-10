@@ -1,6 +1,5 @@
 ---
 title: "深色模式"
-titleEn: "Dark mode"
 order: 30
 ---
 

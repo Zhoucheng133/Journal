@@ -1,6 +1,5 @@
 ---
 title: "Hooks"
-titleEn: "Hooks"
 order: 12
 ---
 

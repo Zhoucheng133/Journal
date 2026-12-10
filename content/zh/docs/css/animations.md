@@ -1,6 +1,5 @@
 ---
 title: "动画"
-titleEn: "Animations"
 order: 4
 ---
 

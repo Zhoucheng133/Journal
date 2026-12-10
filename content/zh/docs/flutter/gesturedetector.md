@@ -1,6 +1,5 @@
 ---
 title: "GestureDetector"
-titleEn: "GestureDetector"
 order: 3
 ---
 

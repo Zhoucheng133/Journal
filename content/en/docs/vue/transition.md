@@ -1,8 +1,7 @@
 ---
 title: "Transition"
-titleEn: "Transition"
 order: 16
-hash: 95ebaa8b4a1b0699e9f519000bea299be50d3c9385d4fb065ffcc8caefd1f2cc
+hash: 78ce852970510828864209d8b0a2408c0e4fd081cc35acee7c0acdcfe20813aa
 ---
 
 ## Usage

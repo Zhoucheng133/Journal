@@ -1,6 +1,5 @@
 ---
 title: "计算属性"
-titleEn: "Computed properties"
 order: 7
 ---
 

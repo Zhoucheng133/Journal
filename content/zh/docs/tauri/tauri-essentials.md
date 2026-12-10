@@ -1,6 +1,5 @@
 ---
 title: "常用"
-titleEn: "Tauri essentials"
 order: 1
 ---
 

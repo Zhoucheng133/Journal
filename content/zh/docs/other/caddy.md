@@ -1,6 +1,5 @@
 ---
 title: "Caddy"
-titleEn: "Caddy"
 order: 6
 ---
 

@@ -1,6 +1,5 @@
 ---
 title: "关西"
-titleEn: "Kansai"
 order: 0
 ---
 

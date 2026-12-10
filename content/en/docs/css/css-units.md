@@ -1,8 +1,7 @@
 ---
-title: "CSS Units"
-titleEn: "CSS units"
+title: "Various Units"
 order: 2
-hash: b339dd507444ad63cc3b77a53e6ff271e9d8f11b73c04249a7a942bbce157ad7
+hash: dfa8ff8410a1b727e68a817da9fe15e774ee7b6c2294a827810422965139f98d
 ---
 
 - `px` pixels  

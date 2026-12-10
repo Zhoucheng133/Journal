@@ -1,6 +1,5 @@
 ---
 title: "opencode"
-titleEn: "OpenCode"
 order: 9
 ---
 

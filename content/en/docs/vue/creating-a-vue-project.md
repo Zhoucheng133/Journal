@@ -1,8 +1,7 @@
 ---
-title: "Creating a Vue project"
-titleEn: "Creating a Vue project"
+title: "Create a Vue Project"
 order: 1
-hash: ce0d4b1f2a1c80323c65c0e35db5210119ac50263ed9efe0f06a3d3cbf6f7bb7
+hash: c60e8e1dbf97e6ef62eece84f12df6bb34d6c50e536baade2af252c7c61b0a0c
 ---
 
 1. Install `node.js`  

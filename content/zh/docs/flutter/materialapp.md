@@ -1,6 +1,5 @@
 ---
 title: "Material App"
-titleEn: "MaterialApp"
 order: 25
 ---
 

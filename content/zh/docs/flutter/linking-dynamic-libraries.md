@@ -1,6 +1,5 @@
 ---
 title: "连接到动态库"
-titleEn: "Linking dynamic libraries"
 order: 29
 ---
 

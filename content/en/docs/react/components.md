@@ -1,8 +1,7 @@
 ---
 title: "Components"
-titleEn: "Components"
 order: 7
-hash: 31dae6820cd5009220152a0a1f4755cd0d90993e1a511b4f53b311223ce897e2
+hash: e1bc20341c497d89caad995eff9921a4986fd2626f032bd9416161bc77201083
 ---
 
 Note: Component names use camel case.

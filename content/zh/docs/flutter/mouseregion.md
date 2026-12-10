@@ -1,6 +1,5 @@
 ---
 title: "MouseRegion"
-titleEn: "MouseRegion"
 order: 12
 ---
 

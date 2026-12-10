@@ -1,6 +1,5 @@
 ---
 title: "文件结构"
-titleEn: "Project structure"
 order: 2
 ---
 

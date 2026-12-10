@@ -1,6 +1,5 @@
 ---
 title: "事件监听"
-titleEn: "Listening for events"
 order: 2
 ---
 

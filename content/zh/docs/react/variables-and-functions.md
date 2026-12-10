@@ -1,6 +1,5 @@
 ---
 title: "变量和函数"
-titleEn: "Variables and functions"
 order: 3
 ---
 

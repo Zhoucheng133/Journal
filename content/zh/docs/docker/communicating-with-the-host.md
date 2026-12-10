@@ -1,6 +1,5 @@
 ---
 title: "与主机通信"
-titleEn: "Communicating with the host"
 order: 4
 ---
 

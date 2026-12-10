@@ -1,8 +1,7 @@
 ---
-title: "Dark mode"
-titleEn: "Dark mode"
+title: "Dark Mode"
 order: 5
-hash: 493345e28f71859a999ad398aae9305e3460b7c08fae97658d6281df4e05e146
+hash: 1f5eddbdaa2220d07775fdaa8678c2d8336830d95e7077eecad78e9cc5e43c20
 ---
 
 ## Automatic Dark Mode Detection
@@ -38,7 +37,7 @@ To enable automatic switching based on the system's dark mode, use the following
 
 Using the class below will switch to the `dark:` theme.
 
-For example, this style specifies that in dark mode, the outer `div` has a black background color and the `p` text is white.
+For example, this style specifies that in dark mode, the outer `div` should have a black background color, and the `p` text should be white.
 
 ```html
 <div class="dark:bg-black">

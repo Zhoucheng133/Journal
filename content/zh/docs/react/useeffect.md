@@ -1,6 +1,5 @@
 ---
 title: "useEffect"
-titleEn: "useEffect"
 order: 11
 ---
 

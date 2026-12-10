@@ -1,6 +1,5 @@
 ---
 title: "第5天 · 晴空塔下的散步"
-titleEn: "Day 5 · A walk beneath Tokyo Skytree"
 order: 5
 ---
 
