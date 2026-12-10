@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Incrementally translate content/zh/**/*.md into content/en/**/*.md
+Incrementally translate content/zh/**/*.{md,mdx} into content/en/**/*.{md,mdx}
 using an OpenAI-compatible LM Studio server.
 
 Default LM Studio settings:
@@ -544,7 +544,7 @@ def translate_one(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Incrementally translate Chinese Markdown docs using LM Studio."
+        description="Incrementally translate Chinese Markdown/MDX docs using LM Studio."
     )
     parser.add_argument("--source", default=DEFAULT_SOURCE, help="Source directory")
     parser.add_argument("--target", default=DEFAULT_TARGET, help="Target directory")
@@ -573,8 +573,13 @@ def main() -> int:
         print("ERROR: Target directory must not be the source directory or inside it.", file=sys.stderr)
         return 2
 
-    files = sorted(source_root.rglob("*.md"))
-    print(f"Found {len(files)} Markdown files in {source_root}")
+    files = sorted(
+        [
+            *source_root.rglob("*.md"),
+            *source_root.rglob("*.mdx"),
+        ]
+    )
+    print(f"Found {len(files)} Markdown/MDX files in {source_root}")
 
     counts = {
         "created": 0,
