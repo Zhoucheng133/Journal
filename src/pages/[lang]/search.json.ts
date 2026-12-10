@@ -27,6 +27,7 @@ export const GET: APIRoute = async ({ params }) => {
     travel: t.searchIndex.pages.travel,
     projects: t.searchIndex.pages.projects,
     sponsor: t.searchIndex.pages.sponsor,
+    about: t.searchIndex.pages.about,
   };
   const entries: SearchEntry[] = Object.entries(labels).map(([key, title]) => ({
     title,

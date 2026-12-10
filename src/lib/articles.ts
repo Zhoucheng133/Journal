@@ -28,7 +28,11 @@ function summarize(body: string, title: string): string {
 }
 
 async function entriesFor(lang: Lang) {
-  const entries = await getCollection('articles', ({ id }) => id.startsWith(lang + '/'));
+  const entries = await getCollection('articles', ({ id }) => {
+    if (!id.startsWith(lang + '/')) return false;
+    const section = id.split('/')[1];
+    return section === 'docs' || section === 'travel';
+  });
   const categoryOrder = [
     ...devCategories.map(category => category.path.split('/').pop()!),
     ...travelDestinations.map(destination => destination.slug),

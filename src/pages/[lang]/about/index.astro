@@ -1,0 +1,43 @@
+---
+import { getEntry, render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import ArticleMedia from '../../../components/ArticleMedia.astro';
+import TranslationNote from '../../../components/TranslationNote.astro';
+import { getDictionary, LOCALES, type Locale } from '../../../i18n';
+import '../../../styles/articles.css';
+
+export function getStaticPaths() {
+  return LOCALES.map(lang => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: Locale };
+const t = getDictionary(lang);
+const entry = await getEntry('articles', `${lang}/about/about`);
+
+if (!entry) {
+  throw new Error(`Missing about page content for locale: ${lang}`);
+}
+
+const { Content } = await render(entry);
+const title = entry.data.title || t.about.title;
+---
+<Layout {title} {lang} active="about">
+  <div class="article-page about-page">
+    <nav class="article-crumb" aria-label={t.common.breadcrumb}>
+      <a href={`/${lang}/`}>{t.common.home}</a><span aria-hidden="true">/</span>
+      <span aria-current="page">{title}</span>
+    </nav>
+    <div class="about-body">
+      <h1 class="article-title" tabindex="-1">{title}</h1>
+      {lang === 'en' && <TranslationNote lang={lang} href="/zh/about/" />}
+      <article class="article-prose">
+        <ArticleMedia {lang}><Content /></ArticleMedia>
+      </article>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .about-body { max-width: 54rem; }
+  .article-title { border-bottom: 1px solid var(--line); padding-bottom: 1.3rem; margin-bottom: 1.8rem; }
+</style>

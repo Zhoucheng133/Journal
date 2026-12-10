@@ -8,6 +8,7 @@ export const en = {
   },
   nav: {
     home: 'Home',
+    about: 'About',
   },
   layout: {
     skip: 'Skip to content',
@@ -108,9 +109,13 @@ export const en = {
       travel: 'Travel journals',
       projects: 'Projects',
       sponsor: 'Sponsor',
+      about: 'About',
     },
     groupPage: 'Page',
     sponsorKeywords: 'Buy Me a Coffee WeChat Pay Alipay credit card 微信 支付宝 信用卡 donate',
+  },
+  about: {
+    title: 'About',
   },
   media: {
     illustrationAlt: 'Article illustration',

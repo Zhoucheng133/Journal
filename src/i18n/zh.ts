@@ -11,6 +11,7 @@ export const zh = {
   },
   nav: {
     home: '首页',
+    about: '关于',
   },
   layout: {
     skip: '跳至正文',
@@ -111,9 +112,13 @@ export const zh = {
       travel: '游记',
       projects: '开发项目',
       sponsor: '赞助',
+      about: '关于',
     },
     groupPage: '页面',
     sponsorKeywords: 'Buy Me a Coffee WeChat Pay Alipay credit card 微信 支付宝 信用卡 donate',
+  },
+  about: {
+    title: '关于',
   },
   media: {
     illustrationAlt: '文中插图',

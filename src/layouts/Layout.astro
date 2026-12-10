@@ -8,7 +8,11 @@ import { getDictionary, localeMeta, type Locale } from '../i18n';
 interface Props { title: string; lang: Locale; active?: string; description?: string }
 const { title, lang, active = 'home', description } = Astro.props;
 const t = getDictionary(lang);
-const nav = [{ id: 'home', label: t.nav.home }, ...sections.map(section => ({ id: section.id, label: section[lang] }))];
+const nav = [
+  { id: 'home', label: t.nav.home },
+  ...sections.map(section => ({ id: section.id, label: section[lang] })),
+  { id: 'about', label: t.nav.about },
+];
 const sectionHref = (id: string) => id === 'home' ? `/${lang}/` : `/${lang}/${id}/`;
 ---
 <!doctype html>
