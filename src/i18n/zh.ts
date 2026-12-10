@@ -134,6 +134,22 @@ export const zh = {
     machine: '机器翻译',
     readOriginal: '阅读中文原文',
   },
+  gallery: {
+    label: '图片浏览',
+    close: '关闭',
+    next: '下一张',
+    prev: '上一张',
+    modal: '可以使用 ESC 键关闭',
+    error: '图片加载失败，请稍后重试。',
+    imageError: '图片加载失败',
+    elementNotFound: '未找到 HTML 元素',
+    iframeError: '页面加载错误',
+    iterateZoom: '切换缩放级别',
+    toggleThumbs: '缩略图',
+    toggleSlideshow: '幻灯片',
+    toggleFullscreen: '全屏',
+    download: '下载',
+  },
 };
 
 export type Dictionary = typeof zh;

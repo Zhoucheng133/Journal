@@ -6,6 +6,7 @@
       "name": "blog",
       "dependencies": {
         "@astrojs/mdx": "^8.2.0",
+        "@fancyapps/ui": "^6.1.15",
         "@formkit/auto-animate": "^0.11.0",
         "@fortawesome/fontawesome-free": "^7.3.1",
         "@tailwindcss/vite": "^4.3.5",
@@ -102,6 +103,8 @@
     "@emnapi/runtime": ["@emnapi/runtime@1.11.3", "https://registry.npmmirror.com/@emnapi/runtime/-/runtime-1.11.3.tgz", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 
     "@emnapi/wasi-threads": ["@emnapi/wasi-threads@1.2.2", "https://registry.npmmirror.com/@emnapi/wasi-threads/-/wasi-threads-1.2.2.tgz", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA=="],
+
+    "@fancyapps/ui": ["@fancyapps/ui@6.1.15", "https://registry.npmmirror.com/@fancyapps/ui/-/ui-6.1.15.tgz", {}, "sha512-J1w/ZLhkXzMSHZ7Bg1iX7GFA/YkH/Ka+r2HIX4pchwu6PNalfyzzgxghhP92CWlbH4ssV8qYPJ/KQcdRW5TVVw=="],
 
     "@formkit/auto-animate": ["@formkit/auto-animate@0.11.0", "https://registry.npmmirror.com/@formkit/auto-animate/-/auto-animate-0.11.0.tgz", {}, "sha512-UgxBCHi9eh+PvDbuh+E8tLuqIjhewypZ6ueDFSu8cf3BjdGmTUcrt0AGQzKzoZ/TADlX0vS1xQftZpKx084Wpw=="],
 

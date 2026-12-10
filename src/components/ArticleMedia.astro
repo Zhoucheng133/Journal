@@ -16,7 +16,6 @@ walkSync(parse(html), (node, parent) => {
 
 const fragments: string[] = [];
 let cursor = 0;
-let imageCount = 0;
 
 // Preserve all surrounding Markdown output and existing link destinations.
 for (const { node, linked } of images) {
@@ -45,17 +44,10 @@ for (const { node, linked } of images) {
   } else {
     const label = t.media.viewFullSize;
     const description = alt ? label + ' · ' + alt : label;
-    fragments.push('<a class="article-image-frame article-image-link" data-loading draggable="false" data-fancybox="gallery" data-type="image" href="' + src.replaceAll('"', '&quot;') + '" aria-label="' + description.replaceAll('"', '&quot;') + '">' + previewTag + '</a>');
-    imageCount++;
+    fragments.push('<a class="article-image-frame article-image-link" data-loading draggable="false" data-fancybox="gallery" href="' + src.replaceAll('"', '&quot;') + '" aria-label="' + description.replaceAll('"', '&quot;') + '">' + previewTag + '</a>');
   }
   cursor = end;
 }
 fragments.push(html.slice(cursor));
 ---
 <Fragment set:html={fragments.join('')} />
-{imageCount > 0 && <>
-  <link rel="stylesheet" href="/vendor/article-gallery/jquery.fancybox.min.css" />
-  <script is:inline defer src="/vendor/article-gallery/jquery.min.js"></script>
-  <script is:inline defer src="/vendor/article-gallery/jquery.fancybox.min.js"></script>
-  <script is:inline defer src="/vendor/article-gallery/setup.js"></script>
-</>}
