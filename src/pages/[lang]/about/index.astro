@@ -2,6 +2,7 @@
 import { getEntry, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import ArticleMedia from '../../../components/ArticleMedia.astro';
+import ArticleToc from '../../../components/ArticleToc.astro';
 import TranslationNote from '../../../components/TranslationNote.astro';
 import { getDictionary, LOCALES, type Locale } from '../../../i18n';
 import '../../../styles/articles.css';
@@ -18,8 +19,9 @@ if (!entry) {
   throw new Error(`Missing about page content for locale: ${lang}`);
 }
 
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 const title = entry.data.title || t.about.title;
+const hasToc = headings.some(heading => heading.depth <= 3);
 ---
 <Layout {title} {lang} active="about">
   <div class="article-page about-page">
@@ -27,12 +29,20 @@ const title = entry.data.title || t.about.title;
       <a href={`/${lang}/`}>{t.common.home}</a><span aria-hidden="true">/</span>
       <span aria-current="page">{title}</span>
     </nav>
-    <div class="about-body">
-      <h1 class="article-title" tabindex="-1">{title}</h1>
-      {lang === 'en' && <TranslationNote lang={lang} href="/zh/about/" />}
-      <article class="article-prose">
-        <ArticleMedia {lang}><Content /></ArticleMedia>
-      </article>
+    <div class:list={[{ reader: hasToc }]}>
+      <div class="reader-body">
+        <h1 class="article-title" tabindex="-1">{title}</h1>
+        {lang === 'en' && <TranslationNote lang={lang} href="/zh/about/" />}
+        <ArticleToc {headings} label={t.reader.toc} variant="inline" />
+        <article class="article-prose">
+          <ArticleMedia {lang}><Content /></ArticleMedia>
+        </article>
+      </div>
+      {hasToc && <aside>
+        <div class="sidebar">
+          <ArticleToc {headings} label={t.reader.toc} />
+        </div>
+      </aside>}
     </div>
   </div>
 </Layout>
@@ -43,6 +53,5 @@ const title = entry.data.title || t.about.title;
 </script>
 
 <style>
-  .about-body { max-width: 54rem; }
   .article-title { border-bottom: 1px solid var(--line); padding-bottom: 1.3rem; margin-bottom: 1.8rem; }
 </style>
