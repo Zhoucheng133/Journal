@@ -49,6 +49,7 @@ function initArticleGallery() {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   Fancybox.bind('[data-fancybox="gallery"]', {
+    wheel: "close",
     l10n: {
       CLOSE: gallery.close,
       NEXT: gallery.next,
