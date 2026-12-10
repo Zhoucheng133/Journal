@@ -37,6 +37,11 @@ const title = entry.data.title || t.about.title;
   </div>
 </Layout>
 
+<script>
+  import { initArticleImages } from '../../../lib/article-gallery';
+  initArticleImages();
+</script>
+
 <style>
   .about-body { max-width: 54rem; }
   .article-title { border-bottom: 1px solid var(--line); padding-bottom: 1.3rem; margin-bottom: 1.8rem; }
