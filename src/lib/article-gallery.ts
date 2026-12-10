@@ -68,6 +68,7 @@ function initArticleGallery() {
       Lazyload: {
         preload: 0,
       },
+      Thumbs: false,
     },
     ...(reduced ? { showClass: false, hideClass: false } : {}),
     on: {
