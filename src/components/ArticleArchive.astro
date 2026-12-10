@@ -96,6 +96,7 @@ const countries = travel && !category
   .country-header { display:flex; align-items:baseline; gap:.75rem 1rem; margin-bottom:1rem; padding-bottom:.7rem; border-bottom:1px solid var(--line); }
   .country-header h2 { margin:0; font-size:1.1rem; font-weight:700; letter-spacing:-.02em; }
   .destinations { display:grid; grid-template-columns:1fr 1fr; gap:2rem 1.25rem; }
+  @media(min-width:1000px) { .destinations { grid-template-columns:repeat(3,1fr); } }
   .destination-photo { border-radius:9px; }
   .destination img { width:100%; height:auto; aspect-ratio:1.9; object-fit:cover; border-radius:9px; }
   .destination-heading { display:flex; align-items:center; justify-content:space-between; margin-top:.9rem; }
