@@ -13,26 +13,24 @@
     },
     "href": "https://space.bilibili.com/5129395",
     "icon": "bilibili",
-    "tone": "pink",
-    "detail": "-朱珠-"
+    "tone": "pink"
   },
   {
     "name": "osu!",
     "href": "https://osu.ppy.sh/users/11444852",
     "icon": "osu",
-    "tone": "pink",
-    "detail": "zhuzhu19"
+    "tone": "pink"
+  },
+  {
+    "name": "Discord",
+    "href": "https://discord.com/users/911235438201700412",
+    "icon": "discord",
+    "tone": "purple"
   },
   {
     "name": "Docker Hub",
     "href": "https://hub.docker.com/repositories/zhouc1230",
     "icon": "docker",
-    "tone": "blue"
-  },
-  {
-    "name": "Microsoft Store",
-    "href": "https://apps.microsoft.com/search/publisher?name=ZhouCheng",
-    "icon": "microsoft",
     "tone": "blue"
   }
 ]

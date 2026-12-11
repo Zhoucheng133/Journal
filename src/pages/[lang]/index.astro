@@ -2,6 +2,7 @@
 import GitHubIcon from '@fortawesome/fontawesome-free/svgs/brands/github.svg';
 import BilibiliIcon from '@fortawesome/fontawesome-free/svgs/brands/bilibili.svg';
 import DockerIcon from '@fortawesome/fontawesome-free/svgs/brands/docker.svg';
+import DiscordIcon from '@fortawesome/fontawesome-free/svgs/brands/discord.svg';
 import MicrosoftIcon from '@fortawesome/fontawesome-free/svgs/brands/microsoft.svg';
 import GamepadIcon from '@fortawesome/fontawesome-free/svgs/solid/gamepad.svg';
 import Layout from '../../layouts/Layout.astro';
@@ -17,6 +18,7 @@ const socialIcons: Record<SocialIcon, typeof GitHubIcon> = {
   osu: GamepadIcon,
   docker: DockerIcon,
   microsoft: MicrosoftIcon,
+  discord: DiscordIcon,
 };
 
 export function getStaticPaths() {
@@ -277,15 +279,16 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   .travel-feature h3 { font-size: 18px; }
   .profile-neutral { color: var(--ink); background: var(--subtle); }
   .profile-pink { color: var(--pink, #bb4874); background: color-mix(in srgb, #d7518b 12%, var(--surface)); }
+  .profile-purple { color: var(--purple, #7c3aed); background: color-mix(in srgb, #8b5cf6 12%, var(--surface)); }
   .topic, .social small { font: 11px var(--mono); color: var(--muted); }
   .topic { border: 1px solid var(--line); border-radius: 4px; padding: 2px 7px; }
   .row-arrow { color: var(--muted); }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme=light])) .directory-card { background: color-mix(in srgb, var(--tone) 19%, var(--surface)); }
-    :global(:root:not([data-theme=light])) .social { --pink: #f398c0; --blue: #89bddc; }
+    :global(:root:not([data-theme=light])) .social { --pink: #f398c0; --blue: #89bddc; --purple: #c4b5fd; }
   }
   :global([data-theme=dark]) .directory-card { background: color-mix(in srgb, var(--tone) 19%, var(--surface)); }
-  :global([data-theme=dark]) .social { --pink: #f398c0; --blue: #89bddc; }
+  :global([data-theme=dark]) .social { --pink: #f398c0; --blue: #89bddc; --purple: #c4b5fd; }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .primary, .social a, .link-list a, .more {
       transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease, box-shadow .18s ease;

@@ -69,8 +69,8 @@ export const featuredTravel = travel.featured as {
   place: LocalizedText;
 };
 
-export type SocialTone = 'neutral' | 'pink' | 'blue';
-export type SocialIcon = 'github' | 'bilibili' | 'osu' | 'docker' | 'microsoft';
+export type SocialTone = 'neutral' | 'pink' | 'blue' | 'purple';
+export type SocialIcon = 'github' | 'bilibili' | 'osu' | 'docker' | 'microsoft' | 'discord';
 
 export interface SocialProfile {
   /** Same text in both languages, or a localized name. */
