@@ -4,7 +4,6 @@ import BilibiliIcon from '@fortawesome/fontawesome-free/svgs/brands/bilibili.svg
 import DockerIcon from '@fortawesome/fontawesome-free/svgs/brands/docker.svg';
 import DiscordIcon from '@fortawesome/fontawesome-free/svgs/brands/discord.svg';
 import MicrosoftIcon from '@fortawesome/fontawesome-free/svgs/brands/microsoft.svg';
-import GamepadIcon from '@fortawesome/fontawesome-free/svgs/solid/gamepad.svg';
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import { featuredDocs, featuredTravel, sections, socialProfiles, type SocialIcon } from '../../data';
@@ -12,10 +11,9 @@ import { getArticles } from '../../lib/articles';
 import { getProjects } from '../../lib/projects';
 import { getDictionary, LOCALES, type Locale } from '../../i18n';
 
-const socialIcons: Record<SocialIcon, typeof GitHubIcon> = {
+const socialIcons: Partial<Record<SocialIcon, typeof GitHubIcon>> = {
   github: GitHubIcon,
   bilibili: BilibiliIcon,
-  osu: GamepadIcon,
   docker: DockerIcon,
   microsoft: MicrosoftIcon,
   discord: DiscordIcon,
@@ -62,6 +60,7 @@ const profiles = socialProfiles.map(profile => ({
   ...profile,
   name: typeof profile.name === 'string' ? profile.name : profile.name[lang],
   Icon: socialIcons[profile.icon],
+  image: profile.icon === 'osu' ? '/journal/osu.png' : undefined,
 }));
 const socialHasFeatureRow = socialProfiles.length % 2 === 1;
 ---
@@ -84,7 +83,9 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
         {profiles.map(profile => (
           <a href={profile.href} target="_blank" rel="me noopener noreferrer">
             <span class={'glyph profile-' + profile.tone}>
-              <profile.Icon width="19" height="19" aria-hidden="true" />
+              {profile.image
+                ? <img class="glyph-img" src={profile.image} alt="" width="25" height="25" aria-hidden="true" style="width: 25px; height: 25px" />
+                : profile.Icon && <profile.Icon width="19" height="19" aria-hidden="true" />}
             </span>
             <strong>{profile.name}</strong>
             {profile.detail && <small>{profile.detail}</small>}
@@ -237,6 +238,7 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   .link-list a:is(:hover, :focus-visible) { background: var(--subtle); color: var(--accent); }
   .link-list strong { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; }
   .glyph { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 6px; }
+  .glyph-img { width: 19px; height: 19px; display: block; object-fit: contain; }
   .note-icon { color: var(--accent); background: color-mix(in srgb, var(--orange) 9%, var(--surface)); }
   .social { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .social a {
