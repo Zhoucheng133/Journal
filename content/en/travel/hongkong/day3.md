@@ -109,7 +109,7 @@ As far as I remember, many racetracks have a circular finish line—I’m not su
 
 First, there was a horse display. The horses were led around an area next to the grandstand for a few laps. I guess this was meant to let the audience get a good look at their condition.
 
-Hey, I spotted a dappled gray horse! I wonder if any of you have seen *Ashikabi Cinderella*? I quite like it; it was after watching that show that I learned this coat color is called “dappled gray.”
+Hey, I spotted a gray horse! I wonder if any of you have seen *Cinderella Gray*? I quite like it; it was after watching that anime that I learned this color is called “Ashige” (Gray horse in Japanese)
 
 ![Display 1](/content/travel/hongkong/day3/DSC_0578.webp)
 
