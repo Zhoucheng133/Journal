@@ -8,7 +8,7 @@ export interface SearchEntry {
 
 export function searchEntries(entries: SearchEntry[], query: string) {
   const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  if (!words.length) return entries.slice(0, 5);
+  if (!words.length) return entries.slice(0, 6);
 
   const matches = [];
   for (const entry of entries) {
