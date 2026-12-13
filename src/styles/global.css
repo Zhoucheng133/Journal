@@ -16,7 +16,11 @@
 }
 :root[data-theme=dark] { color-scheme:dark; --bg:#1e201e; --surface:#272925; --ink:#f2f0e7; --muted:#b5b6aa; --line:#44473e; --accent:#ffa471; --orange:#f78650; --subtle:#2b2e29; --dots:#616052; }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none;}
+input,textarea{-webkit-user-select:text;user-select:text}
+/* The document content itself stays selectable; everything else (chrome, navigation, listings) is not. */
+.article-title,.article-prose{-webkit-user-select:text;user-select:text}
+.article-prose button{-webkit-user-select:none;user-select:none}
 a{color:inherit;text-decoration:none}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
