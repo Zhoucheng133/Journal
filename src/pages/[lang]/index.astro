@@ -159,7 +159,22 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
     align-items: center;
     gap: clamp(24px, 5vw, 80px);
     padding-block: clamp(36px, 4.7vw, 66px);
+    position: relative;
   }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    right: min(2vw, 24px);
+    width: min(420px, 42vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--orange) var(--hero-glow, 16%), transparent), transparent 68%);
+    filter: blur(2px);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero > * { position: relative; z-index: 1; }
   .eyebrow {
     display: flex;
     align-items: center;
@@ -210,19 +225,6 @@ const socialHasFeatureRow = socialProfiles.length % 2 === 1;
   .tone-travel { --tint: #e4ecdc; --tone: #648357; }
   .tone-projects { --tint: #eae4ef; --tone: #867298; }
   .tone-sponsor { --tint: #f7e6d9; --tone: #ad704f; }
-  .directory-card::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 7px;
-    left: 8px;
-    width: 96px;
-    height: 75px;
-    background-image: radial-gradient(var(--tone) .7px, transparent .8px);
-    background-size: 5px 5px;
-    opacity: .16;
-    mask-image: radial-gradient(ellipse, black, transparent 74%);
-  }
   .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
   .card-top img { width: 78px; height: 62px; image-rendering: pixelated; margin: -1px 0 8px -5px; }
   .card-arrow { color: var(--tone); margin: 2px -3px 0 0; }

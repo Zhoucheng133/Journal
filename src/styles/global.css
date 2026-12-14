@@ -7,16 +7,29 @@
   color-scheme: light;
   --page-title-size:32px;
   --bg:#faf9f6; --surface:#fffefa; --ink:#262722; --muted:#696a62; --line:#deded5;
-  --accent:#bb501e; --orange:#e16a33; --subtle:#efeee7; --dots:#d2cbbd;
+  --accent:#bb501e; --orange:#e16a33; --subtle:#efeee7;
+  --glow-warm:#f3dcc8; --glow-sage:#dde7d2; --glow-accent:#f6e8d8;
+  --hero-glow:16%;
   --body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
   --mono:'IBM Plex Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;
 }
 @media(prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) { color-scheme:dark; --bg:#1e201e; --surface:#272925; --ink:#f2f0e7; --muted:#b5b6aa; --line:#44473e; --accent:#ffa471; --orange:#f78650; --subtle:#2b2e29; --dots:#616052; }
+  :root:not([data-theme=light]) { color-scheme:dark; --bg:#1e201e; --surface:#272925; --ink:#f2f0e7; --muted:#b5b6aa; --line:#44473e; --accent:#ffa471; --orange:#f78650; --subtle:#2b2e29; --glow-warm:#4c3728; --glow-sage:#303b30; --glow-accent:#42312a; --hero-glow:21%; }
 }
-:root[data-theme=dark] { color-scheme:dark; --bg:#1e201e; --surface:#272925; --ink:#f2f0e7; --muted:#b5b6aa; --line:#44473e; --accent:#ffa471; --orange:#f78650; --subtle:#2b2e29; --dots:#616052; }
+:root[data-theme=dark] { color-scheme:dark; --bg:#1e201e; --surface:#272925; --ink:#f2f0e7; --muted:#b5b6aa; --line:#44473e; --accent:#ffa471; --orange:#f78650; --subtle:#2b2e29; --glow-warm:#4c3728; --glow-sage:#303b30; --glow-accent:#42312a; --hero-glow:21%; }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;
+  -webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none;
+  position:relative;min-height:100svh;isolation:isolate;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 58% 42% at 6% -6%, color-mix(in srgb, var(--glow-warm) 92%, transparent), transparent 72%),
+    radial-gradient(ellipse 42% 36% at 92% 2%, color-mix(in srgb, var(--glow-sage) 90%, transparent), transparent 74%),
+    radial-gradient(ellipse 46% 34% at 72% 88%, color-mix(in srgb, var(--glow-accent) 78%, transparent), transparent 76%);
+}
 input,textarea{-webkit-user-select:text;user-select:text}
 /* The document content itself stays selectable; everything else (chrome, navigation, listings) is not. */
 .article-title,.article-prose{-webkit-user-select:text;user-select:text}
