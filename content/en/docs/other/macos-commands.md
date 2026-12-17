@@ -1,7 +1,7 @@
 ---
 title: "Common Mac Commands"
 order: 2
-hash: 77958eb8e4486f0be709f04cfe5a322234cfaed68ab72af09f7345356ac03c5c
+hash: 4abda4089029c72ed02b2fe4f885e0d0ad70955411b1526409a87868352bd9f7
 ---
 
 ## Configure Terminal Proxy
@@ -37,8 +37,6 @@ function proxy() {
         echo "Usage: proxy {on|off}"
     fi
 }
-
-alias proxy='proxy'
 ```
 
 ## View IP Addresses

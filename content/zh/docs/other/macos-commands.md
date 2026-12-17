@@ -34,8 +34,6 @@ function proxy() {
         echo "Usage: proxy {on|off}"
     fi
 }
-
-alias proxy='proxy'
 ```
 
 ## 查看IP地址
