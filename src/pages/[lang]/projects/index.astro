@@ -61,7 +61,20 @@ const platformIcons = {
                   data-keywords={[project.name, project.framework, project.detail.cn, project.detail.en, ...(project.components ?? []).map(component => `${component.name} ${component.framework}`)].join(' ').toLowerCase()}>
                   <div class="entry-header">
                     <img src={project.icon} alt="" width="44" height="44" loading="lazy" draggable="false" />
-                    <div class="entry-heading"><h3><a href={project.github}>{project.name}</a></h3><p class="framework">{project.framework}</p></div>
+                    <div class="entry-heading">
+                      <h3>
+                        <a href={project.github}>{project.name}</a>
+                        {project.ai && <span class="ai-badge" title={t.projects.aiBuiltHint} aria-label={t.projects.aiBuiltHint}>
+                          <svg class="ai-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+                            <path d="M20 3v4"/>
+                            <path d="M22 5h-4"/>
+                          </svg>
+                          <span>{t.projects.aiBuilt}</span>
+                        </span>}
+                      </h3>
+                      <p class="framework">{project.framework}</p>
+                    </div>
                     {project.platform.length > 0 && <div class="platform-icons">
                       {project.platform.map(platform => (
                         <svg role="img" aria-label={t.projects[platform]} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -274,6 +287,9 @@ const platformIcons = {
   .platform-icons { display:flex; flex-shrink:0; align-self:flex-start; gap:.35rem; margin-left:auto; color:var(--muted); }
   .entry-header img { width:44px; height:44px; border-radius:9px; object-fit:contain; flex-shrink:0; }
   h3 { font-weight:650; font-size:1.05rem; line-height:1.2; margin:0; letter-spacing:-.025em; }
+  h3 a { vertical-align:middle; }
+  .ai-badge { display:inline-flex; align-items:center; gap:.25rem; margin-left:.4rem; padding:.12rem .4rem; border:1px solid color-mix(in srgb,var(--accent) 45%,transparent); border-radius:999px; background:color-mix(in srgb,var(--accent) 10%,transparent); color:var(--accent); font:600 .6rem/1.3 ui-monospace,monospace; letter-spacing:.01em; white-space:nowrap; vertical-align:middle; cursor:help; }
+  .ai-badge-icon { width:.85rem; height:.85rem; flex-shrink:0; }
   .framework { margin:.25rem 0 0; color:var(--muted); font: .7rem/1.2 ui-monospace,monospace; }
   .description { font-size:.87rem; line-height:1.6; color:var(--muted); margin:0 0 .6rem; }
   .extra { margin:.2rem 0 .8rem; }

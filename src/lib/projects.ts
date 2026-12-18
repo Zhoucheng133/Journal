@@ -18,6 +18,7 @@ interface CatalogProject {
   type: Exclude<ProjectCategory, 'deprecated'>;
   components?: { name: string; framework: string; github: string }[];
   detail: { en: string; cn: string };
+  ai?: boolean;
 }
 
 export function getProjects(lang: Locale) {
@@ -26,6 +27,7 @@ export function getProjects(lang: Locale) {
     const category: ProjectCategory = project.deprecated ? 'deprecated' : project.type;
     return {
       ...project,
+      ai: project.ai ?? false,
       id,
       category,
       description: project.detail[lang === 'zh' ? 'cn' : 'en'],

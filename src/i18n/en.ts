@@ -90,6 +90,8 @@ export const en = {
     search: 'Search by name, description, or framework',
     components: 'Components',
     language: 'Supported languages',
+    aiBuilt: 'Vibe Coding',
+    aiBuiltHint: 'Built with vibe coding',
     noResults: 'No matching projects.',
     reset: 'Clear filters',
     total: 'projects',

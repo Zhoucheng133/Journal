@@ -93,6 +93,8 @@ export const zh = {
     search: '按名称、描述或框架搜索',
     components: '子组件',
     language: '支持语言',
+    aiBuilt: 'Vibe Coding',
+    aiBuiltHint: '该项目由 Vibe Coding 完成',
     noResults: '没有匹配的项目。',
     reset: '清除筛选',
     total: '个项目',
