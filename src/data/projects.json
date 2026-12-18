@@ -25,7 +25,8 @@
     "detail": {
       "en": "Subsonic & Navidrome based Music Player",
       "cn": "基于 Subsonic & Navidrome 的音乐播放器"
-    }
+    },
+    "ai": false
   },
   {
     "name": "netPlayer Mobile",
@@ -53,7 +54,8 @@
     "detail": {
       "en": "Subsonic & Navidrome based Music Player For Mobile",
       "cn": "基于 Subsonic & Navidrome 的音乐播放器 (移动端)"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Sharer",
@@ -86,7 +88,8 @@
     "detail": {
       "en": "File Sharing Tool",
       "cn": "文件共享工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Sharer Mobile",
@@ -118,7 +121,8 @@
     "detail": {
       "en": "File Sharing Tool For Mobile",
       "cn": "文件共享工具 (移动端)"
-    }
+    },
+    "ai": false
   },
   {
     "name": "DAV Server",
@@ -146,7 +150,8 @@
     "detail": {
       "en": "A Tool for Launching WebDAV with an App",
       "cn": "使用 App 启动 WebDAV 的工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "BitFlow",
@@ -176,7 +181,8 @@
     "detail": {
       "en": "Download Manager For qBittorrent, Aria and Transmission",
       "cn": "支持qBittorrent, Aria 和 Transmission的下载管理工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Server Express",
@@ -213,7 +219,8 @@
     "detail": {
       "en": "A Simple and Quick SFTP Client",
       "cn": "一个简单快捷的SFTP客户端"
-    }
+    },
+    "ai": false
   },
   {
     "name": "EXIF Helper",
@@ -250,7 +257,8 @@
     "detail": {
       "en": "EXIF Editor & Watermark Tool",
       "cn": "EXIF编辑处理 & EXIF水印添加工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "PhotoArchiver",
@@ -278,7 +286,29 @@
     "detail": {
       "en": "Make Photos Grouped by Datetime",
       "cn": "按拍摄时间归档照片工具"
-    }
+    },
+    "ai": false
+  },
+  {
+    "name": "KeyBox",
+    "github": "https://github.com/Zhoucheng133/KeyBox",
+    "icon": "/apps/keybox.svg",
+    "language": [
+      "en-us",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "framework": "Tauri",
+    "platform": [
+      "d"
+    ],
+    "deprecated": false,
+    "type": "application",
+    "detail": {
+      "en": "Password Manager",
+      "cn": "密码管理器"
+    },
+    "ai": true
   },
   {
     "name": "FaceDetector",
@@ -306,7 +336,8 @@
     "detail": {
       "en": "Face Detect Tool",
       "cn": "人脸检测工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "MusicDL GUI (PyQt ver.)",
@@ -319,12 +350,13 @@
     "platform": [
       "d"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "application",
     "detail": {
       "en": "Music Download Tool",
       "cn": "音乐下载工具 (PyQt)"
-    }
+    },
+    "ai": false
   },
   {
     "name": "MusicDL GUI (Tauri ver.)",
@@ -349,7 +381,8 @@
     "detail": {
       "en": "Music Download Tool",
       "cn": "音乐下载工具 (Tauri)"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Gamma Setter",
@@ -379,7 +412,8 @@
     "detail": {
       "en": "Gamma Adjustment Tool",
       "cn": "显示器伽马值调节工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "toWebp",
@@ -404,7 +438,8 @@
     "detail": {
       "en": "Convert Image to Webp Tool",
       "cn": "图片转 WebP 工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "One Loop",
@@ -424,7 +459,8 @@
     "detail": {
       "en": "Loop an Audio",
       "cn": "音频单曲循环工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "GPS Tracker",
@@ -444,7 +480,8 @@
     "detail": {
       "en": "A GPS Tool",
       "cn": "GPS 追踪工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Deface GUI",
@@ -462,7 +499,8 @@
     "detail": {
       "en": "Deface GUI Helper",
       "cn": "Deface GUI 辅助工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Whisper GUI",
@@ -480,7 +518,8 @@
     "detail": {
       "en": "Whisper GUI Helper",
       "cn": "Whisper GUI 辅助工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "GitPack",
@@ -506,7 +545,8 @@
     "detail": {
       "en": "Pack Git Repo Without Ignores",
       "cn": "打包无视忽略规则的 Git 仓库工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "HEIC Converter",
@@ -534,7 +574,8 @@
     "detail": {
       "en": "HEIC & HEIF Convert Tool",
       "cn": "HEIC & HEIF 转换工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Subs",
@@ -554,7 +595,8 @@
     "detail": {
       "en": "Multi Subtitles Burning Tool",
       "cn": "多字幕烧录工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "pyftp GUI",
@@ -572,7 +614,8 @@
     "detail": {
       "en": "pyftpdlib GUI Helper",
       "cn": "pyftpdlib 图形化辅助工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "FFmpeg GUI",
@@ -592,7 +635,8 @@
     "detail": {
       "en": "FFmpeg GUI Helper",
       "cn": "FFmpeg 图形化辅助工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "JSON Editor",
@@ -603,14 +647,15 @@
     "platform": [
       "d"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "application",
     "detail": {
       "en": "JSON Editor",
       "cn": "JSON编辑器"
     },
     "github": "https://github.com/Zhoucheng133/JSON-Editor",
-    "icon": "/apps/json.png"
+    "icon": "/apps/json.png",
+    "ai": false
   },
   {
     "name": "EasyChat",
@@ -628,7 +673,8 @@
     "detail": {
       "en": "OpenAPI Client",
       "cn": "OpenAPI 客户端"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Virtual Directory",
@@ -653,7 +699,8 @@
     "detail": {
       "en": "[Split to Sharer and DAV Server]",
       "cn": "[已拆分为 Sharer 和 DAV Server]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Aria UI",
@@ -679,7 +726,8 @@
     "detail": {
       "en": "[Migrate to BitFlow]",
       "cn": "[迁移到 BitFlow]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Anime Update Panel",
@@ -697,7 +745,8 @@
     "detail": {
       "en": "[Migrate to Anime Helper]",
       "cn": "[迁移到 Anime Helper]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "CHFS-GUI",
@@ -715,7 +764,8 @@
     "detail": {
       "en": "[Split to Sharer and DAV Server]",
       "cn": "[已拆分为 Sharer 和 DAV Server]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Anime Helper",
@@ -740,7 +790,8 @@
     "detail": {
       "en": "Animation Follow & Download Tool",
       "cn": "一个追番和下载番剧的工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Jackett Helper",
@@ -765,7 +816,8 @@
     "detail": {
       "en": "Add Task to Aria from Jackett",
       "cn": "从 Jackett 添加任务到 Aria"
-    }
+    },
+    "ai": false
   },
   {
     "name": "SHT Viz",
@@ -779,7 +831,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "service",
     "components": [
       {
@@ -791,7 +843,8 @@
     "detail": {
       "en": "SHT-based Environmental Monitoring System",
       "cn": "基于 SHT 的环境监测系统"
-    }
+    },
+    "ai": false
   },
   {
     "name": "MusicDL Web",
@@ -804,7 +857,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "service",
     "components": [
       {
@@ -816,7 +869,8 @@
     "detail": {
       "en": "Music Download Tool for Web",
       "cn": "网页端音乐下载工具"
-    }
+    },
+    "ai": false
   },
   {
     "name": "netPlayer Web",
@@ -843,7 +897,8 @@
     "detail": {
       "en": "Subsonic & Navidrome based Music Player For PWA",
       "cn": "基于 Subsonic & Navidrome 的音乐播放器 (PWA)"
-    }
+    },
+    "ai": false
   },
   {
     "name": "LocalSocks",
@@ -857,7 +912,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "service",
     "components": [
       {
@@ -869,7 +924,8 @@
     "detail": {
       "en": "Deploy Socks5 overTLS with Docker",
       "cn": "使用 Docker 部署 Socks5 overTLS"
-    }
+    },
+    "ai": false
   },
   {
     "name": "DAV with Docker",
@@ -883,7 +939,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "service",
     "components": [
       {
@@ -895,7 +951,8 @@
     "detail": {
       "en": "Deploy WebDAV Server with Docker",
       "cn": "使用 Docker 部署 WebDAV 服务端"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Index Page",
@@ -920,7 +977,8 @@
     "detail": {
       "en": "Server Index Page",
       "cn": "服务器导航主页"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Monitor",
@@ -945,7 +1003,8 @@
     "detail": {
       "en": "[Migrate to Server Status]",
       "cn": "[迁移到 Server Status]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "MultiCash",
@@ -970,7 +1029,8 @@
     "detail": {
       "en": "Bank Card Management",
       "cn": "银行卡管理"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Mikan Helper",
@@ -995,7 +1055,8 @@
     "detail": {
       "en": "[Migrate to Anime Helper]",
       "cn": "[迁移到 Anime Helper]"
-    }
+    },
+    "ai": false
   },
   {
     "name": "Aria Linker",
@@ -1011,7 +1072,8 @@
     "detail": {
       "en": "Tampermonkey Script that Add Task to Aria",
       "cn": "添加任务到 Aria 的油猴脚本"
-    }
+    },
+    "ai": false
   },
   {
     "name": "qBit Linker",
@@ -1027,7 +1089,8 @@
     "detail": {
       "en": "Tampermonkey Script that Add Task to qBit",
       "cn": "添加任务到 qBit 的油猴脚本"
-    }
+    },
+    "ai": false
   },
   {
     "name": "LiveBG",
@@ -1043,6 +1106,7 @@
     "detail": {
       "en": "netPlayer OBS Live Background",
       "cn": "netPlayer OBS 直播背景"
-    }
+    },
+    "ai": false
   }
 ]
