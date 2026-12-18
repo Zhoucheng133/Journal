@@ -350,13 +350,13 @@
     "platform": [
       "d"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "application",
     "detail": {
       "en": "Music Download Tool",
       "cn": "音乐下载工具 (PyQt)"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "MusicDL GUI (Tauri ver.)",
@@ -647,7 +647,7 @@
     "platform": [
       "d"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "application",
     "detail": {
       "en": "JSON Editor",
@@ -655,7 +655,7 @@
     },
     "github": "https://github.com/Zhoucheng133/JSON-Editor",
     "icon": "/apps/json.png",
-    "ai": false
+    "ai": true
   },
   {
     "name": "EasyChat",
@@ -831,7 +831,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "service",
     "components": [
       {
@@ -844,7 +844,7 @@
       "en": "SHT-based Environmental Monitoring System",
       "cn": "基于 SHT 的环境监测系统"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "MusicDL Web",
@@ -857,7 +857,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "service",
     "components": [
       {
@@ -870,7 +870,7 @@
       "en": "Music Download Tool for Web",
       "cn": "网页端音乐下载工具"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "netPlayer Web",
@@ -912,7 +912,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "service",
     "components": [
       {
@@ -925,7 +925,7 @@
       "en": "Deploy Socks5 overTLS with Docker",
       "cn": "使用 Docker 部署 Socks5 overTLS"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "DAV with Docker",
@@ -939,7 +939,7 @@
     "platform": [
       "s"
     ],
-    "deprecated": true,
+    "deprecated": false,
     "type": "service",
     "components": [
       {
@@ -952,7 +952,7 @@
       "en": "Deploy WebDAV Server with Docker",
       "cn": "使用 Docker 部署 WebDAV 服务端"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "Index Page",
