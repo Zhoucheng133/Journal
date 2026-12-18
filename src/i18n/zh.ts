@@ -57,7 +57,7 @@ export const zh = {
       docsMeta: (count: number) => `${count} 篇笔记`,
       travelNote: '用文字和照片记录旅途',
       travelMeta: (count: number) => `${count} 个目的地`,
-      projectsNote: '自己动手做的应用与工具',
+      projectsNote: '开发的一些应用与工具',
       projectsMeta: (count: number) => `${count} 个项目`,
       sponsorNote: '请我喝杯咖啡，支持创作',
       sponsorMeta: '支持作者',
