@@ -89,7 +89,7 @@
       "en": "File Sharing Tool",
       "cn": "文件共享工具"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "Sharer Mobile",
@@ -122,7 +122,7 @@
       "en": "File Sharing Tool For Mobile",
       "cn": "文件共享工具 (移动端)"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "DAV Server",
