@@ -18,7 +18,16 @@ button, select, input {
   border: 1px solid #dce0e5; padding: 0 12px; height: 38px; min-width: 0;
 }
 select, button { cursor: pointer }
-select { padding-right: 8px }
+select {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23575e67' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+@media (forced-colors: active) {
+  select { appearance: auto; background-image: none }
+}
 svg {
   width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7;
   stroke-linecap: round; stroke-linejoin: round; display: block;
@@ -27,7 +36,7 @@ button, a, nav, .wrap, .heading, .state, .platform, #tools, #filters, .bar, .loc
   display: flex; align-items: center; gap: 7px;
 }
 button { justify-content: center; font-weight: 500; white-space: nowrap }
-button:hover, select:hover { background: #f3f4f6 }
+button:hover, select:hover { background-color: #f3f4f6 }
 button.primary { color: white; background: #24272c; border-color: transparent; padding: 0 16px }
 button.primary:hover { background: #40434a }
 :focus-visible { outline: 2px solid #e97739; outline-offset: 2px }
