@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { journal } from './scripts/admin/plugin.mjs';
 import mdx from '@astrojs/mdx';
 import tailwindcss from '@tailwindcss/vite';
 import { unified } from '@astrojs/markdown-remark';
@@ -15,5 +16,5 @@ export default defineConfig({
       langAlias: { conf: 'text', entitlements: 'xml' },
     },
   },
-  vite: { plugins: [tailwindcss()] },
+  vite: { plugins: [journal(), tailwindcss()] },
 });

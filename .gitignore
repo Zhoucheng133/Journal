@@ -26,3 +26,8 @@ test
 
 # Local translation model and native Python dependencies
 .translations/
+
+# SQLite transaction files
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm

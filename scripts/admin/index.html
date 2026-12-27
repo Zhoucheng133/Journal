@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>内容管理 · Journal</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script type="module" src="/admin/admin.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="/admin/"><img src="/favicon.svg" width="34" height="34" alt="">Journal</a>
+    <nav aria-label="内容管理">
+      <a href="#projects"><span data-icon="box"></span>开发项目</a>
+      <a href="#travel"><span data-icon="map"></span>游记</a>
+      <a href="#featured"><span data-icon="star"></span>首页推荐</a>
+    </nav>
+    <span class="local"><i></i>本地开发</span>
+    <a class="visit" href="/zh/" target="_blank" rel="noopener">查看站点<span data-icon="external"></span></a>
+  </div></header>
+  <main class="wrap">
+    <div class="heading">
+      <h1></h1><span id="count"></span>
+      <button id="create" class="primary" hidden></button>
+    </div>
+    <section class="panel">
+      <div id="tools" hidden>
+        <label class="search"><span data-icon="search"></span><input id="query" type="search" autocomplete="off"><kbd>/</kbd></label>
+        <div id="filters">
+          <select id="type" aria-label="项目类型">
+            <option value="">全部类型</option><option value="application">应用</option>
+            <option value="service">服务</option><option value="script">脚本</option>
+          </select>
+          <select id="status" aria-label="项目状态">
+            <option value="">全部状态</option><option value="active">维护中</option><option value="deprecated">已弃用</option>
+          </select>
+        </div>
+      </div>
+      <div id="list">正在加载…</div>
+    </section>
+  </main>
+  <dialog aria-labelledby="editor-title">
+    <form id="editor" autocomplete="off">
+      <div class="bar"><h2 id="editor-title"></h2><button type="button" data-action="cancel" aria-label="关闭" data-icon="close"></button></div>
+      <div id="fields"></div>
+      <div id="error" role="alert"></div>
+      <div class="bar actions">
+        <button type="button" id="remove" data-action="delete"><span data-icon="trash"></span>删除</button>
+        <button type="button" data-action="cancel">取消</button>
+        <button class="primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+  <datalist id="icons"></datalist>
+  <datalist id="photos"></datalist>
+  <p id="toast" role="status" hidden></p>
+</body>
+</html>

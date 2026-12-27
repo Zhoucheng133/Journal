@@ -2,7 +2,7 @@ import type { Locale } from '../i18n/config';
 import site from './site.json';
 import dev from './dev.json';
 import social from './social.json';
-import travel from './travel.json';
+import catalog from 'virtual:journal';
 
 /** UI language metadata, nav sections and site-wide constants. */
 export type SectionId = 'docs' | 'travel' | 'projects' | 'sponsor';
@@ -36,20 +36,9 @@ export const featuredDocs = dev.featured as string[];
 
 export type LocalizedText = { zh: string; en: string };
 
-export interface TravelDay {
-  slug: string;
-  cover?: string;
-}
-
-export interface TravelDestination {
-  slug: string;
-  title: LocalizedText;
-  country: LocalizedText;
-  cover?: string;
-  days: TravelDay[];
-}
-
-export const travelDestinations = travel.destinations as TravelDestination[];
+export const travelDestinations = catalog.travel.destinations;
+export type TravelDestination = (typeof travelDestinations)[number];
+export type TravelDay = TravelDestination['days'][number];
 const destinationsBySlug = new Map(travelDestinations.map(destination => [destination.slug, destination]));
 
 export function getTravelDestination(slug: string): TravelDestination | undefined {
@@ -60,14 +49,7 @@ export function getTravelDay(destinationSlug: string, daySlug: string): TravelDa
   return getTravelDestination(destinationSlug)?.days.find(day => day.slug === daySlug);
 }
 
-export const featuredTravel = travel.featured as {
-  destination: string;
-  day: string;
-  cover: string;
-  alt: LocalizedText;
-  title: LocalizedText;
-  place: LocalizedText;
-};
+export const featuredTravel = catalog.travel.featured;
 
 export type SocialTone = 'neutral' | 'pink' | 'blue' | 'purple';
 export type SocialIcon = 'github' | 'bilibili' | 'osu' | 'docker' | 'microsoft' | 'discord';
