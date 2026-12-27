@@ -258,7 +258,7 @@
       "en": "EXIF Editor & Watermark Tool",
       "cn": "EXIF编辑处理 & EXIF水印添加工具"
     },
-    "ai": false
+    "ai": true
   },
   {
     "name": "PhotoArchiver",
