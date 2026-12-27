@@ -609,7 +609,7 @@
     "platform": [
       "d"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "application",
     "detail": {
       "en": "pyftpdlib GUI Helper",
@@ -641,7 +641,8 @@
   {
     "name": "JSON Editor",
     "language": [
-      "zh-cn"
+      "zh-cn",
+      "en-us"
     ],
     "framework": "Tauri",
     "platform": [
@@ -668,7 +669,7 @@
     "platform": [
       "d"
     ],
-    "deprecated": false,
+    "deprecated": true,
     "type": "application",
     "detail": {
       "en": "OpenAPI Client",
