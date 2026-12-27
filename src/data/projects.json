@@ -3,7 +3,6 @@
     "name": "netPlayer",
     "github": "https://github.com/Zhoucheng133/netPlayer-Next",
     "icon": "/apps/netplayer.svg",
-    "msstore": "https://apps.microsoft.com/detail/9nfmtfpz1zct?referrer=appbadge&mode=direct",
     "language": [
       "de-de",
       "en-us",
@@ -61,7 +60,6 @@
     "name": "Sharer",
     "github": "https://github.com/Zhoucheng133/Sharer-App",
     "icon": "/apps/sharer.svg",
-    "msstore": "https://apps.microsoft.com/detail/9n4xj4w1ch2h?referrer=appbadge&mode=direct",
     "language": [
       "en-us",
       "zh-cn",
@@ -128,7 +126,6 @@
     "name": "DAV Server",
     "github": "https://github.com/Zhoucheng133/DAV-Server",
     "icon": "/apps/dav.svg",
-    "msstore": "https://apps.microsoft.com/detail/9nh45rp8h8rl?referrer=appbadge&mode=direct",
     "language": [
       "en-us",
       "zh-cn",
@@ -158,7 +155,6 @@
     "github": "https://github.com/Zhoucheng133/BitFlow",
     "icon": "/apps/bitflow.png",
     "appstore": "https://apps.apple.com/us/app/bitflow-app/id6818530251",
-    "msstore": "https://apps.microsoft.com/detail/9np0mgsll0zf?referrer=appbadge&mode=direct",
     "language": [
       "de-de",
       "en-us",
@@ -188,7 +184,6 @@
     "name": "Server Express",
     "github": "https://github.com/Zhoucheng133/Server-Express",
     "appstore": "https://apps.apple.com/us/app/server-express/id6818531674",
-    "msstore": "https://apps.microsoft.com/detail/9nxl2mp4v7mz?",
     "icon": "/apps/server_express.svg",
     "language": [
       "de-de",
@@ -226,7 +221,6 @@
     "name": "EXIF Helper",
     "github": "https://github.com/Zhoucheng133/EXIF-Helper",
     "icon": "/apps/exif.svg",
-    "msstore": "https://apps.microsoft.com/detail/9p6389wjjj8k?referrer=appbadge&mode=direct",
     "appstore": "https://apps.apple.com/us/app/exif-helper/id6817382650",
     "language": [
       "de-de",
@@ -264,7 +258,6 @@
     "name": "PhotoArchiver",
     "github": "https://github.com/Zhoucheng133/Photo-Archiver",
     "icon": "/apps/photo_archiver.svg",
-    "msstore": "https://apps.microsoft.com/detail/9p1wgv9bxbtv?referrer=appbadge&mode=direct",
     "language": [
       "en-us",
       "zh-cn",
@@ -314,7 +307,6 @@
     "name": "FaceDetector",
     "github": "https://github.com/Zhoucheng133/FaceDetector-App",
     "icon": "/apps/facedetector.svg",
-    "msstore": "https://apps.microsoft.com/detail/9pmcvnr610td?referrer=appbadge&mode=direct",
     "language": [
       "en-us",
       "zh-cn",
@@ -525,7 +517,6 @@
     "name": "GitPack",
     "github": "https://github.com/Zhoucheng133/GitPack",
     "icon": "/apps/gitpack.svg",
-    "msstore": "https://apps.microsoft.com/detail/9mvxm8b9ljz1",
     "language": [
       "zh-cn"
     ],
@@ -563,7 +554,6 @@
     ],
     "deprecated": false,
     "type": "application",
-    "msstore": "https://apps.microsoft.com/detail/9ppfngbt79dv",
     "components": [
       {
         "name": "Core",
@@ -641,8 +631,8 @@
   {
     "name": "JSON Editor",
     "language": [
-      "zh-cn",
-      "en-us"
+      "en-us",
+      "zh-cn"
     ],
     "framework": "Tauri",
     "platform": [
@@ -980,6 +970,34 @@
       "cn": "服务器导航主页"
     },
     "ai": false
+  },
+  {
+    "name": "Indexer",
+    "github": "https://github.com/Zhoucheng133/Indexer",
+    "icon": "/apps/indexer.svg",
+    "language": [
+      "en-us",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "framework": "Fiber",
+    "platform": [
+      "s"
+    ],
+    "deprecated": false,
+    "type": "service",
+    "detail": {
+      "en": "Server Index Page",
+      "cn": "服务器导航主页"
+    },
+    "ai": true,
+    "components": [
+      {
+        "name": "WebUI",
+        "framework": "Vue",
+        "github": "https://github.com/Zhoucheng133/Indexer_Web"
+      }
+    ]
   },
   {
     "name": "Monitor",
