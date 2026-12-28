@@ -1,0 +1,105 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import { sections } from '../data';
+import { LOCALES, DEFAULT_LOCALE, localeMeta } from '../i18n';
+
+const copy = {
+  zh: {
+    title: '页面不存在',
+    message: '这个页面可能已被移动或删除，也可能是网址有误。',
+    home: '返回首页',
+  },
+  en: {
+    title: 'Page not found',
+    message: 'The page may have moved, or the address may be incorrect.',
+    home: 'Back to home',
+  },
+};
+const languages = LOCALES.map(id => ({ id, lang: localeMeta[id].htmlLang, title: copy[id].title }));
+---
+<!doctype html>
+<html lang={localeMeta[DEFAULT_LOCALE].htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" />
+    <title>404 · {copy[DEFAULT_LOCALE].title} · ZhouC's Journal</title>
+    <script define:vars={{ languages }}>
+      // All missing URLs share one static document. Resolve the locale before first paint.
+      const find = id => languages.find(item => item.id === id);
+      let saved;
+      try {
+        saved = localStorage.getItem('site-language');
+        const theme = localStorage.getItem('site-theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      } catch {}
+      const locale = find(location.pathname.split('/')[1]) || find(saved)
+        || navigator.languages.map(lang => find(lang.split('-')[0])).find(Boolean);
+      if (locale) {
+        document.documentElement.lang = locale.lang;
+        document.title = "404 · " + locale.title + " · ZhouC's Journal";
+      }
+    </script>
+  </head>
+  <body>
+    <main>
+      <svg class="illustration" viewBox="0 0 540 206" fill="none" aria-hidden="true">
+        <g stroke="var(--muted)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 7" opacity=".65">
+          <path d="M22 156C78 155 63 62 30 86S80 170 123 111"/>
+          <path d="M407 76C449 116 496 80 471 61S435 98 505 33"/>
+        </g>
+        <circle cx="22" cy="156" r="5" fill="var(--orange)"/>
+        <g transform="translate(505 33) rotate(-36)" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round">
+          <path d="M-12-14 27 0-12 14-6 0Z" fill="var(--glow-warm)"/>
+          <path d="M-6 0H27"/>
+        </g>
+        <g stroke="currentColor" stroke-width="23" stroke-linejoin="round">
+          <path d="M190 134H92L157 49H162V176"/>
+          <path d="M448 134H350L415 49H420V176"/>
+        </g>
+        <circle cx="270" cy="107" r="59" fill="var(--surface)" stroke="var(--orange)" stroke-width="12"/>
+        <g stroke="var(--muted)" stroke-width="2.5" stroke-linecap="round">
+          <path d="M270 61v6m0 80v6m-46-46h6m80 0h6"/>
+        </g>
+        <g transform="translate(270 107) rotate(37)">
+          <path d="M0-43 13 0H-13Z" fill="var(--orange)"/>
+          <path d="M0 43 13 0H-13Z" fill="currentColor"/>
+          <circle r="5" fill="var(--surface)"/>
+        </g>
+      </svg>
+      {LOCALES.map(lang => (
+        <section lang={localeMeta[lang].htmlLang}>
+          <h1><span class="sr-only">404 · </span>{copy[lang].title}</h1>
+          <p>{copy[lang].message}</p>
+          <a class="home" href={`/${lang}/`}><Icon name="arrow" />{copy[lang].home}</a>
+          <nav>
+            {sections.filter(item => item.id !== 'sponsor').map(item =>
+              <a href={`/${lang}/${item.id}/`}>{item[lang]} <Icon name="diagonal" size={14}/></a>
+            )}
+          </nav>
+        </section>
+      ))}
+    </main>
+    <footer><a class="footer-brand" href="/"><img src="/favicon.svg" width="24" height="24" alt="" />ZhouC's Journal</a></footer>
+  </body>
+</html>
+
+<style>
+  :global(html:lang(zh)) section:lang(en), :global(html:lang(en)) section:lang(zh) { display:none }
+  body { display:grid; grid-template-rows:1fr auto; text-align:center }
+  main { align-self:center; padding:3rem 1.25rem 2rem }
+  .illustration { width:min(100%, 32rem); margin:0 auto 1.4rem }
+  h1 { font-size:clamp(1.75rem,4vw,2.25rem); line-height:1.25; font-weight:720; letter-spacing:-.035em }
+  p { color:var(--muted); margin:.9rem auto 1.85rem; text-wrap:balance; font-size:clamp(.92rem,2vw,1.05rem) }
+  .home, nav a { display:inline-flex; align-items:center; justify-content:center }
+  .home { background:var(--ink); color:var(--bg); gap:.65rem; padding:.75rem 1.5rem; border-radius:9px; font-size:.95rem; font-weight:600 }
+  .home :global(svg) { transform:rotate(180deg) }
+  .home:hover { background:var(--accent) }
+  nav { display:flex; flex-wrap:wrap; justify-content:center; gap:0 clamp(1rem,4vw,2rem); margin-top:1.6rem }
+  nav a { color:var(--muted); gap:.2rem; min-height:44px; font-size:.9rem }
+  nav a:hover, footer a:hover { color:var(--accent) }
+  footer { padding:1.5rem 0 2rem }
+  footer a { color:var(--muted); font-size:1rem }
+</style>
