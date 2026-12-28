@@ -1,7 +1,7 @@
 ---
 title: "Tailwind CSS"
-order: 10
-hash: 5c2ab6710879a052223216e512ebdccd12416a832dcb9b14a578c01b2fe61382
+order: 9
+hash: b7b7edb1c3f190f7770a9362d1598348fde11be7b631def5d65fd752002f11b1
 ---
 
 ## Installing Tailwind CSS
@@ -74,11 +74,11 @@ The **default spacing** unit in Tailwind CSS is **4px**.
 
 For example: `w-1` = `w-[0.25rem]` = `w-[4px]`.
 
-- `w-full`: 100% width
-- `w-1/2`: 50% width
-- `w-1`: 4px width
+- `w-full`: width 100%
+- `w-1/2`: width 50%
+- `w-1`: width of 4px
 - `w-screen`: viewport width (`100vw`)
-- `w-[300px]`: 300px width
+- `w-[300px]`: width of 300px
 
 Where:
 - `w-1`: width

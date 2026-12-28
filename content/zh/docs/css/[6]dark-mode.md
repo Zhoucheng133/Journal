@@ -1,10 +1,9 @@
 ---
-title: "Dark Mode"
-order: 5
-hash: 1f5eddbdaa2220d07775fdaa8678c2d8336830d95e7077eecad78e9cc5e43c20
+title: "深色模式"
+order: 6
 ---
 
-## Automatic Dark Mode Detection
+## 自动深色模式判定
 
 ```css
 /* 默认样式（通常是浅色） */
@@ -24,20 +23,19 @@ body {
 
 ## TailwindCSS
 
-Note: The usage below applies to TailwindCSS v4.
+注意，下面的用法适用于TailwindCSS@v4
 
-### Automatic Dark Mode
+### 自动深色模式
 
-To enable automatic switching based on the system's dark mode, use the following in your global CSS:
+如果希望根据系统的深色模式自动切换，在全局css中:
 
 ```css
 @custom-variant dark (@media (prefers-color-scheme: dark));
 ```
 
+这时候使用下面的class类，会切换到`dark:`的样式
 
-Using the class below will switch to the `dark:` theme.
-
-For example, this style specifies that in dark mode, the outer `div` should have a black background color, and the `p` text should be white.
+比如这个样式表示在深色模式下，外层`div`的背景色为黑色，`p`文本为白色
 
 ```html
 <div class="dark:bg-black">
@@ -45,23 +43,22 @@ For example, this style specifies that in dark mode, the outer `div` should have
 </div>
 ```
 
-### Manual Switching
+### 手动切换
 
-If you need to manually switch to dark mode, you can use the root element to distinguish dark mode in your global CSS:
+如果需要手动切换深色模式，可以用根标签来区分深色模式，在全局css中:
 
 ```css
 @custom-variant dark (&:where(.dark, .dark *));
 ```
 
-
-This means that if an element has the `.dark` class, or all descendant elements of this class, they will apply dark mode.  
-The `.dark` class here can be customized.
+表示为，如果一个标签有`.dark`类，或者这个类的所有后代标签都应用深色模式  
+这里的`.dark`类可以自定义
 
 > [!warning]
-> Note: If you use TailwindCSS to control dark mode, the responsive layout `@media (prefers-color-scheme: dark)` will still follow the system's dark mode setting.  
-> If you need to apply styles based on TailwindCSS, you can do so like this: `.dark .xxx{}`
+> 注意，如果使用TailwindCSS来控制深色模式，响应式布局`@media (prefers-color-scheme: dark)`依然会跟随系统的深色模式  
+> 如果需要根据TailwindCSS来应用样式，可以这样`.dark .xxx{}`
 
-### Manual Listening
+### 手动监听
 
 ```ts
 const updateDark = (dark: boolean) => {

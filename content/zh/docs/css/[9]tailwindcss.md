@@ -1,6 +1,6 @@
 ---
 title: "Tailwind CSS"
-order: 10
+order: 9
 ---
 
 ## 安装Tailwind CSS
