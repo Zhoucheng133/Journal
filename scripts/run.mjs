@@ -38,7 +38,7 @@ if (!python) {
 
 const result = spawnSync(
   python,
-  [pythonScript],
+  [pythonScript, ...process.argv.slice(2)],
   {
     cwd: projectRoot,
     stdio: "inherit",

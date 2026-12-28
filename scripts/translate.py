@@ -2,6 +2,7 @@
 """
 Incrementally translate content/zh/**/*.{md,mdx} into content/en/**/*.{md,mdx}
 using an OpenAI-compatible LM Studio server.
+After successful translation, remove target Markdown/MDX files absent from the source.
 
 Default LM Studio settings:
   Base URL: http://192.168.124.4:1234/v1
@@ -12,10 +13,10 @@ Install:
   pip install requests
 
 Run:
-  python translate_docs.py
-  python translate_docs.py --dry-run
-  python translate_docs.py --force
-  python translate_docs.py --max-chunk-chars 2500
+  python scripts/translate.py
+  python scripts/translate.py --dry-run
+  python scripts/translate.py --force
+  python scripts/translate.py --max-chunk-chars 2500
 """
 
 from __future__ import annotations
@@ -542,6 +543,19 @@ def translate_one(
     return "updated" if target_existed else "created"
 
 
+def markdown_files(root: Path) -> list[Path]:
+    def fail_scan(error: OSError) -> None:
+        # A partial source listing must never trigger deletions.
+        raise error
+
+    return sorted(
+        Path(directory) / name
+        for directory, _, names in os.walk(root, onerror=fail_scan)
+        for name in names
+        if name.endswith((".md", ".mdx"))
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Incrementally translate Chinese Markdown/MDX docs using LM Studio."
@@ -559,7 +573,7 @@ def main() -> int:
         help="Target maximum character length per translated section chunk",
     )
     parser.add_argument("--force", action="store_true", help="Translate all files, ignoring stored hashes")
-    parser.add_argument("--dry-run", action="store_true", help="Only report what would be translated")
+    parser.add_argument("--dry-run", action="store_true", help="Preview translations and deletions without writing files")
     args = parser.parse_args()
 
     source_root = Path(args.source).resolve()
@@ -569,16 +583,14 @@ def main() -> int:
         print(f"ERROR: Source directory does not exist: {source_root}", file=sys.stderr)
         return 2
 
-    if source_root == target_root or source_root in target_root.parents:
-        print("ERROR: Target directory must not be the source directory or inside it.", file=sys.stderr)
+    if source_root == target_root or source_root in target_root.parents or target_root in source_root.parents:
+        print("ERROR: Source and target directories must not overlap.", file=sys.stderr)
         return 2
 
-    files = sorted(
-        [
-            *source_root.rglob("*.md"),
-            *source_root.rglob("*.mdx"),
-        ]
-    )
+    files = markdown_files(source_root)
+    if not files:
+        print("ERROR: No source documents found. Skipping cleanup.", file=sys.stderr)
+        return 2
     print(f"Found {len(files)} Markdown/MDX files in {source_root}")
 
     counts = {
@@ -591,17 +603,18 @@ def main() -> int:
     failures: list[tuple[str, str]] = []
 
     with requests.Session() as session:
-        try:
-            response = session.get(args.base_url.rstrip("/") + "/models", timeout=10)
-            response.raise_for_status()
-            print(f"LM Studio API reachable: {args.base_url}")
-            print(f"Model configured: {args.model}")
-        except Exception as exc:
-            print(
-                f"WARNING: Could not verify LM Studio API at {args.base_url}: {exc}\n"
-                "The script will still attempt requests when needed.",
-                file=sys.stderr,
-            )
+        if not args.dry_run:
+            try:
+                response = session.get(args.base_url.rstrip("/") + "/models", timeout=10)
+                response.raise_for_status()
+                print(f"LM Studio API reachable: {args.base_url}")
+                print(f"Model configured: {args.model}")
+            except Exception as exc:
+                print(
+                    f"WARNING: Could not verify LM Studio API at {args.base_url}: {exc}\n"
+                    "The script will still attempt requests when needed.",
+                    file=sys.stderr,
+                )
 
         for index, source_path in enumerate(files, start=1):
             relative_path = source_path.relative_to(source_root)
@@ -623,6 +636,24 @@ def main() -> int:
                 failures.append((str(relative_path), str(exc)))
                 print(f"    FAILED: {exc}", file=sys.stderr)
 
+    removed = 0
+    if failures:
+        print("Skipping cleanup because translation failed.")
+    elif target_root.is_dir():
+        source_paths = {path.relative_to(source_root) for path in files}
+        for path in markdown_files(target_root):
+            relative_path = path.relative_to(target_root)
+            if relative_path in source_paths or (source_root / relative_path).exists():
+                continue
+            try:
+                if not args.dry_run:
+                    path.unlink()
+                removed += 1
+                print(f"{'Would delete' if args.dry_run else 'Deleted'}: {relative_path}")
+            except OSError as exc:
+                counts["failed"] += 1
+                failures.append((str(relative_path), f"Deletion failed: {exc}"))
+
     print("\n========== Translation Summary ==========")
     print(f"Source documents:       {len(files)}")
     print(f"New translations:       {counts['created']}")
@@ -630,6 +661,9 @@ def main() -> int:
     print(f"Skipped (unchanged):    {counts['skipped']}")
     if args.dry_run:
         print(f"Would translate:        {counts['would_translate']}")
+        print(f"Would delete:           {removed}")
+    else:
+        print(f"Deleted translations:   {removed}")
     print(f"Failed:                 {counts['failed']}")
 
     if failures:
